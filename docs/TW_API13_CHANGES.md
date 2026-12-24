@@ -41,13 +41,17 @@ Signature scan against the Taiwan executable: none missing. The only live one is
 
 ## Runtime verification
 
-Confirmed in game: none.
+Confirmed in game on 2026-12-24, from the log and the exported files:
+
+- The plugin loads and logs no error.
+- A character export writes a glTF with 41 meshes, its texture cache and finite vertices.
+- A 30-second animation export writes the actor and its weapons, all keyframes finite.
+
+"Transform contains zero or near-zero scale" is upstream's own warning, one per bone read. `Models/Transform.cs` exports a bone scaled below 1e-6 at scale 1, on upstream's newest line too, so a bone hidden in game by shrinking it comes out at normal size.
 
 Pending in the Taiwan client:
 
-- The plugin loads without "Failed to initialize plugin" in the log. Upstream catches that error, so Dalamud shows the plugin as loaded either way.
-- The character tab lists the player, and an export writes a glTF with textures that opens in Blender.
-- The animation tab records and exports.
+- The exports look right when opened in Blender.
 - The layout tab lists nearby objects, lights, terrain and decals, indoors and outdoors. Its structures in `Models/Structs` use fixed offsets that the scan does not cover.
 - Changing zones with the layout tab open (see `733b441` above).
 
