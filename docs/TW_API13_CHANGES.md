@@ -18,7 +18,7 @@ None. The branch is the upstream base unchanged, apart from `AGENTS.md` and this
 
 Upstream fixed these on its newer line. They are not specific to the Taiwan client and are left out until the problem shows in game; each is the first place to look when it does:
 
-- `733b441`: crash when changing zones with the layout tab open (mixed with 7.5 housing changes).
+- `733b441`: crash when changing zones with the layout tab open (mixed with 7.5 housing changes). It was committed five days after the first 7.5 update and does not say which versions crash, so the base may not have the bug. Of what it changes, the housing sgb reads in `Services/LayoutService.cs` (`ParseTerritoryFurniture`) run only in housing areas.
 - `4bbf355`, `8517830`, `04a8ffd`: crashes during texture export.
 - `48949bc`: game folder resolved from the process path.
 
@@ -45,6 +45,7 @@ Confirmed in game on 2026-12-24, from the log and the exported files:
 
 - The plugin loads and logs no error.
 - A character export writes a glTF with 41 meshes, its texture cache and finite vertices.
+- Teleporting to another zone with the layout tab open did not crash (reported by the user, one try).
 - A 30-second animation export writes the actor and its weapons, all keyframes finite.
 
 "Transform contains zero or near-zero scale" is upstream's own warning, one per bone read. `Models/Transform.cs` exports a bone scaled below 1e-6 at scale 1, on upstream's newest line too, so a bone hidden in game by shrinking it comes out at normal size.
@@ -53,7 +54,7 @@ Pending in the Taiwan client:
 
 - The exports look right when opened in Blender.
 - The layout tab lists nearby objects, lights, terrain and decals, indoors and outdoors. Its structures in `Models/Structs` use fixed offsets that the scan does not cover.
-- Changing zones with the layout tab open (see `733b441` above).
+- Entering and leaving a housing ward and a house with the layout tab open (see `733b441` above).
 
 ## Rebase policy
 
