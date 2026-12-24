@@ -47,13 +47,14 @@ Confirmed in game on 2026-12-24, from the log and the exported files:
 - A character export writes a glTF with 41 meshes, its texture cache and finite vertices.
 - Teleporting to another zone with the layout tab open did not crash (reported by the user, one try).
 - A 30-second animation export writes the actor and its weapons, all keyframes finite.
+- Both exports render correctly in Blender 5.3.1 with MeddleTools `013647b`: every material maps, and the motion plays on the character with identical rest poses.
+- The layout tab lists nearby objects and lights (reported by the user).
 
 "Transform contains zero or near-zero scale" is upstream's own warning, one per bone read. `Models/Transform.cs` exports a bone scaled below 1e-6 at scale 1, on upstream's newest line too, so a bone hidden in game by shrinking it comes out at normal size.
 
 Pending in the Taiwan client:
 
-- The exports look right when opened in Blender.
-- The layout tab lists nearby objects, lights, terrain and decals, indoors and outdoors. Its structures in `Models/Structs` use fixed offsets that the scan does not cover.
+- The layout tab in houses, and its terrain, decals and exports. Its structures in `Models/Structs` use fixed offsets that the scan does not cover.
 - Entering and leaving a housing ward and a house with the layout tab open (see `733b441` above).
 
 ## Rebase policy
