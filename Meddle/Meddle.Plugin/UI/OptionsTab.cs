@@ -26,7 +26,7 @@ public class OptionsTab : ITab
     public void Draw()
     {
         var exportDirectory = config.ExportDirectory;
-        if (ImGui.InputText("Default Export Directory", ref exportDirectory, 256))
+        if (ImGui.InputText(Loc.T("Default Export Directory"), ref exportDirectory, 256))
         {
             config.ExportDirectory = exportDirectory;
             config.Save();
@@ -44,37 +44,37 @@ public class OptionsTab : ITab
         
         if (exportDirectory.Contains(Path.GetTempPath(), StringComparison.OrdinalIgnoreCase))
         {
-            ImGui.TextColored(new Vector4(1, 0, 0, 1), "Warning: Exporting to the temp directory may cause files to be deleted on reboot.");
+            ImGui.TextColored(new Vector4(1, 0, 0, 1), Loc.T("Warning: Exporting to the temp directory may cause files to be deleted on reboot."));
         }
         
         if (ImGui.IsItemHovered())
         {
             ImGui.BeginTooltip();
-            ImGui.Text("Reset to default export directory");
+            ImGui.Text(Loc.T("Reset to default export directory"));
             ImGui.EndTooltip();
         }
         
-        if (ImGui.Button("Open output folder"))
+        if (ImGui.Button(Loc.T("Open output folder")))
         {
             Process.Start("explorer.exe", config.ExportDirectory);
         }
         
         var openOnLoad = config.OpenOnLoad;
-        if (ImGui.Checkbox("Open Main Window on load", ref openOnLoad))
+        if (ImGui.Checkbox(Loc.T("Open Main Window on load"), ref openOnLoad))
         {
             config.OpenOnLoad = openOnLoad;
             config.Save();
         }
 
         var debug = config.OpenDebugMenuOnLoad;
-        if (ImGui.Checkbox("Open Debug Window on Load", ref debug))
+        if (ImGui.Checkbox(Loc.T("Open Debug Window on Load"), ref debug))
         {
             config.OpenDebugMenuOnLoad = debug;
             config.Save();
         }
         
         var update = config.UpdateConfig.ShowUpdateWindow;
-        if (ImGui.Checkbox("Show Update Window when a new version is loaded", ref update))
+        if (ImGui.Checkbox(Loc.T("Show Update Window when a new version is loaded"), ref update))
         {
             config.UpdateConfig.ShowUpdateWindow = update;
             config.Save();
@@ -110,7 +110,7 @@ public class OptionsTab : ITab
         // ImGui.Separator();
         
         var playerNameOverride = config.PlayerNameOverride;
-        if (ImGui.InputText("Player Name Override", ref playerNameOverride, 64))
+        if (ImGui.InputText(Loc.T("Player Name Override"), ref playerNameOverride, 64))
         {
             config.PlayerNameOverride = playerNameOverride;
             config.Save();
@@ -119,11 +119,11 @@ public class OptionsTab : ITab
         ImGui.Separator();
         
         var minimumNotificationLogLevel = config.MinimumNotificationLogLevel;
-        if (ImGui.BeginCombo("Minimum Notification Log Level", minimumNotificationLogLevel.ToString()))
+        if (ImGui.BeginCombo(Loc.T("Minimum Notification Log Level"), minimumNotificationLogLevel.ToLabel()))
         {
             foreach (var level in (LogLevel[])Enum.GetValues(typeof(LogLevel)))
             {
-                if (ImGui.Selectable(level.ToString(), level == minimumNotificationLogLevel))
+                if (ImGui.Selectable(level.ToLabel(), level == minimumNotificationLogLevel))
                 {
                     config.MinimumNotificationLogLevel = level;
                     config.Save();
@@ -134,42 +134,42 @@ public class OptionsTab : ITab
         }
 
         var disableUserUiHide = config.DisableUserUiHide;
-        if (ImGui.Checkbox("Disable User UI Hide", ref disableUserUiHide))
+        if (ImGui.Checkbox(Loc.T("Disable User UI Hide"), ref disableUserUiHide))
         {
             config.DisableUserUiHide = disableUserUiHide;
             config.Save();
         }
 
         var disableAutomaticUiHide = config.DisableAutomaticUiHide;
-        if (ImGui.Checkbox("Disable Automatic UI Hide", ref disableAutomaticUiHide))
+        if (ImGui.Checkbox(Loc.T("Disable Automatic UI Hide"), ref disableAutomaticUiHide))
         {
             config.DisableAutomaticUiHide = disableAutomaticUiHide;
             config.Save();
         }
 
         var disableCutsceneUiHide = config.DisableCutsceneUiHide;
-        if (ImGui.Checkbox("Disable Cutscene UI Hide", ref disableCutsceneUiHide))
+        if (ImGui.Checkbox(Loc.T("Disable Cutscene UI Hide"), ref disableCutsceneUiHide))
         {
             config.DisableCutsceneUiHide = disableCutsceneUiHide;
             config.Save();
         }
 
         var disableGposeUiHide = config.DisableGposeUiHide;
-        if (ImGui.Checkbox("Disable Gpose UI Hide", ref disableGposeUiHide))
+        if (ImGui.Checkbox(Loc.T("Disable Gpose UI Hide"), ref disableGposeUiHide))
         {
             config.DisableGposeUiHide = disableGposeUiHide;
             config.Save();
         }
         
         var displayDebugInfo = config.DisplayDebugInfo;
-        if (ImGui.Checkbox("Display Debug Info", ref displayDebugInfo))
+        if (ImGui.Checkbox(Loc.T("Display Debug Info"), ref displayDebugInfo))
         {
             config.DisplayDebugInfo = displayDebugInfo;
             config.Save();
         }
         
         var openFolderOnExport = config.OpenFolderOnExport;
-        if (ImGui.Checkbox("Open Folder on export completion", ref openFolderOnExport))
+        if (ImGui.Checkbox(Loc.T("Open Folder on export completion"), ref openFolderOnExport))
         {
             config.OpenFolderOnExport = openFolderOnExport;
             config.Save();

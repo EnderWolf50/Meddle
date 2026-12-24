@@ -107,12 +107,12 @@ public partial class LayoutWindow : ITab
 
             DrawOptions();
 
-            if (ImGui.CollapsingHeader("Selected"))
+            if (ImGui.CollapsingHeader(Loc.Label("Selected")))
             {
                 DrawSelected();
             }
 
-            if (ImGui.CollapsingHeader("All"))
+            if (ImGui.CollapsingHeader(Loc.Label("All")))
             {
                 DrawAll();
             }
@@ -138,14 +138,14 @@ public partial class LayoutWindow : ITab
                 log.LogError(e, "Failed to draw Layout window");
             }
 
-            ImGui.TextColored(new Vector4(1, 0, 0, 1), "Failed to draw Layout window");
+            ImGui.TextColored(new Vector4(1, 0, 0, 1), Loc.T("Failed to draw Layout window"));
             ImGui.TextWrapped(e.ToString());
         }
     }
     private void DrawAll()
     {
         shouldUpdateState = true;
-        ImGui.InputText("Search", ref search, 100);
+        ImGui.InputText(Loc.T("Search"), ref search, 100);
 
         using var id = ImRaii.PushId("layoutTable");
         var set = currentLayout
@@ -209,9 +209,9 @@ public partial class LayoutWindow : ITab
             }
         }
 
-        ExportButton($"Export {items.Length} instance(s)", items);
+        ExportButton(Loc.F("Export {0} instance(s)", items.Length), items);
         ImGui.SameLine();
-        if (ImGui.Button($"Add {items.Length} instance(s) to selection"))
+        if (ImGui.Button(Loc.F("Add {0} instance(s) to selection", items.Length)))
         {
             foreach (var item in items)
             {
@@ -219,7 +219,7 @@ public partial class LayoutWindow : ITab
             }
         }
         ImGui.SameLine();
-        ImGui.Text($"Total: {count}");
+        ImGui.Text(Loc.F("Total: {0}", count));
 
         DrawInstanceTable(items, DrawLayoutButtons);
     }
@@ -227,15 +227,15 @@ public partial class LayoutWindow : ITab
     {
         if (selectedInstances.Count == 0)
         {
-            ImGui.Text("No instances selected");
+            ImGui.Text(Loc.T("No instances selected"));
         }
 
         using var disabled = ImRaii.Disabled(selectedInstances.Count == 0);
         using var id = ImRaii.PushId("selectedTable");
-        ExportButton($"Export {selectedInstances.Count} instance(s)", selectedInstances.Values);
+        ExportButton(Loc.F("Export {0} instance(s)", selectedInstances.Count), selectedInstances.Values);
 
         ImGui.SameLine();
-        if (ImGui.Button("Clear all"))
+        if (ImGui.Button(Loc.T("Clear all")))
         {
             selectedInstances.Clear();
         }
@@ -296,7 +296,7 @@ public partial class LayoutWindow : ITab
 
             if (ImGui.IsItemHovered())
             {
-                ImGui.SetTooltip("Resolve this instance");
+                ImGui.SetTooltip(Loc.T("Resolve this instance"));
             }
         }
 
@@ -403,7 +403,7 @@ public partial class LayoutWindow : ITab
                 config.Save();
             }
 
-            if (ImGui.Button("Export"))
+            if (ImGui.Button(Loc.T("Export")))
             {
                 exportConfig.UseDeformer = true;
                 if (!flags.HasFlag(UiUtil.ExportConfigDrawFlags.ShowExportPose))
@@ -443,7 +443,7 @@ public partial class LayoutWindow : ITab
                 
                 var defaultName = $"InstanceExport-{DateTime.Now:yyyy-MM-dd-HH-mm-ss}";
                 cancelToken = new CancellationTokenSource();
-                fileDialog.SaveFolderDialog("Save Instances", defaultName,
+                fileDialog.SaveFolderDialog(Loc.T("Save Instances"), defaultName,
                                             (result, path) =>
                                             {
                                                 if (!result) return;
@@ -463,7 +463,7 @@ public partial class LayoutWindow : ITab
             }
 
             ImGui.SameLine();
-            if (ImGui.Button("Cancel"))
+            if (ImGui.Button(Loc.T("Cancel")))
             {
                 drawExportSettingsCallback = null;
                 ImGui.CloseCurrentPopup();

@@ -64,7 +64,7 @@ public class AnimationTab : ITab
     {
         commonUi.DrawMultiCharacterSelect(ref selectedCharacters);
         
-        if (ImGui.InputInt("Interval (ms)", ref intervalMs, 10, 100))
+        if (ImGui.InputInt(Loc.T("Interval (ms)"), ref intervalMs, 10, 100))
         {
             if (intervalMs < 50) intervalMs = 50;
             if (intervalMs > 1000) intervalMs = 1000;
@@ -72,11 +72,11 @@ public class AnimationTab : ITab
 
         switch (captureAnimation)
         {
-            case true when ImGui.Button("Stop Capture"):
+            case true when ImGui.Button(Loc.T("Stop Capture")):
                 captureAnimation = false;
                 logger.LogInformation("Stopped capturing animation");
                 break;
-            case false when ImGui.Button("Start Capture"):
+            case false when ImGui.Button(Loc.T("Start Capture")):
                 captureAnimation = true;
                 logger.LogInformation("Capturing animation");
                 break;
@@ -84,16 +84,16 @@ public class AnimationTab : ITab
         
                 
         ImGui.SameLine();
-        if (ImGui.Button("Clear"))
+        if (ImGui.Button(Loc.T("Clear")))
         {
             frames.Clear();
         }
 
         ImGui.SameLine();
         var frameCount = frames.Count;
-        ImGui.Text($"Frames: {frameCount}");
+        ImGui.Text(Loc.F("Frames: {0}", frameCount));
         
-        if (ImGui.Button("Export"))
+        if (ImGui.Button(Loc.T("Export")))
         {
             requestedPopup = true;
             var folderName = $"Animation-{DateTime.Now:yyyy-MM-dd-HH-mm-ss}";
@@ -105,19 +105,19 @@ public class AnimationTab : ITab
                 }
                 try
                 {
-                    ImGui.Checkbox("Include Positional Data", ref includePositionalData);
+                    ImGui.Checkbox(Loc.T("Include Positional Data"), ref includePositionalData);
                     
                     using (var disabled = ImRaii.Disabled(!includePositionalData))
                     {
-                        ImGui.Checkbox("Absolute Position", ref includeAbsolutePosition);
+                        ImGui.Checkbox(Loc.T("Absolute Position"), ref includeAbsolutePosition);
                         ImGui.SameLine();
-                        UiUtil.HintCircle("When checked, the position will be treated as world position, otherwise it will be relative to the first frame.");
+                        UiUtil.HintCircle(Loc.T("When checked, the position will be treated as world position, otherwise it will be relative to the first frame."));
                     }
                     
-                    if (ImGui.Button("Export"))
+                    if (ImGui.Button(Loc.T("Export")))
                     {
                         var settings = new AnimationExportSettings(includePositionalData, includeAbsolutePosition, folderName);
-                        fileDialog.SaveFolderDialog("Save Animation", folderName, (result, path) =>
+                        fileDialog.SaveFolderDialog(Loc.T("Save Animation"), folderName, (result, path) =>
                         {
                             if (!result) return;
                             animationExportService.ExportAnimation(frames, settings with { Path = path }, CancellationToken.None);
@@ -126,7 +126,7 @@ public class AnimationTab : ITab
                         ImGui.CloseCurrentPopup();
                     }
                     ImGui.SameLine();
-                    if (ImGui.Button("Cancel"))
+                    if (ImGui.Button(Loc.T("Cancel")))
                     {
                         drawExportSettingsCallback = null;
                         ImGui.CloseCurrentPopup();

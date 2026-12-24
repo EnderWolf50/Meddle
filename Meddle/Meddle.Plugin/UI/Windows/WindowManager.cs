@@ -101,7 +101,7 @@ public class WindowManager : IHostedService, IDisposable
 
         commandManager.AddHandler(Command, new CommandInfo(OnCommand)
         {
-            HelpMessage = "Open the menu"
+            HelpMessage = Loc.T("Open the menu")
         });
 
         return Task.CompletedTask;

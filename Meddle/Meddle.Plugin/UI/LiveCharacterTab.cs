@@ -108,11 +108,11 @@ public unsafe class LiveCharacterTab : ITab
         if (selectedCharacter != null)
         {
             var charPtr = (CSCharacter*)selectedCharacter.Address;
-            DrawCharacter(charPtr, "Character");
+            DrawCharacter(charPtr, Loc.T("Character"));
         }
         else
         {
-            ImGui.Text("No character selected");
+            ImGui.Text(Loc.T("No character selected"));
         }
 
         fileDialog.Draw();
@@ -143,13 +143,13 @@ public unsafe class LiveCharacterTab : ITab
         var sw = Stopwatch.StartNew();
         if (depth > 3)
         {
-            ImGui.Text("Bad things happened, too deep");
+            ImGui.Text(Loc.T("Bad things happened, too deep"));
             return;
         }
 
         if (character == null)
         {
-            ImGui.Text("Character is null");
+            ImGui.Text(Loc.T("Character is null"));
             return;
         }
 
@@ -157,12 +157,12 @@ public unsafe class LiveCharacterTab : ITab
         ImGui.Text(name);
         if (drawObject == null)
         {
-            ImGui.Text("Draw object is null");
+            ImGui.Text(Loc.T("Draw object is null"));
             return;
         }
         if (drawObject->GetObjectType() != ObjectType.CharacterBase)
         {
-            ImGui.Text("Draw object is not a character base");
+            ImGui.Text(Loc.T("Draw object is not a character base"));
             return;
         }
 
@@ -173,7 +173,7 @@ public unsafe class LiveCharacterTab : ITab
             //humanData = resolverService.ParseHuman(cBase);
             var humanData = ParseMaterialUtil.ParseHuman(cBase);
             DrawHumanCharacter(humanData);
-            ExportButton("Export All Models With Attaches", () =>
+            ExportButton(Loc.T("Export All Models With Attaches"), () =>
             {
                 var info = resolverService.ParseCharacter(character);
                 if (info == null)
@@ -185,7 +185,7 @@ public unsafe class LiveCharacterTab : ITab
             }, character->NameString.GetCharacterName(config, character->ObjectKind));
             
             ImGui.SameLine();
-            UiUtil.HintCircle("Attaches are weapons, mounts, companions, parasols, etc. If you wish to export them separately, use the export buttons in their respective sections.");
+            UiUtil.HintCircle(Loc.T("Attaches are weapons, mounts, companions, parasols, etc. If you wish to export them separately, use the export buttons in their respective sections."));
         }
 
         DrawDrawObject(drawObject, character->NameString.GetCharacterName(config, character->ObjectKind));
@@ -198,7 +198,7 @@ public unsafe class LiveCharacterTab : ITab
                 if (weaponData.DrawObject != null && weaponData.IsHidden == false)
                 {
                     ImGui.Separator();
-                    ImGui.Text($"Weapon {weaponIdx}");
+                    ImGui.Text(Loc.F("Weapon {0}", weaponIdx));
                     DrawDrawObject(weaponData.DrawObject, $"{character->NameString.GetCharacterName(config, character->ObjectKind)}_Weapon");
                 }
             }
@@ -206,7 +206,7 @@ public unsafe class LiveCharacterTab : ITab
             if (character->Mount.MountObject != null)
             {
                 ImGui.Separator();
-                DrawCharacter(character->Mount.MountObject, "Mount", depth + 1);
+                DrawCharacter(character->Mount.MountObject, Loc.T("Mount"), depth + 1);
             }
 
             // if (character->CompanionData.CompanionObject != null)
@@ -218,18 +218,18 @@ public unsafe class LiveCharacterTab : ITab
             if (character->OrnamentData.OrnamentObject != null)
             {
                 ImGui.Separator();
-                DrawCharacter(&character->OrnamentData.OrnamentObject->Character, "Ornament", depth + 1);
+                DrawCharacter(&character->OrnamentData.OrnamentObject->Character, Loc.T("Ornament"), depth + 1);
             }
         }
         catch (Exception ex)
         {
-            ImGui.Text($"Error: {ex.Message}");
+            ImGui.Text(Loc.F("Error: {0}", ex.Message));
         }
         
         sw.Stop();
         if (config.DisplayDebugInfo)
         {
-            ImGui.Text($"Character draw time: {sw.ElapsedMilliseconds} ms");
+            ImGui.Text(Loc.F("Character draw time: {0} ms", sw.ElapsedMilliseconds));
         }
     }
 
@@ -282,12 +282,12 @@ public unsafe class LiveCharacterTab : ITab
                 config.Save();
             }
 
-            if (ImGui.Button("Export"))
+            if (ImGui.Button(Loc.T("Export")))
             {
                 name = name.SanitizeFileName();
                 var defaultName = $"Character-{name}-{DateTime.Now:yyyy-MM-dd-HH-mm-ss}";
                 cancelToken = new CancellationTokenSource();
-                fileDialog.SaveFolderDialog("Save Instances", defaultName,
+                fileDialog.SaveFolderDialog(Loc.T("Save Instances"), defaultName,
                                             (result, path) =>
                                             {
                                                 if (!result) return;
@@ -302,7 +302,7 @@ public unsafe class LiveCharacterTab : ITab
                                                     scene.AddNode(characterRoot);
                                                     progress = new ProgressWrapper
                                                     {
-                                                        Progress = new ExportProgress(characterInfo.Models.Count, "Character")
+                                                        Progress = new ExportProgress(characterInfo.Models.Count, Loc.T("Character"))
                                                     };
                                                     composer.Compose(characterInfo, scene, characterRoot, progress.Progress);
                                                     var modelRoot = scene.ToGltf2();
@@ -316,7 +316,7 @@ public unsafe class LiveCharacterTab : ITab
             }
 
             ImGui.SameLine();
-            if (ImGui.Button("Cancel"))
+            if (ImGui.Button(Loc.T("Cancel")))
             {
                 drawExportSettingsCallback = null;
                 ImGui.CloseCurrentPopup();
@@ -331,21 +331,21 @@ public unsafe class LiveCharacterTab : ITab
     {
         if (drawObject == null)
         {
-            ImGui.Text("Draw object is null");
+            ImGui.Text(Loc.T("Draw object is null"));
             return;
         }
 
         var objectType = drawObject->Object.GetObjectType();
         if (objectType != ObjectType.CharacterBase)
         {
-            ImGui.Text($"Draw object is not a character base ({objectType})");
+            ImGui.Text(Loc.F("Draw object is not a character base ({0})", objectType));
             return;
         }
 
         using var drawObjectId = ImRaii.PushId($"{(nint)drawObject}");
         var cBase = (CSCharacterBase*)drawObject;
 
-        ExportButton("Export All Models", () =>
+        ExportButton(Loc.T("Export All Models"), () =>
         {
             var info = resolverService.ParseDrawObject((DrawObject*)cBase);
             if (info == null)
@@ -364,7 +364,7 @@ public unsafe class LiveCharacterTab : ITab
         }).ToArray();
         using (ImRaii.Disabled(currentSelectedModels.Length == 0))
         {
-            var label = $"Export Selected Models ({currentSelectedModels.Length})";
+            var label = Loc.F("Export Selected Models ({0})", currentSelectedModels.Length);
             ExportButton(label, () =>
             {
                 var info = resolverService.ParseDrawObject((DrawObject*)cBase);
@@ -383,8 +383,8 @@ public unsafe class LiveCharacterTab : ITab
         }
 
         using var modelTable = ImRaii.Table("##Models", 2, ImGuiTableFlags.Borders | ImGuiTableFlags.Resizable);
-        ImGui.TableSetupColumn("Options", ImGuiTableColumnFlags.WidthFixed, 80);
-        ImGui.TableSetupColumn("Character Data", ImGuiTableColumnFlags.WidthStretch);
+        ImGui.TableSetupColumn(Loc.T("Options"), ImGuiTableColumnFlags.WidthFixed, 80);
+        ImGui.TableSetupColumn(Loc.T("Character Data"), ImGuiTableColumnFlags.WidthStretch);
         ImGui.TableHeadersRow();
 
         foreach (var modelPtr in cBase->ModelsSpan)
@@ -446,9 +446,9 @@ public unsafe class LiveCharacterTab : ITab
         {
             var defaultFileName = Path.GetFileName(fileName);
 
-            if (ImGui.MenuItem("Export as mdl"))
+            if (ImGui.MenuItem(Loc.T("Export as mdl")))
             {
-                fileDialog.SaveFileDialog("Save Model", "Model File{.mdl}", defaultFileName, ".mdl",
+                fileDialog.SaveFileDialog(Loc.T("Save Model"), Loc.T("Model File{.mdl}"), defaultFileName, ".mdl",
                                           (result, path) =>
                                           {
                                               if (!result) return;
@@ -465,7 +465,7 @@ public unsafe class LiveCharacterTab : ITab
                                           }, config.ExportDirectory);
             }
 
-            ExportMenuItem("Export as gLTF", () =>
+            ExportMenuItem(Loc.T("Export as gLTF"), () =>
                            {
                                var info = resolverService.ParseDrawObject((DrawObject*)cBase);
                                if (info == null)
@@ -480,7 +480,7 @@ public unsafe class LiveCharacterTab : ITab
             if (config.DisplayDebugInfo)
             {
                 // Note; since character materials are stored in model->Materials instead of model->ModelResourceHandle->Materials, 
-                if (ImGui.MenuItem("Open Material Window"))
+                if (ImGui.MenuItem(Loc.T("Open Material Window")))
                 {
                     mdlMaterialWindowManager.AddMaterialWindow(model);
                 }
@@ -494,51 +494,51 @@ public unsafe class LiveCharacterTab : ITab
         var header = $"[{model->SlotIndex}]";
         if (modelType == CSCharacterBase.ModelType.Human && Enum.IsDefined((HumanModelSlotIndex)model->SlotIndex))
         {
-            header += $"[{(HumanModelSlotIndex)model->SlotIndex}]";
+            header += $"[{((HumanModelSlotIndex)model->SlotIndex).ToLabel()}]";
         }
         header += $" {modelName}";
         if (ImGui.CollapsingHeader(header))
         {
-            UiUtil.Text($"Game File Name: {modelName}", modelName);
-            UiUtil.Text($"File Name: {fileName}", fileName);
-            ImGui.Text($"Slot Index: {model->SlotIndex}");
+            UiUtil.Text(Loc.F("Game File Name: {0}", modelName), modelName);
+            UiUtil.Text(Loc.F("File Name: {0}", fileName), fileName);
+            ImGui.Text(Loc.F("Slot Index: {0}", model->SlotIndex));
             if (modelType == CharacterBase.ModelType.Human)
             {
                 var equipmentModelId = ParseMaterialUtil.GetEquipmentModelId(cBase, (HumanEquipmentSlotIndex)model->SlotIndex);
                 if (equipmentModelId != null)
                 {
-                    ImGui.Text($"Equipment Model Id: {equipmentModelId.Value.Id}");
-                    ImGui.Text($"Equipment Model Variant: {equipmentModelId.Value.Variant}");
+                    ImGui.Text(Loc.F("Equipment Model Id: {0}", equipmentModelId.Value.Id));
+                    ImGui.Text(Loc.F("Equipment Model Variant: {0}", equipmentModelId.Value.Variant));
                 }
                 var stain0 = equipmentModelId != null ? StainProvider.GetStain(equipmentModelId.Value.Stain0) : null;
                 var stain1 = equipmentModelId != null ? StainProvider.GetStain(equipmentModelId.Value.Stain1) : null;
                 if (stain0 != null)
                 {
-                    ImGui.Text($"Stain 0: {stain0.Value.Name.ExtractText()} ({stain0.Value.RowId})");
+                    ImGui.Text(Loc.F("Stain 0: {0} ({1})", stain0.Value.Name.ExtractText(), stain0.Value.RowId));
                     ImGui.SameLine();
                     ImGui.ColorButton("##Stain0", StainProvider.GetStainColor(stain0.Value));
                 }
 
                 if (stain1 != null)
                 {
-                    ImGui.Text($"Stain 1: {stain1.Value.Name.ExtractText()} ({stain1.Value.RowId})");
+                    ImGui.Text(Loc.F("Stain 1: {0} ({1})", stain1.Value.Name.ExtractText(), stain1.Value.RowId));
                     ImGui.SameLine();
                     ImGui.ColorButton("##Stain1", StainProvider.GetStainColor(stain1.Value));
                 }
             }
 
-            UiUtil.Text($"Skeleton Ptr: {(nint)model->Skeleton:X8}", $"{(nint)model->Skeleton:X8}");
+            UiUtil.Text(Loc.F("Skeleton Ptr: {0:X8}", (nint)model->Skeleton), $"{(nint)model->Skeleton:X8}");
             var deformerInfo = modelType == CharacterBase.ModelType.Human ? pbd.TryGetDeformer((nint)cBase, model->SlotIndex) : null;
             if (deformerInfo != null)
             {
                 ImGui.Text(
-                    $"Deformer Id: {(GenderRace)deformerInfo.Value.DeformerId} ({deformerInfo.Value.DeformerId})");
-                ImGui.Text($"RaceSex Id: {(GenderRace)deformerInfo.Value.RaceSexId} ({deformerInfo.Value.RaceSexId})");
-                ImGui.Text($"Pbd Path: {deformerInfo.Value.PbdPath}");
+                    Loc.F("Deformer Id: {0} ({1})", (GenderRace)deformerInfo.Value.DeformerId, deformerInfo.Value.DeformerId));
+                ImGui.Text(Loc.F("RaceSex Id: {0} ({1})", (GenderRace)deformerInfo.Value.RaceSexId, deformerInfo.Value.RaceSexId));
+                ImGui.Text(Loc.F("Pbd Path: {0}", deformerInfo.Value.PbdPath));
             }
             else
             {
-                ImGui.Text("No deformer info found");
+                ImGui.Text(Loc.T("No deformer info found"));
             }
 
             var modelShapeAttributes = StructExtensions.ParseModelShapeAttributes(model);
@@ -568,31 +568,31 @@ public unsafe class LiveCharacterTab : ITab
 
         if (ImGui.BeginTable("ShapeAttributeTable", 3, ImGuiTableFlags.Borders | ImGuiTableFlags.Resizable))
         {
-            ImGui.TableSetupColumn("Type", ImGuiTableColumnFlags.WidthFixed, 100);
-            ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.WidthFixed, 100);
-            ImGui.TableSetupColumn("Enabled", ImGuiTableColumnFlags.WidthStretch);
+            ImGui.TableSetupColumn(Loc.T("Type"), ImGuiTableColumnFlags.WidthFixed, 100);
+            ImGui.TableSetupColumn(Loc.T("Name"), ImGuiTableColumnFlags.WidthFixed, 100);
+            ImGui.TableSetupColumn(Loc.T("Enabled"), ImGuiTableColumnFlags.WidthStretch);
             ImGui.TableHeadersRow();
 
             foreach (var shape in shapeAttributeGroup.ShapeMasks)
             {
                 ImGui.TableNextRow();
                 ImGui.TableSetColumnIndex(0);
-                ImGui.Text("Shape");
+                ImGui.Text(Loc.T("Shape"));
                 ImGui.TableSetColumnIndex(1);
                 ImGui.Text($"[{shape.id}] {shape.name}");
                 ImGui.TableSetColumnIndex(2);
-                ImGui.Text(enabledShapes.Contains(shape.name) ? "Yes" : "No");
+                ImGui.Text(enabledShapes.Contains(shape.name) ? Loc.T("Yes") : Loc.T("No"));
             }
 
             foreach (var attribute in shapeAttributeGroup.AttributeMasks)
             {
                 ImGui.TableNextRow();
                 ImGui.TableSetColumnIndex(0);
-                ImGui.Text("Attribute");
+                ImGui.Text(Loc.T("Attribute"));
                 ImGui.TableSetColumnIndex(1);
                 ImGui.Text($"[{attribute.id}] {attribute.name}");
                 ImGui.TableSetColumnIndex(2);
-                ImGui.Text(enabledAttributes.Contains(attribute.name) ? "Yes" : "No");
+                ImGui.Text(enabledAttributes.Contains(attribute.name) ? Loc.T("Yes") : Loc.T("No"));
             }
 
             ImGui.EndTable();
@@ -637,13 +637,13 @@ public unsafe class LiveCharacterTab : ITab
             // Set up column headers
             ImGui.TableSetupColumn("ID", ImGuiTableColumnFlags.WidthFixed,
                                    availWidth * 0.05f);
-            ImGui.TableSetupColumn("Offset", ImGuiTableColumnFlags.WidthFixed,
+            ImGui.TableSetupColumn(Loc.T("Offset"), ImGuiTableColumnFlags.WidthFixed,
                                    availWidth * 0.05f);
-            ImGui.TableSetupColumn("Size", ImGuiTableColumnFlags.WidthFixed,
+            ImGui.TableSetupColumn(Loc.T("Size"), ImGuiTableColumnFlags.WidthFixed,
                                    availWidth * 0.05f);
-            ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.WidthFixed,
+            ImGui.TableSetupColumn(Loc.T("Name"), ImGuiTableColumnFlags.WidthFixed,
                                    availWidth * 0.3f);
-            ImGui.TableSetupColumn("Shader Defaults", ImGuiTableColumnFlags.WidthFixed,
+            ImGui.TableSetupColumn(Loc.T("Shader Defaults"), ImGuiTableColumnFlags.WidthFixed,
                                    availWidth * 0.25f);
             ImGui.TableSetupColumn("Mtrl CBuf", ImGuiTableColumnFlags.WidthFixed,
                                    availWidth * 0.25f);
@@ -716,7 +716,7 @@ public unsafe class LiveCharacterTab : ITab
         {
             ImGui.TableNextRow();
             ImGui.TableSetColumnIndex(1);
-            ImGui.Text("Material is null");
+            ImGui.Text(Loc.T("Material is null"));
             return;
         }
 
@@ -740,9 +740,9 @@ public unsafe class LiveCharacterTab : ITab
         // popup for export options
         if (ImGui.BeginPopupContextItem("ExportMaterialPopup"))
         {
-            if (ImGui.MenuItem("Export as mtrl"))
+            if (ImGui.MenuItem(Loc.T("Export as mtrl")))
             {
-                fileDialog.SaveFileDialog("Save Material", "Material File{.mtrl}", Path.GetFileName(materialFileName), ".mtrl",
+                fileDialog.SaveFileDialog(Loc.T("Save Material"), Loc.T("Material File{.mtrl}"), Path.GetFileName(materialFileName), ".mtrl",
                                           (result, path) =>
                                           {
                                               if (!result) return;
@@ -759,7 +759,7 @@ public unsafe class LiveCharacterTab : ITab
                                           }, config.ExportDirectory);
             }
 
-            if (ImGui.MenuItem("Export raw textures as pngs"))
+            if (ImGui.MenuItem(Loc.T("Export raw textures as pngs")))
             {
                 var textureBuffer = new Dictionary<string, SkTexture>();
                 for (var i = 0; i < material->TexturesSpan.Length; i++)
@@ -779,7 +779,7 @@ public unsafe class LiveCharacterTab : ITab
                     }
                 }
 
-                fileDialog.SaveFolderDialog("Save Textures", Path.GetFileNameWithoutExtension(materialFileName),
+                fileDialog.SaveFolderDialog(Loc.T("Save Textures"), Path.GetFileNameWithoutExtension(materialFileName),
                                             (result, path) =>
                                             {
                                                 if (!result) return;
@@ -805,27 +805,27 @@ public unsafe class LiveCharacterTab : ITab
         ImGui.TableSetColumnIndex(1);
         if (ImGui.CollapsingHeader(materialName))
         {
-            UiUtil.Text($"Material Ptr: {(nint)material:X8}", $"{(nint)material:X8}");
-            UiUtil.Text($"Game File Name: {materialName}", materialName);
-            UiUtil.Text($"File Name: {materialFileName}", materialFileName);
-            ImGui.Text($"Material Index: {materialIdx}");
-            ImGui.Text($"Texture Count: {material->TextureCount}");
-            ImGui.Text($"Ref Count: {material->RefCount}");
+            UiUtil.Text(Loc.F("Material Ptr: {0:X8}", (nint)material), $"{(nint)material:X8}");
+            UiUtil.Text(Loc.F("Game File Name: {0}", materialName), materialName);
+            UiUtil.Text(Loc.F("File Name: {0}", materialFileName), materialFileName);
+            ImGui.Text(Loc.F("Material Index: {0}", materialIdx));
+            ImGui.Text(Loc.F("Texture Count: {0}", material->TextureCount));
+            ImGui.Text(Loc.F("Ref Count: {0}", material->RefCount));
             var shpkName = material->MaterialResourceHandle->ShpkName;
-            UiUtil.Text($"Shader Package: {shpkName}", shpkName);
-            ImGui.Text($"Shader Flags: 0x{material->ShaderFlags:X8}");
+            UiUtil.Text(Loc.F("Shader Package: {0}", shpkName), shpkName);
+            ImGui.Text(Loc.F("Shader Flags: 0x{0:X8}", material->ShaderFlags));
 
 
             var colorTableTexturePtr = getColorTableTexture?.Invoke(materialIdx);
             if (colorTableTexturePtr != null && colorTableTexturePtr.Value != null &&
-                ImGui.CollapsingHeader("Color Table"))
+                ImGui.CollapsingHeader(Loc.Label("Color Table")))
             {
                 var colorTableTexture = colorTableTexturePtr.Value;
                 var colorTable = ParseMaterialUtil.ParseColorTableTexture(colorTableTexture);
                 UiUtil.DrawColorTable(colorTable);
             }
 
-            if (ImGui.CollapsingHeader("Constants"))
+            if (ImGui.CollapsingHeader(Loc.Label("Constants")))
             {
                 DrawConstantsTable(mtPtr);
             }
@@ -863,7 +863,7 @@ public unsafe class LiveCharacterTab : ITab
         // popup for export options
         if (ImGui.BeginPopupContextItem("ExportTexturePopup"))
         {
-            if (ImGui.MenuItem("Export as png"))
+            if (ImGui.MenuItem(Loc.T("Export as png")))
             {
                 var defaultFileName = Path.GetFileName(textureFileName);
                 defaultFileName = Path.ChangeExtension(defaultFileName, ".png");
@@ -873,7 +873,7 @@ public unsafe class LiveCharacterTab : ITab
                 textureData.Bitmap.Encode(memoryStream, SKEncodedImageFormat.Png, 100);
                 var textureBytes = memoryStream.ToArray();
 
-                fileDialog.SaveFileDialog("Save Texture", "PNG Image{.png}", defaultFileName, ".png",
+                fileDialog.SaveFileDialog(Loc.T("Save Texture"), Loc.T("PNG Image{.png}"), defaultFileName, ".png",
                                           (result, path) =>
                                           {
                                               if (!result) return;
@@ -881,10 +881,10 @@ public unsafe class LiveCharacterTab : ITab
                                           }, config.ExportDirectory);
             }
 
-            if (ImGui.MenuItem("Export as tex"))
+            if (ImGui.MenuItem(Loc.T("Export as tex")))
             {
                 var defaultFileName = Path.GetFileName(textureFileName);
-                fileDialog.SaveFileDialog("Save Texture", "TEX File{.tex}", defaultFileName, ".tex",
+                fileDialog.SaveFileDialog(Loc.T("Save Texture"), Loc.T("TEX File{.tex}"), defaultFileName, ".tex",
                                           (result, path) =>
                                           {
                                               if (!result) return;
@@ -907,18 +907,18 @@ public unsafe class LiveCharacterTab : ITab
         ImGui.TableSetColumnIndex(1);
         if (ImGui.CollapsingHeader(textureName ?? textureFileName))
         {
-            UiUtil.Text($"Game File Name: {textureName}", textureName);
-            UiUtil.Text($"File Name: {textureFileName}", textureFileName);
-            ImGui.Text($"Id: {textureEntry.Id}");
+            UiUtil.Text(Loc.F("Game File Name: {0}", textureName), textureName);
+            UiUtil.Text(Loc.F("File Name: {0}", textureFileName), textureFileName);
+            ImGui.Text(Loc.F("Id: {0}", textureEntry.Id));
             ImGui.SameLine();
-            ImGui.Text($"File Size: {textureEntry.Texture->FileSize}");
-            ImGui.Text($"Size: {textureEntry.Texture->Texture->ActualWidth}x{textureEntry.Texture->Texture->ActualHeight}");
-            ImGui.Text($"Depth: {textureEntry.Texture->Texture->Depth}");
+            ImGui.Text(Loc.F("File Size: {0}", textureEntry.Texture->FileSize));
+            ImGui.Text(Loc.F("Size: {0}x{1}", textureEntry.Texture->Texture->ActualWidth, textureEntry.Texture->Texture->ActualHeight));
+            ImGui.Text(Loc.F("Depth: {0}", textureEntry.Texture->Texture->Depth));
             ImGui.SameLine();
-            ImGui.Text($"Mip Levels: {textureEntry.Texture->Texture->MipLevel}");
+            ImGui.Text(Loc.F("Mip Levels: {0}", textureEntry.Texture->Texture->MipLevel));
             ImGui.SameLine();
-            ImGui.Text($"Array Size: {textureEntry.Texture->Texture->ArraySize}");
-            ImGui.Text($"Format: {(TexFile.TextureFormat)textureEntry.Texture->Texture->TextureFormat}");
+            ImGui.Text(Loc.F("Array Size: {0}", textureEntry.Texture->Texture->ArraySize));
+            ImGui.Text(Loc.F("Format: {0}", (TexFile.TextureFormat)textureEntry.Texture->Texture->TextureFormat));
 
             var availableWidth = ImGui.GetContentRegionAvail().X;
             float displayWidth = textureEntry.Texture->Texture->ActualWidth;
@@ -946,12 +946,12 @@ public unsafe class LiveCharacterTab : ITab
 
     private void DrawHumanCharacter(ParsedHumanInfo humanData)
     {
-        if (ImGui.CollapsingHeader("Customize Options"))
+        if (ImGui.CollapsingHeader(Loc.Label("Customize Options")))
         {
             var width = ImGui.GetContentRegionAvail().X;
             using var table = ImRaii.Table("##CustomizeTable", 2, ImGuiTableFlags.Borders | ImGuiTableFlags.Resizable);
-            ImGui.TableSetupColumn("Params", ImGuiTableColumnFlags.WidthFixed, width * 0.75f);
-            ImGui.TableSetupColumn("Data");
+            ImGui.TableSetupColumn(Loc.T("Params"), ImGuiTableColumnFlags.WidthFixed, width * 0.75f);
+            ImGui.TableSetupColumn(Loc.T("Data"));
             ImGui.TableHeadersRow();
 
             ImGui.TableNextRow();

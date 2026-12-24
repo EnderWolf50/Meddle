@@ -9,6 +9,7 @@ using Dalamud.Bindings.ImGui;
 using Meddle.Plugin.Models;
 using Meddle.Plugin.Models.Composer;
 using Meddle.Plugin.Models.Skeletons;
+using Meddle.Plugin.UI;
 using Meddle.Plugin.UI.Layout;
 using Meddle.Utils.Files.Structs.Material;
 using SharpGLTF.Transforms;
@@ -24,7 +25,7 @@ public static class UiUtil
         ImGui.Text(text);
         if (ImGui.IsItemHovered() && copyValue != null)
         {
-            ImGui.SetTooltip($"Click to copy {copyValue}");
+            ImGui.SetTooltip(Loc.F("Click to copy {0}", copyValue));
             if (ImGui.IsItemClicked(ImGuiMouseButton.Left))
             {
                 ImGui.SetClipboardText(copyValue);
@@ -36,17 +37,17 @@ public static class UiUtil
     {
         if (exportTask.IsFaulted)
         {
-            ImGui.TextColored(new Vector4(1, 0, 0, 1), "Export failed");
+            ImGui.TextColored(new Vector4(1, 0, 0, 1), Loc.T("Export failed"));
             ImGui.TextWrapped(exportTask.Exception?.ToString());
         }
         
         if (exportTask.IsCompleted) return;
         
-        ImGui.Text("Export in progress..."); 
+        ImGui.Text(Loc.T("Export in progress...")); 
         ImGui.SameLine();
         using (var disabled = ImRaii.Disabled(cancelToken.IsCancellationRequested))
         {
-            if (ImGui.Button(cancelToken.IsCancellationRequested ? "Cancelling..." : "Cancel"))
+            if (ImGui.Button(cancelToken.IsCancellationRequested ? Loc.T("Cancelling...") : Loc.T("Cancel")))
             {
                 cancelToken.Cancel();
             }
@@ -62,7 +63,7 @@ public static class UiUtil
         void DrawProgressRecursive(ExportProgress rProgress)
         {
             if (rProgress.IsComplete) return;
-            ImGui.Text($"{(rProgress.Name != null ? $"{rProgress.Name} " : null)}Exporting {rProgress.Progress} of {rProgress.Total}");
+            ImGui.Text(Loc.F("{0}Exporting {1} of {2}", rProgress.Name != null ? $"{rProgress.Name} " : null, rProgress.Progress, rProgress.Total));
             ImGui.ProgressBar(rProgress.Progress / (float)rProgress.Total, new Vector2(-1, 0), rProgress.Name ?? "");
             if (rProgress.Children.Count > 0)
             {
@@ -71,7 +72,7 @@ public static class UiUtil
                 {
                     if (child == rProgress)
                     {
-                        ImGui.Text("Recursive progress detected, skipping");
+                        ImGui.Text(Loc.T("Recursive progress detected, skipping"));
                         continue;
                     }
                     DrawProgressRecursive(child);
@@ -96,17 +97,17 @@ public static class UiUtil
     {
         bool changed = false;
         var cacheFileTypes = exportConfiguration.CacheFileTypes;
-        if (EnumExtensions.DrawEnumCombo("Extra Cache Files", ref cacheFileTypes))
+        if (EnumExtensions.DrawEnumCombo(Loc.T("Extra Cache Files"), ref cacheFileTypes))
         {
             exportConfiguration.CacheFileTypes = cacheFileTypes;
             changed = true;
         }
 
         ImGui.SameLine();
-        HintCircle("Select which files to cache when exporting, this is not needed in most cases");
+        HintCircle(Loc.T("Select which files to cache when exporting, this is not needed in most cases"));
 
         var exportType = exportConfiguration.ExportType;
-        if (EnumExtensions.DrawEnumCombo("Export type", ref exportType))
+        if (EnumExtensions.DrawEnumCombo(Loc.T("Export type"), ref exportType))
         {
             exportConfiguration.ExportType = exportType;
             if (exportType == 0)
@@ -118,70 +119,64 @@ public static class UiUtil
         }
         
         ImGui.SameLine();
-        HintCircle("Select the type of export to use, GLTF is recommended for most cases.\n" +
-                   "GLB is a binary version of GLTF, and OBJ is a legacy format that is not recommended for most cases.");
+        HintCircle(Loc.T("Select the type of export to use, GLTF is recommended for most cases.\nGLB is a binary version of GLTF, and OBJ is a legacy format that is not recommended for most cases."));
 
         if (exportType.HasFlag(ExportType.OBJ))
         {
             // draw warning that OBJ is not recommended
-            ImGui.TextColored(new Vector4(1, 0, 0, 1), "OBJ export is not recommended and may not work as expected.");
+            ImGui.TextColored(new Vector4(1, 0, 0, 1), Loc.T("OBJ export is not recommended and may not work as expected."));
         }
 
         if (flags.HasFlag(ExportConfigDrawFlags.ShowExportPose))
         {
             var poseMode = exportConfiguration.PoseMode;
-            if (EnumExtensions.DrawEnumDropDown("Pose Mode", ref poseMode))
+            if (EnumExtensions.DrawEnumDropDown(Loc.T("Pose Mode"), ref poseMode))
             {
                 exportConfiguration.PoseMode = poseMode;
                 changed = true;
             }
             
             ImGui.SameLine();
-            HintCircle($"Reference Pose ({nameof(SkeletonUtils.PoseMode.None)}): Export will not include a pose track.\n" +
-                       $"Reference Pose with Scale ({nameof(SkeletonUtils.PoseMode.LocalScaleOnly)}): Export will include only scaling on the pose track.\n" +
-                       $"[default]Pose ({nameof(SkeletonUtils.PoseMode.Local)}): Export will include scaling, rotation and translation on the pose track.");
+            HintCircle(Loc.F("Reference Pose ({0}): Export will not include a pose track.\nReference Pose with Scale ({1}): Export will include only scaling on the pose track.\n[default]Pose ({2}): Export will include scaling, rotation and translation on the pose track.", nameof(SkeletonUtils.PoseMode.None), nameof(SkeletonUtils.PoseMode.LocalScaleOnly), nameof(SkeletonUtils.PoseMode.Local)));
         }
         
         if (flags.HasFlag(ExportConfigDrawFlags.ShowUseDeformer))
         {
             var useDeformer = exportConfiguration.UseDeformer;
-            if (ImGui.Checkbox("Use Deformer", ref useDeformer))
+            if (ImGui.Checkbox(Loc.T("Use Deformer"), ref useDeformer))
             {
                 exportConfiguration.UseDeformer = useDeformer;
                 changed = true;
             }
         
             ImGui.SameLine();
-            HintCircle("If enabled, the export will use the deformer to export the model.\n" +
-                       "This is recommended for most models, but will result in different deformations based on the race associated with the model.");
+            HintCircle(Loc.T("If enabled, the export will use the deformer to export the model.\nThis is recommended for most models, but will result in different deformations based on the race associated with the model."));
         }
 
         if (flags.HasFlag(ExportConfigDrawFlags.ShowBgPartOptions))
         {
             var skipHiddenBgParts = exportConfiguration.SkipHiddenBgParts;
-            if (ImGui.Checkbox("Remove hidden background parts", ref skipHiddenBgParts))
+            if (ImGui.Checkbox(Loc.T("Remove hidden background parts"), ref skipHiddenBgParts))
             {
                 exportConfiguration.SkipHiddenBgParts = skipHiddenBgParts;
                 changed = true;
             }
         
             ImGui.SameLine();
-            HintCircle("If enabled, the export will skip any models that are not visible in the game.\n" +
-                       "Example: if an arena changes shape throughout an encounter, the export will only include the arena that is currently visible.");
+            HintCircle(Loc.T("If enabled, the export will skip any models that are not visible in the game.\nExample: if an arena changes shape throughout an encounter, the export will only include the arena that is currently visible."));
         }
 
         if (flags.HasFlag(ExportConfigDrawFlags.ShowSubmeshOptions))
         {
             var removeAttributeDisabledSubmeshes = exportConfiguration.RemoveAttributeDisabledSubmeshes;
-            if (ImGui.Checkbox("Remove unused character features", ref removeAttributeDisabledSubmeshes))
+            if (ImGui.Checkbox(Loc.T("Remove unused character features"), ref removeAttributeDisabledSubmeshes))
             {
                 exportConfiguration.RemoveAttributeDisabledSubmeshes = removeAttributeDisabledSubmeshes;
                 changed = true;
             }
 
             ImGui.SameLine();
-            HintCircle("Certain character features can be toggled on and off in the character creator,\n" +
-                       "this will make sure the export only includes the features that are currently enabled.");
+            HintCircle(Loc.T("Certain character features can be toggled on and off in the character creator,\nthis will make sure the export only includes the features that are currently enabled."));
         }
         
         if (flags.HasFlag(ExportConfigDrawFlags.ShowTerrainOptions))
@@ -196,7 +191,7 @@ public static class UiUtil
             ImGui.SameLine();
             
             var limitTerrainExportRange = exportConfiguration.LimitTerrainExportRange;
-            if (ImGui.Checkbox("Limit terrain range", ref limitTerrainExportRange))
+            if (ImGui.Checkbox(Loc.T("Limit terrain range"), ref limitTerrainExportRange))
             {
                 exportConfiguration.LimitTerrainExportRange = limitTerrainExportRange;
                 changed = true;
@@ -204,8 +199,7 @@ public static class UiUtil
             
             ImGui.SameLine();
             
-            HintCircle("If enabled, the export will only include terrain within the specified distance from the player.\n" +
-                       "This is useful for reducing the size of the export, but may result in missing terrain in some areas.");
+            HintCircle(Loc.T("If enabled, the export will only include terrain within the specified distance from the player.\nThis is useful for reducing the size of the export, but may result in missing terrain in some areas."));
         }
 
         // var rootAttachHandling = exportConfiguration.RootAttachHandling;
@@ -220,15 +214,14 @@ public static class UiUtil
         //             "Exclude: Export the root attach separately from the player");
 
         var enableWindingFlip = exportConfiguration.EnableWindingFlip;
-        if (ImGui.Checkbox("Enable Winding Order Flip", ref enableWindingFlip))
+        if (ImGui.Checkbox(Loc.T("Enable Winding Order Flip"), ref enableWindingFlip))
         {
             exportConfiguration.EnableWindingFlip = enableWindingFlip;
             changed = true;
         }
 
         ImGui.SameLine();
-        HintCircle("Automatically flips triangle winding order when face normals don't match vertex normals.\n" +
-                   "Enable this if exported models have inverted or incorrect face normals.");
+        HintCircle(Loc.T("Automatically flips triangle winding order when face normals don't match vertex normals.\nEnable this if exported models have inverted or incorrect face normals."));
 
         return changed;
     }
@@ -251,32 +244,32 @@ public static class UiUtil
     {
         if (customize == null)
         {
-            ImGui.Text("No CustomizeParameter");
+            ImGui.Text(Loc.T("No CustomizeParameter"));
             return;
         }
-        ImGui.ColorEdit3("Skin Color", ref customize.SkinColor, ImGuiColorEditFlags.NoInputs);
-        ImGui.ColorEdit4("Lip Color", ref customize.LipColor, ImGuiColorEditFlags.NoInputs);
-        ImGui.ColorEdit3("Main Color", ref customize.MainColor, ImGuiColorEditFlags.NoInputs);
-        ImGui.ColorEdit3("Mesh Color", ref customize.MeshColor, ImGuiColorEditFlags.NoInputs);
-        ImGui.ColorEdit4("Left Color", ref customize.LeftColor, ImGuiColorEditFlags.NoInputs);
-        ImGui.ColorEdit4("Right Color", ref customize.RightColor, ImGuiColorEditFlags.NoInputs);
-        ImGui.ColorEdit3("Option Color", ref customize.OptionColor, ImGuiColorEditFlags.NoInputs);
-        ImGui.ColorEdit4("DecalColor", ref customize.DecalColor, ImGuiColorEditFlags.NoInputs);
+        ImGui.ColorEdit3(Loc.T("Skin Color"), ref customize.SkinColor, ImGuiColorEditFlags.NoInputs);
+        ImGui.ColorEdit4(Loc.T("Lip Color"), ref customize.LipColor, ImGuiColorEditFlags.NoInputs);
+        ImGui.ColorEdit3(Loc.T("Main Color"), ref customize.MainColor, ImGuiColorEditFlags.NoInputs);
+        ImGui.ColorEdit3(Loc.T("Mesh Color"), ref customize.MeshColor, ImGuiColorEditFlags.NoInputs);
+        ImGui.ColorEdit4(Loc.T("Left Color"), ref customize.LeftColor, ImGuiColorEditFlags.NoInputs);
+        ImGui.ColorEdit4(Loc.T("Right Color"), ref customize.RightColor, ImGuiColorEditFlags.NoInputs);
+        ImGui.ColorEdit3(Loc.T("Option Color"), ref customize.OptionColor, ImGuiColorEditFlags.NoInputs);
+        ImGui.ColorEdit4(Loc.T("DecalColor"), ref customize.DecalColor, ImGuiColorEditFlags.NoInputs);
         using var width = ImRaii.ItemWidth(100);
-        ImGui.InputFloat("Face Paint UV Offset", ref customize.FacePaintUvOffset, flags: ImGuiInputTextFlags.ReadOnly);
-        ImGui.InputFloat("Face Paint UV Multiplier", ref customize.FacePaintUvMultiplier, flags: ImGuiInputTextFlags.ReadOnly);
+        ImGui.InputFloat(Loc.T("Face Paint UV Offset"), ref customize.FacePaintUvOffset, flags: ImGuiInputTextFlags.ReadOnly);
+        ImGui.InputFloat(Loc.T("Face Paint UV Multiplier"), ref customize.FacePaintUvMultiplier, flags: ImGuiInputTextFlags.ReadOnly);
     }
     
     public static void DrawCustomizeData(CustomizeData? customize)
     {
         if (customize == null)
         {
-            ImGui.Text("No CustomizeData");
+            ImGui.Text(Loc.T("No CustomizeData"));
             return;
         }
-        ImGui.Text($"Lipstick: {customize.LipStick}");
-        ImGui.Text($"Highlights: {customize.Highlights}");
-        ImGui.Text($"FacePaintReversed: {customize.FacePaintReversed}");
+        ImGui.Text(Loc.F("Lipstick: {0}", customize.LipStick.ToLabel()));
+        ImGui.Text(Loc.F("Highlights: {0}", customize.Highlights.ToLabel()));
+        ImGui.Text(Loc.F("FacePaintReversed: {0}", customize.FacePaintReversed.ToLabel()));
     }
 
     public static void DrawColorTable(IColorTableSet table)
@@ -287,7 +280,7 @@ public static class UiUtil
         }
         else
         {
-            ImGui.Text("Unsupported ColorTableSet");
+            ImGui.Text(Loc.T("Unsupported ColorTableSet"));
         }
     }
 
@@ -379,7 +372,7 @@ public static class UiUtil
 
         foreach (var (name, width, flags, _) in ColumnDefs)
         {
-            ImGui.TableSetupColumn(name, flags, width);
+            ImGui.TableSetupColumn(Loc.T(name), flags, width);
         }
 
         ImGui.TableHeadersRow();
@@ -401,32 +394,32 @@ public static class UiUtil
     {
         if (characterPointer == null || characterPointer.Value == null)
         {
-            ImGui.Text("Character is null");
+            ImGui.Text(Loc.T("Character is null"));
             return;
         }
 
         var drawObject = characterPointer.Value->GameObject.GetDrawObject();
         if (drawObject == null)
         {
-            ImGui.Text("DrawObject is null");
+            ImGui.Text(Loc.T("DrawObject is null"));
             return;
         }
 
         var objectType = drawObject->GetObjectType();
         if (objectType != ObjectType.CharacterBase)
         {
-            ImGui.Text($"Character is not a CharacterBase ({objectType})");
+            ImGui.Text(Loc.F("Character is not a CharacterBase ({0})", objectType));
             return;
         }
 
         using var table = ImRaii.Table("AttachTable", 3, ImGuiTableFlags.Borders | ImGuiTableFlags.Resizable);
-        ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.WidthFixed, 100);
-        ImGui.TableSetupColumn("Model Type", ImGuiTableColumnFlags.WidthFixed, 100);
-        ImGui.TableSetupColumn("Skeleton");
+        ImGui.TableSetupColumn(Loc.T("Name"), ImGuiTableColumnFlags.WidthFixed, 100);
+        ImGui.TableSetupColumn(Loc.T("Model Type"), ImGuiTableColumnFlags.WidthFixed, 100);
+        ImGui.TableSetupColumn(Loc.T("Skeleton"));
         ImGui.TableHeadersRow();
 
         var cBase = (CharacterBase*)characterPointer.Value->GameObject.DrawObject;
-        DrawCharacterBase(cBase, "Main");
+        DrawCharacterBase(cBase, Loc.T("Main"));
         DrawOrnamentContainer(characterPointer.Value->OrnamentData);
         //DrawCompanionContainer(characterPointer.Value->CompanionData);
         DrawMountContainer(characterPointer.Value->Mount);
@@ -437,14 +430,14 @@ public static class UiUtil
     {
         if (drawDataContainer.OwnerObject == null)
         {
-            ImGui.Text("[DrawDataContainer] Owner is null");
+            ImGui.Text(Loc.T("[DrawDataContainer] Owner is null"));
             return;
         }
 
         var ownerObject = drawDataContainer.OwnerObject;
         if (ownerObject == null)
         {
-            ImGui.Text("[DrawDataContainer] Owner is null");
+            ImGui.Text(Loc.T("[DrawDataContainer] Owner is null"));
             return;
         }
 
@@ -460,11 +453,11 @@ public static class UiUtil
             var objectType = weaponDrawObject->GetObjectType();
             if (objectType != ObjectType.CharacterBase)
             {
-                ImGui.Text($"[Weapon:{weapon.ModelId.Id}] Weapon is not a CharacterBase ({objectType})");
+                ImGui.Text(Loc.F("[Weapon:{0}] Weapon is not a CharacterBase ({1})", weapon.ModelId.Id, objectType));
                 return;
             }
 
-            DrawCharacterBase((CharacterBase*)weaponDrawObject, "Weapon");
+            DrawCharacterBase((CharacterBase*)weaponDrawObject, Loc.T("Weapon"));
         }
     }
 
@@ -473,7 +466,7 @@ public static class UiUtil
         var owner = companionContainer.OwnerObject;
         if (owner == null)
         {
-            ImGui.Text($"[Companion:{companionContainer.CompanionId}] Owner is null");
+            ImGui.Text(Loc.F("[Companion:{0}] Owner is null", companionContainer.CompanionId));
             return;
         }
 
@@ -486,11 +479,11 @@ public static class UiUtil
         var objectType = companion->DrawObject->GetObjectType();
         if (objectType != ObjectType.CharacterBase)
         {
-            ImGui.Text($"[Companion:{companionContainer.CompanionId}] Companion is not a CharacterBase ({objectType})");
+            ImGui.Text(Loc.F("[Companion:{0}] Companion is not a CharacterBase ({1})", companionContainer.CompanionId, objectType));
             return;
         }
 
-        DrawCharacterBase((CharacterBase*)companion->DrawObject, "Companion");
+        DrawCharacterBase((CharacterBase*)companion->DrawObject, Loc.T("Companion"));
     }
 
     private static unsafe void DrawMountContainer(MountContainer mountContainer)
@@ -498,7 +491,7 @@ public static class UiUtil
         var owner = mountContainer.OwnerObject;
         if (owner == null)
         {
-            ImGui.Text($"[Mount:{mountContainer.MountId}] Owner is null");
+            ImGui.Text(Loc.F("[Mount:{0}] Owner is null", mountContainer.MountId));
             return;
         }
 
@@ -511,18 +504,18 @@ public static class UiUtil
         var drawObject = mount->DrawObject;
         if (drawObject == null)
         {
-            ImGui.Text($"[Mount:{mountContainer.MountId}] DrawObject is null");
+            ImGui.Text(Loc.F("[Mount:{0}] DrawObject is null", mountContainer.MountId));
             return;
         }
 
         var objectType = drawObject->GetObjectType();
         if (objectType != ObjectType.CharacterBase)
         {
-            ImGui.Text($"[Mount:{mountContainer.MountId}] Mount is not a CharacterBase ({objectType})");
+            ImGui.Text(Loc.F("[Mount:{0}] Mount is not a CharacterBase ({1})", mountContainer.MountId, objectType));
             return;
         }
 
-        DrawCharacterBase((CharacterBase*)drawObject, "Mount");
+        DrawCharacterBase((CharacterBase*)drawObject, Loc.T("Mount"));
     }
 
     private static unsafe void DrawOrnamentContainer(OrnamentContainer ornamentContainer)
@@ -530,7 +523,7 @@ public static class UiUtil
         var owner = ornamentContainer.OwnerObject;
         if (owner == null)
         {
-            ImGui.Text($"[Ornament:{ornamentContainer.OrnamentId}] Owner is null");
+            ImGui.Text(Loc.F("[Ornament:{0}] Owner is null", ornamentContainer.OrnamentId));
             return;
         }
 
@@ -540,7 +533,7 @@ public static class UiUtil
             return;
         }
 
-        DrawCharacterBase((CharacterBase*)ornament->DrawObject, "Ornament");
+        DrawCharacterBase((CharacterBase*)ornament->DrawObject, Loc.T("Ornament"));
     }
 
     private static unsafe void DrawCharacterBase(Pointer<CharacterBase> characterPointer, string name)
@@ -560,17 +553,17 @@ public static class UiUtil
         }
         catch (Exception e)
         {
-            ImGui.Text($"Failed to parse attach: {e}");
+            ImGui.Text(Loc.F("Failed to parse attach: {0}", e));
             return;
         }
 
         var modelType = character->GetModelType();
         var attachType = attachPoint.ExecuteType switch
         {
-            0 => "Root",
-            3 => "Owner Attach",
-            4 => "Skeleton Attach",
-            _ => "Unknown"
+            0 => Loc.T("Root"),
+            3 => Loc.T("Owner Attach"),
+            4 => Loc.T("Skeleton Attach"),
+            _ => Loc.T("Unknown")
         };
 
 
@@ -578,7 +571,7 @@ public static class UiUtil
         ImGui.TableSetColumnIndex(0);
         ImGui.Text(name);
         ImGui.TableSetColumnIndex(1);
-        ImGui.Text(modelType.ToString());
+        ImGui.Text(modelType.ToLabel());
         ImGui.TableSetColumnIndex(2);
 
         string attachHeader;
@@ -586,7 +579,7 @@ public static class UiUtil
         {
             var attachedPartialSkeleton = attachPoint.OwnerSkeleton!.PartialSkeletons[attachPoint.PartialSkeletonIdx];
             var boneName = attachedPartialSkeleton.HkSkeleton!.BoneNames[(int)attachPoint.BoneIdx];
-            attachHeader = $"[{attachPoint.ExecuteType}]{attachType} at {boneName}";
+            attachHeader = Loc.F("[{0}]{1} at {2}", attachPoint.ExecuteType, attachType, boneName);
         }
         else
         {
@@ -597,14 +590,14 @@ public static class UiUtil
             using var attachId = ImRaii.PushId($"{(nint)character:X8}_Attach");
             DrawAttachInfo(character, attachPoint);
             if (attachPoint.TargetSkeleton != null &&
-                ImGui.CollapsingHeader($"Target Skeleton {(nint)attach.TargetSkeleton:X8}"))
+                ImGui.CollapsingHeader(Loc.F("Target Skeleton {0:X8}", (nint)attach.TargetSkeleton)))
             {
                 using var id = ImRaii.PushId($"{(nint)character:X8}_Target");
                 DrawSkeleton(attachPoint.TargetSkeleton);
             }
 
             if (attachPoint.OwnerSkeleton != null &&
-                ImGui.CollapsingHeader($"Owner Skeleton {(nint)attach.OwnerSkeleton:X8}"))
+                ImGui.CollapsingHeader(Loc.F("Owner Skeleton {0:X8}", (nint)attach.OwnerSkeleton)))
             {
                 using var id = ImRaii.PushId($"{(nint)character:X8}_Owner");
                 DrawSkeleton(attachPoint.OwnerSkeleton);
@@ -622,23 +615,23 @@ public static class UiUtil
         var scale = character->Scale;
         var aTransform = new AffineTransform(scale, rotation, position);
         var transform = new Transform(aTransform);
-        ImGui.Text($"Attachment Count: {attachPoint.AttachmentCount}");
-        ImGui.Text($"ExecuteType: {attachPoint.ExecuteType}");
-        ImGui.Text($"SkeletonIdx: {attachPoint.PartialSkeletonIdx}");
-        ImGui.Text($"BoneIdx: {attachPoint.BoneIdx}");
-        ImGui.Text($"World Transform: {transform}");
-        ImGui.Text($"Root: {attachPoint.OffsetTransform?.ToString() ?? "None"}");
+        ImGui.Text(Loc.F("Attachment Count: {0}", attachPoint.AttachmentCount));
+        ImGui.Text(Loc.F("ExecuteType: {0}", attachPoint.ExecuteType));
+        ImGui.Text(Loc.F("SkeletonIdx: {0}", attachPoint.PartialSkeletonIdx));
+        ImGui.Text(Loc.F("BoneIdx: {0}", attachPoint.BoneIdx));
+        ImGui.Text(Loc.F("World Transform: {0}", transform));
+        ImGui.Text(Loc.F("Root: {0}", attachPoint.OffsetTransform?.ToString() ?? Loc.T("None")));
         if (attachPoint.TargetSkeleton != null)
         {
-            ImGui.Text($"Skeleton Transform: {attachPoint.TargetSkeleton.Transform}");
-            ImGui.Text($"Partial Skeletons: {attachPoint.TargetSkeleton.PartialSkeletons.Count}");
+            ImGui.Text(Loc.F("Skeleton Transform: {0}", attachPoint.TargetSkeleton.Transform));
+            ImGui.Text(Loc.F("Partial Skeletons: {0}", attachPoint.TargetSkeleton.PartialSkeletons.Count));
             DrawSkeleton(attachPoint.TargetSkeleton);
         }
         else
         {
             var characterSkeleton = characterPointer.GetParsedSkeleton();
-            ImGui.Text($"Skeleton Transform: {characterSkeleton.Transform}");
-            ImGui.Text($"Partial Skeletons: {characterSkeleton.PartialSkeletons.Count}");
+            ImGui.Text(Loc.F("Skeleton Transform: {0}", characterSkeleton.Transform));
+            ImGui.Text(Loc.F("Partial Skeletons: {0}", characterSkeleton.PartialSkeletons.Count));
             DrawSkeleton(characterSkeleton);
         }
     }
@@ -654,40 +647,40 @@ public static class UiUtil
             }
 
             using var partialId = ImRaii.PushId(i);
-            if (ImGui.CollapsingHeader($"[{i}]Partial: {partial.HandlePath}"))
+            if (ImGui.CollapsingHeader(Loc.F("[{0}]Partial: {1}", i, partial.HandlePath)))
             {
-                ImGui.Text($"Connected Bone Index: {partial.ConnectedBoneIndex}");
+                ImGui.Text(Loc.F("Connected Bone Index: {0}", partial.ConnectedBoneIndex));
                 var poseData = partial.Poses.FirstOrDefault();
                 if (poseData == null) continue;
                 for (var j = 0; j < poseData.Pose.Count; j++)
                 {
                     var transform = poseData.Pose[j];
-                    var boneName = partial.HkSkeleton?.BoneNames[j] ?? "Bone";
+                    var boneName = partial.HkSkeleton?.BoneNames[j] ?? Loc.T("Bone");
                     ImGui.Text($"[{j}]{boneName} {transform}");
                     if (ImGui.IsItemHovered())
                     {
                         var parent = partial.HkSkeleton?.BoneParents[j] ?? -1;
                         if (parent != -1)
                         {
-                            var parentName = partial.HkSkeleton?.BoneNames[parent] ?? "Bone";
-                            ImGui.SetTooltip($"Parent: {parentName} ({parent})");
+                            var parentName = partial.HkSkeleton?.BoneNames[parent] ?? Loc.T("Bone");
+                            ImGui.SetTooltip(Loc.F("Parent: {0} ({1})", parentName, parent));
                         }
                         else
                         {
-                            ImGui.SetTooltip("No Parent");
+                            ImGui.SetTooltip(Loc.T("No Parent"));
                         }
                     }
                 }
             }
 
-            if (ImGui.CollapsingHeader($"[{i}]Partial tree: {partial.HandlePath}"))
+            if (ImGui.CollapsingHeader(Loc.F("[{0}]Partial tree: {1}", i, partial.HandlePath)))
             {
-                ImGui.Text($"Connected Bone Index: {partial.ConnectedBoneIndex}");
+                ImGui.Text(Loc.F("Connected Bone Index: {0}", partial.ConnectedBoneIndex));
                 for (var poseIdx = 0; poseIdx < partial.Poses.Count; poseIdx++)
                 {
                     using var poseId = ImRaii.PushId(poseIdx);
                     var pose = partial.Poses[poseIdx];
-                    if (ImGui.CollapsingHeader($"Pose: {poseIdx}"))
+                    if (ImGui.CollapsingHeader(Loc.F("Pose: {0}", poseIdx)))
                     {
                         var roots = new List<int>();
                         for (var j = 0; j < pose.Pose.Count; j++)
@@ -711,7 +704,7 @@ public static class UiUtil
 
     private static void DrawBoneTree(ParsedPartialSkeleton partial, ParsedHkaPose pose, int root)
     {
-        var boneName = partial.HkSkeleton?.BoneNames[root] ?? "Bone";
+        var boneName = partial.HkSkeleton?.BoneNames[root] ?? Loc.T("Bone");
         var transform = pose.Pose[root];
 
         var children = new List<int>();

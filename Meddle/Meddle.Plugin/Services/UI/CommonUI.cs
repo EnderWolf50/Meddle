@@ -8,6 +8,7 @@ using FFXIVClientStructs.FFXIV.Client.Game.Character;
 using FFXIVClientStructs.FFXIV.Client.Game.Object;
 using FFXIVClientStructs.FFXIV.Client.Graphics.Scene;
 using Dalamud.Bindings.ImGui;
+using Meddle.Plugin.UI;
 using Meddle.Plugin.Utils;
 using ObjectKind = Dalamud.Game.ClientState.Objects.Enums.ObjectKind;
 
@@ -50,7 +51,7 @@ public class CommonUi : IDisposable, IService
     {
         ICharacter[] objects = GetCharacters(flags);
 
-        ImGui.Text("Select Characters");
+        ImGui.Text(Loc.T("Select Characters"));
         var selected = new List<ICharacter>();
         var notSelected = new List<ICharacter>();
         foreach (var character in objects)
@@ -81,7 +82,7 @@ public class CommonUi : IDisposable, IService
             ImGui.Text(displayText);
         }
 
-        using var combo = ImRaii.Combo("##MultiCharacter", $"{selectedCharacters.Count} Selected");
+        using var combo = ImRaii.Combo("##MultiCharacter", Loc.F("{0} Selected", selectedCharacters.Count));
         if (combo)
         {
             foreach (var character in notSelected)
@@ -119,13 +120,13 @@ public class CommonUi : IDisposable, IService
 
         selectedCharacter ??= objects.FirstOrDefault() ?? clientState.LocalPlayer;
 
-        ImGui.Text("Select Character");
+        ImGui.Text(Loc.T("Select Character"));
         if (selectedCharacter?.IsValid() == false && clientState.LocalPlayer != null)
         {
             selectedCharacter = null;
         }
 
-        var preview = selectedCharacter != null ? GetCharacterDisplayText(selectedCharacter, true, true) : "None";
+        var preview = selectedCharacter != null ? GetCharacterDisplayText(selectedCharacter, true, true) : Loc.T("None");
         using (var combo = ImRaii.Combo("##Character", preview))
         {
             if (combo)
@@ -141,7 +142,7 @@ public class CommonUi : IDisposable, IService
         }
         
         ImGui.SameLine();
-        ImGui.Checkbox("Select Target", ref selectTarget);
+        ImGui.Checkbox(Loc.T("Select Target"), ref selectTarget);
         
         if (selectTarget)
         {
@@ -154,7 +155,7 @@ public class CommonUi : IDisposable, IService
                 }
                 else
                 {
-                    ImGui.Text("Target is not a valid character");
+                    ImGui.Text(Loc.T("Target is not a valid character"));
                 }
             }
         }
@@ -167,7 +168,7 @@ public class CommonUi : IDisposable, IService
             {
                 using (ImRaii.PushColor(ImGuiCol.Text, new Vector4(1, 1, 0, 1)))
                 {
-                    ImGui.Text("Character is not visible");
+                    ImGui.Text(Loc.T("Character is not visible"));
                 }
 
                 if (clientState.IsGPosing)
@@ -181,8 +182,7 @@ public class CommonUi : IDisposable, IService
                     {
                         ImGui.BeginTooltip();
                         ImGui.Text(
-                            "When in gpose, copies of targetable actors are created, " +
-                            "if you're not expecting this, try selecting the character from the list again");
+                            Loc.T("When in gpose, copies of targetable actors are created, if you're not expecting this, try selecting the character from the list again"));
                         ImGui.EndTooltip();
                     }
                 }
@@ -194,7 +194,7 @@ public class CommonUi : IDisposable, IService
     {
         if (!obj.IsValid())
         {
-            return $"Invalid Object";
+            return Loc.T("Invalid Object");
         }
         
         string suffix = includeId 
@@ -203,10 +203,10 @@ public class CommonUi : IDisposable, IService
         
         var drawObject = ((GameObject*)obj.Address)->DrawObject;
         if (drawObject == null)
-            return $"Invalid Character{suffix}";
+            return Loc.T("Invalid Character") + suffix;
 
         if (drawObject->Object.GetObjectType() != ObjectType.CharacterBase)
-            return $"Invalid Character{suffix}";
+            return Loc.T("Invalid Character") + suffix;
 
         var modelType = ((CharacterBase*)drawObject)->GetModelType();
 
@@ -224,8 +224,8 @@ public class CommonUi : IDisposable, IService
             : string.Empty;
         
         return
-            $"{prefix}[{obj.ObjectKind}][{modelType}] - " +
-            $"{(string.IsNullOrWhiteSpace(name) ? "Unnamed" : name)}" +
+            $"{prefix}[{obj.ObjectKind.ToLabel()}][{modelType.ToLabel()}] - " +
+            $"{(string.IsNullOrWhiteSpace(name) ? Loc.T("Unnamed") : name)}" +
             $"{distanceText}{suffix}";
     }
 

@@ -72,60 +72,60 @@ public partial class LayoutWindow
         {
             if (instance is IPathInstance pathInstance)
             {
-                ImGui.Text($"Path: {pathInstance.Path.FullPath}");
+                ImGui.Text(Loc.F("Path: {0}", pathInstance.Path.FullPath));
                 if (pathInstance.Path.GamePath != pathInstance.Path.FullPath)
                 {
-                    ImGui.Text($"Game Path: {pathInstance.Path.GamePath}");
+                    ImGui.Text(Loc.F("Game Path: {0}", pathInstance.Path.GamePath));
                 }
             }
         }
         
-        ImGui.Text($"Pos: {instance.Transform.Translation.ToFormatted()} Rot: {instance.Transform.Rotation.ToFormatted()} Scale: {instance.Transform.Scale.ToFormatted()}");
+        ImGui.Text(Loc.F("Pos: {0} Rot: {1} Scale: {2}", instance.Transform.Translation.ToFormatted(), instance.Transform.Rotation.ToFormatted(), instance.Transform.Scale.ToFormatted()));
 
         if (extras)
         {
             if (instance is ParsedUnsupportedInstance unsupportedInstance)
             {
-                ImGui.Text($"Instance Type: {unsupportedInstance.InstanceType}");
+                ImGui.Text(Loc.F("Instance Type: {0}", unsupportedInstance.InstanceType));
             }
 
             if (instance is ParsedHousingInstance housingInstance)
             {
-                ImGui.Text($"Housing: {housingInstance.Name}");
-                ImGui.Text($"Kind: {housingInstance.Kind}");
+                ImGui.Text(Loc.F("Housing: {0}", housingInstance.Name));
+                ImGui.Text(Loc.F("Kind: {0}", housingInstance.Kind.ToLabel()));
 
                 if (housingInstance.Stain != null)
                 {
-                    ImGui.Text($"Stain ({housingInstance.Stain.RowId})");
+                    ImGui.Text(Loc.F("Stain ({0})", housingInstance.Stain.RowId));
                     ImGui.SameLine();
-                    ImGui.ColorButton("Stain", housingInstance.Stain.Color);
+                    ImGui.ColorButton(Loc.T("Stain"), housingInstance.Stain.Color);
                 }
                 else
                 {
-                    ImGui.Text($"Stain (Default:{housingInstance.DefaultStain.RowId})");
+                    ImGui.Text(Loc.F("Stain (Default:{0})", housingInstance.DefaultStain.RowId));
                     ImGui.SameLine();
-                    ImGui.ColorButton("Stain", housingInstance.DefaultStain.Color);
+                    ImGui.ColorButton(Loc.T("Stain"), housingInstance.DefaultStain.Color);
                 }
             }
 
             if (instance is ParsedLightInstance lightInstance)
             {
-                ImGui.Text($"Light Type: {lightInstance.Light.LightType}");
+                ImGui.Text(Loc.F("Light Type: {0}", lightInstance.Light.LightType.ToLabel()));
                 ImGui.ColorButton(
-                    "Color", new Vector4(lightInstance.Light.Color.Rgb, lightInstance.Light.Color.Intensity));
+                    Loc.T("Color"), new Vector4(lightInstance.Light.Color.Rgb, lightInstance.Light.Color.Intensity));
                 ImGui.SameLine();
                 ImGui.Text($"HDR: {lightInstance.Light.Color._vec3.ToFormatted()}");
                 ImGui.SameLine();
                 ImGui.Text($"RGB: {lightInstance.Light.Color.Rgb.ToFormatted()}");
                 ImGui.SameLine();
-                ImGui.Text($"Intensity: {lightInstance.Light.Color.Intensity}");
-                ImGui.Text($"Range: {lightInstance.Light.Range}");
+                ImGui.Text(Loc.F("Intensity: {0}", lightInstance.Light.Color.Intensity));
+                ImGui.Text(Loc.F("Range: {0}", lightInstance.Light.Range));
             }
 
             if (instance is ParsedCharacterInstance characterInstance)
             {
-                ImGui.Text($"Character: {characterInstance.Name}");
-                ImGui.Text($"Kind: {characterInstance.Kind}");
+                ImGui.Text(Loc.F("Character: {0}", characterInstance.Name));
+                ImGui.Text(Loc.F("Kind: {0}", characterInstance.Kind.ToLabel()));
             }
         }
 
@@ -149,7 +149,7 @@ public partial class LayoutWindow
             {
                 using var childIndent = ImRaii.PushIndent();
                 var childArray = childGroup.ToArray();
-                ImGui.Text($"{childGroup.Key.type}: {childGroup.Count()}");
+                ImGui.Text($"{childGroup.Key.type.ToLabel()}: {childGroup.Count()}");
                 for (var i = 0; i < childArray.Length; i++)
                 {
                     var child = childArray[i];

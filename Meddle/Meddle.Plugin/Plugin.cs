@@ -21,6 +21,7 @@ public sealed class Plugin : IDalamudPlugin
 
     public Plugin(IDalamudPluginInterface pluginInterface)
     {
+        Loc.Init(pluginInterface);
         var service = new Service();
         pluginInterface.Inject(service);
         
@@ -86,5 +87,6 @@ public sealed class Plugin : IDalamudPlugin
         app?.Dispose();
         pluginLog.LogDebug("Plugin disposed");
         Alloc.Dispose();
+        Loc.Dispose();
     }
 }

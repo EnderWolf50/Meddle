@@ -41,12 +41,12 @@ public sealed class MainWindow : MeddleWindowBase
     {
         if (ImGui.BeginMenuBar())
         {
-            if (config.DisplayDebugInfo && ImGui.MenuItem("Debug"))
+            if (config.DisplayDebugInfo && ImGui.MenuItem(Loc.T("Debug")))
             {
                 debugWindow.IsOpen = true;
             }
             
-            if (ImGui.MenuItem("Blender Addon"))
+            if (ImGui.MenuItem(Loc.T("Blender Addon")))
             {
                 Process.Start(new ProcessStartInfo
                 {
@@ -70,7 +70,7 @@ public sealed class MainWindow : MeddleWindowBase
                 });
             }
             
-            if (ImGui.MenuItem("Bug Report"))
+            if (ImGui.MenuItem(Loc.T("Bug Report")))
             {
                 Process.Start(new ProcessStartInfo
                 {
@@ -78,7 +78,7 @@ public sealed class MainWindow : MeddleWindowBase
                 });
             }
             
-            if (ImGui.MenuItem("Updates"))
+            if (ImGui.MenuItem(Loc.T("Updates")))
             {
                 updateWindow.IsOpen = true;
             }

@@ -1,0 +1,1857 @@
+id	file	line	state	priority	en	terms	zh	note
+4f27638a99	Meddle/Meddle.Plugin/Configuration.cs	50	preserve	-	TextureMode is only ever Raw as baking is no longer supported			
+89cf497d17	Meddle/Meddle.Plugin/Configuration.cs	54	preserve	-	Use PoseMode instead			
+06e8134853	Meddle/Meddle.Plugin/Meddle.Plugin.json	4	hardcoded	P0	Did I mention I'm a model? Export models to glTF format.	model=模型#glossary	我有說過我是模特兒嗎？將模型匯出為 glTF 格式。	
+5df019e4c7	Meddle/Meddle.Plugin/Meddle.Plugin.json	5	hardcoded	P0	Export models to glTF format.		將模型匯出為 glTF 格式。	
+fa7c996ed2	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	15	preserve	-	array_textures			
+1bc52f4577	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	23	preserve	-	chara/common/texture/sphere_d_array.tex	texture=貼圖#glossary		
+4453fcdc7e	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	24	log	-	Failed to load catchlight texture			
+d2078bb3e0	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	26	preserve	-	chara/common/texture/sphere_d_array	texture=貼圖#glossary		
+5c9678e1ad	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	32	preserve	-	sphere_d_array.{0}.png			
+280a2f702a	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	35	preserve	-	sphere_d_array			
+d4945bf53c	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	41	preserve	-	chara/common/texture/tile_norm_array.tex	texture=貼圖#glossary		
+c07be0a34f	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	42	log	-	Failed to load tile norm texture			
+2dc72c32a4	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	44	preserve	-	chara/common/texture/tile_norm_array	texture=貼圖#glossary		
+b263578471	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	50	preserve	-	tile_norm_array.{0}.png			
+923d57ba45	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	53	preserve	-	chara/common/texture/tile_orb_array.tex	texture=貼圖#glossary		
+3ac5a06819	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	54	log	-	Failed to load tile orb texture			
+849cdbb54d	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	56	preserve	-	chara/common/texture/tile_orb_array	texture=貼圖#glossary		
+91d43e3427	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	62	preserve	-	tile_orb_array.{0}.png			
+be81215e81	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	65	preserve	-	tile_norm_array			
+7e7ee7e50a	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	66	preserve	-	tile_orb_array			
+aa10de31cb	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	72	preserve	-	bgcommon/texture/sphere_d_array.tex	texture=貼圖#glossary		
+d42a67950d	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	73	log	-	Failed to load catchlight texture			
+757e351264	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	75	preserve	-	bgcommon/texture/sphere_d_array	texture=貼圖#glossary		
+743300542c	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	82	preserve	-	sphere_d_array.{0}.png			
+87312f1ae8	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	85	preserve	-	sphere_d_array			
+3da577b4e3	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	91	preserve	-	bgcommon/nature/detail/texture/detail_d_array.tex	texture=貼圖#glossary		
+914a2421c1	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	92	log	-	Failed to load detail diffuse texture			
+fee0693462	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	94	preserve	-	bgcommon/nature/detail/texture/detail_d_array	texture=貼圖#glossary		
+1b48a1c54c	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	101	preserve	-	detail_d_array.{0}.png			
+b012487481	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	104	preserve	-	bgcommon/nature/detail/texture/detail_n_array.tex	texture=貼圖#glossary		
+9e25be9f5a	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	105	log	-	Failed to load tile orb texture			
+a3a5292b1e	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	107	preserve	-	bgcommon/nature/detail/texture/detail_n_array	texture=貼圖#glossary		
+757ef604a8	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	114	preserve	-	detail_n_array.{0}.png			
+e9d77df5c0	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	117	preserve	-	detail_d_array			
+319e7ee5b4	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	118	preserve	-	detail_n_array			
+ac556cc70f	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	150	preserve	-	{0}.{1}x{2}.vertical.png			
+13144cdf9b	Meddle/Meddle.Plugin/Models/Composer/ArrayTextureUtil.cs	155	log	-	Saved vertical array texture to {Path}			
+66470102d3	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	37	preserve	-	cache			
+47ecbffcf3	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	44	parser	-	b0003_top			
+1acc4ea708	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	46	log	-	Skipping model {ModelPath}			
+7b358854c9	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	51	log	-	Loaded model {modelPath}			
+0e84279182	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	58	preserve	-	null			
+86ed115762	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	83	log	-	Failed to load material\n{Message}\n{MaterialInfo}			
+c26a371523	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	86	preserve	-	error			
+a1ce1307a0	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	101	log	-	Failed to get deformer pbd {0} returned null			
+fb3bd82d38	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	107	log	-	Using deformer pbd {Path}			
+4ec250dccb	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	129	preserve	-	modelGamePath			
+d7050ba94d	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	130	preserve	-	modelFullPath			
+517af8b023	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	131	preserve	-	meshShapes			
+563261f8fc	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	131	preserve	-	,			
+0abda46c93	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	131	preserve	-				
+0a005571e7	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	132	preserve	-	modelEnabledAttributes			
+fde23b426c	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	132	preserve	-	,			
+7739b9dc8c	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	133	preserve	-	modelAttributes			
+932657fd9e	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	133	preserve	-	,			
+9121089577	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	134	preserve	-	nodeType			
+99930697e3	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	134	preserve	-	CharacterMesh			
+f0aff418ae	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	139	preserve	-	modelDeformFromName			
+ae331ca04f	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	140	preserve	-	modelDeformToName			
+acb4bac395	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	141	preserve	-	modelDeformFromId			
+9c1912fce2	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	142	preserve	-	modelDeformToId			
+01bf2cf942	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	146	preserve	-	modelDeformFromName			
+358280d02c	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	146	preserve	-				
+ec65a9f35b	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	147	preserve	-	modelDeformToName			
+41fc85ebc6	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	147	preserve	-				
+5f41e2c7ba	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	148	preserve	-	modelDeformFromId			
+ef55b13928	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	148	preserve	-				
+7922ac1a34	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	149	preserve	-	modelDeformToId			
+7a25457815	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	149	preserve	-				
+5f5ea8237d	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	210	log	-	Root bone not found			
+54682f296a	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	213	log	-	Attaching {AttachName} to {RootBone}			
+c1ffa595e2	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	225	parser	-	pose			
+d7579c1ffc	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	227	preserve	-	pose	pose=姿勢#glossary		
+a30994f24c	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	228	preserve	-	pose	pose=姿勢#glossary		
+ff6c4ce22a	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	229	preserve	-	pose	pose=姿勢#glossary		
+9e196d1e91	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	268	log	-	Root attach not found			
+b10a21fe04	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	272	log	-	Root attach found			
+14051618d5	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	274	translate	P1	Root attach		根附加物	
+34a041daa7	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	284	log	-	Root bone not found			
+297af9e945	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	297	parser	-	pose			
+13a815834e	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	299	preserve	-	pose	pose=姿勢#glossary		
+aafae568d2	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	300	preserve	-	pose	pose=姿勢#glossary		
+b71d89d90b	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	301	preserve	-	pose	pose=姿勢#glossary		
+001a7ac48d	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	343	preserve	-	raceCode			
+f80abcd3fe	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	344	preserve	-	raceCodeName			
+02bc05295c	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	345	preserve	-	nodeType			
+7db13208fd	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	345	preserve	-	CharacterRoot			
+3e80034636	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	359	log	-	Root bone not found			
+b14ceb56fb	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	365	log	-	Failed to get bone map			
+1db87b0e72	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	382	log	-	Failed to handle attach {AttachData}			
+ddb5dc19ab	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	400	log	-	Failed to handle root attach {CharacterInfo}			
+90b777312a	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	413	log	-	Export cancelled, stopping model processing			
+d17a14e3e1	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	425	log	-	Failed to handle model\n{Message}\n{ModelInfo}			
+dbea4ba259	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	435	log	-	Export cancelled, stopping attach processing			
+5edbcdd6f7	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	443	translate	P1	Attach Meshes	!Attach=添加到附件#Addon:94:0	附加物網格	
+86664796b5	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	449	log	-	Failed to handle attach {Attach}			
+eb90b8055d	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	475	log	-	Root bone not found when generating missing bone {0} for {1}			
+89fb8ff7cd	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	486	log	-	Added bone {BoneName} to {ParentBone}\n			
+27ec66a510	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	487	log	-	NOTE: This may break posing in some cases, you may find better results 			
+e6d216997f	Meddle/Meddle.Plugin/Models/Composer/CharacterComposer.cs	488	log	-	deleting the bone after importing into editing software			
+6b3edbf2b4	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	41	preserve	-	chara/xls/boneDeformer/human.pbd			
+93eb37d455	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	54	log	-	Failed to load pbd file: {0}			
+8d09e5c23c	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	86	log	-	Failed to load model file: {0}			
+96523e9deb	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	98	log	-	Evicting model file: {0}			
+4b347fde04	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	113	log	-	Failed to load material file: {0}			
+4dc357df54	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	127	log	-	Evicting material file: {toRemove}			
+fb7c6170b4	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	141	preserve	-	shader/sm5/shpk/{0}	shader=著色器#glossary		
+d4fb5fd513	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	145	log	-	Failed to load shader package file: {0}			
+fa2e6dc2fa	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	169	preserve	-	modded			
+723fa215da	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	178	preserve	-	/			
+49ca6fd053	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	181	preserve	-	{0}/{1}			
+8bf13f623d	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	182	log	-	Cache path too long ({len} > {available}), using hash: {trimmed} for {fullPath}			
+5673109433	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	197	log	-	Failed to load file: {0}			
+23bdae60cb	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	207	preserve	-	.png			
+809c880fb7	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	213	log	-	Failed to load file: {0}			
+53c3dedd0d	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	246	preserve	-	MtrlCachePath			
+8cb60bd10d	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	263	preserve	-	Decal_PngCachePath			
+9a9670cbf3	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	264	preserve	-	DecalPath			
+6c41001f72	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	269	preserve	-	decals			
+97b56e605d	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	270	preserve	-	Decal_PngCachePath			
+26d08068d3	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	271	preserve	-	DecalPath			
+3c364eeab1	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	271	preserve	-	InMemoryTexture_{0}			
+21288cc9a8	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	289	preserve	-	{0}			
+544c27b679	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	290	preserve	-	{0}_PngCachePath			
+ca82489bf5	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	303	preserve	-	color_tables			
+b27378d1da	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	304	preserve	-	ColorTable_PngCachePath			
+c19bc2685e	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	309	preserve	-	color_tables			
+89748d174e	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	310	preserve	-	LegacyColorTable_PngCachePath			
+cfc31d460b	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	327	preserve	-	{0}_{1}_{2}.png			
+7f540f8612	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	341	preserve	-	{0}_{1}			
+b0f9f78394	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	345	preserve	-	{0}_{1}			
+ba27b3e1e4	Meddle/Meddle.Plugin/Models/Composer/ComposerCache.cs	362	preserve	-	{0}_PngCachePath			
+943db9d547	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	64	preserve	-	cache			
+a2e07b488f	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	75	log	-	Saving scene to {Path}			
+3374b4101e	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	81	log	-	Failed to save scene to {Path}\n{Message}			
+52ae4ae390	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	91	preserve	-	{0}_{1:D4}-{2:D4}			
+ded353f5dd	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	129	log	-	Saving scene {key} {startIdx:D4}-{endIdx:D4} Instances: {instances} Nodes: {nodes}			
+8c28b4d561	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	131	preserve	-	{0}_{1:D4}-{2:D4}			
+66a89fec49	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	213	log	-	Saving scene {key} {startIdx:D4}-{endIdx:D4} Instances: {instances} Nodes: {nodes}			
+07b2389c76	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	215	preserve	-	{0}_{1:D4}-{2:D4}			
+013e6c6d01	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	230	log	-	Failed to compose instance {instance} {instanceType}\n{Message}\u0008{Blob}			
+b11f8d426e	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	238	log	-	Failed to compose instance {instance} {instanceType}\n{Message}			
+3f5b68170e	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	250	preserve	-	instance_blob.json			
+275726c25f	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	254	log	-	Failed to save instance blob\n{Message}			
+2e93fc7dbf	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	267	translate	P1	Composing Instances	!Instances=任務內#Addon:7959:0	正在組合物件	
+b508bfb12b	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	290	log	-	Composing instances of type {InstanceType} ({InstanceCount})			
+b0d52f9dc6	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	291	translate	P1	Composing {0}		正在組合{0}	
+c6c7ccf34c	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	302	log	-	Failed to compose instance group {InstanceType}\n{Message}			
+587865e070	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	307	log	-	Finished composing instances			
+9942a7b960	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	358	preserve	-	{0}_{1}			
+f7c2229c69	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	382	preserve	-	{0}_{1}			
+2171d85ef6	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	401	log	-	Character instance {InstanceId} has no character info			
+2717ef4495	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	405	preserve	-	{0}_{1}_{2}			
+d861374a6b	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	407	translate	P1	Character Meshes	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色網格	
+ee333372c7	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	430	translate	P1	Shared Group	!Shared=與其他角色公用#Addon:11131:0	共用群組	
+823451be2d	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	435	external-schema	-	Type			
+a397d94fa2	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	436	preserve	-	Id			
+d790c77a68	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	437	preserve	-	Path			
+305cdf3681	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	440	preserve	-	{0}			
+f82ffdbe78	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	443	preserve	-	_{0}			
+9398c4e8a8	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	444	external-schema	-	Name			
+7f1201176e	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	448	preserve	-	_{0}			
+1d5696e5c0	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	473	log	-	Shared group {InstanceId} has non-unity scale {Scale}			
+5873fcb50b	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	474	preserve	-	RealScale			
+e53454f46d	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	494	log	-	BgParts instance {InstanceId} is not visible and export config is set to skip hidden			
+5d52df110a	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	503	log	-	Using cached meshes for BgParts instance {InstanceId}			
+96dba70d54	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	511	log	-	Failed to load model file: {Path}			
+662cc55654	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	550	preserve	-	{0}_{1}			
+108dd67f9a	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	591	preserve	-	{0}_{1}			
+5ee5b2b3d5	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	592	preserve	-	{0}/bgplate/terrain.tera			
+9d12e52716	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	594	log	-	Failed to load terrain file: {0}			
+80d67efac5	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	597	translate	P1	Terrain Plates	!Terrain=可選探索目的地#Addon:14343:0	地形地塊	
+48bc282bce	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	611	log	-	Parsing plate {i}			
+665400c18c	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	618	log	-	Skipping plate {i} at distance {distance} from search origin {searchOrigin} (limit: {limit})			
+c180e90aa7	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	624	preserve	-	{0}/bgplate/{1:D4}.mdl			
+3ceee96dbf	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	628	log	-	Failed to load model file {0} returned null			
+0c0ac89bba	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	631	log	-	Loaded model {mdlPath}			
+9b1b66d984	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	678	preserve	-	{0}_{1}			
+244f5e7b29	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	682	preserve	-	SunLight			
+c6fb63a5a0	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	683	preserve	-	MoonLight			
+6bdea273b3	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	684	preserve	-	AmbientLight			
+98dfd48e26	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	690	preserve	-	Light_{0}_{1}_{2}			
+20b19cfbdf	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	700	preserve	-	ColorHDR			
+09880cb04a	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	701	preserve	-	ColorRGB			
+ff19b01318	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	702	preserve	-	HDRIntensity			
+76ae4e799a	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	703	preserve	-	LightType			
+e1eed1e57c	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	734	preserve	-	Light_{0}_{1}_{2}			
+656d9785c3	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	775	log	-	Unsupported light type: {LightType}			
+ffb2ea8090	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	781	preserve	-	LightType			
+e7a6d46727	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	782	preserve	-	Range			
+5db8fc6017	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	783	preserve	-	FalloffType			
+65c70dd248	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	784	preserve	-	Falloff			
+ec4e16068e	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	785	preserve	-	ShadowFar			
+57d5736004	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	786	preserve	-	ShadowNear			
+89c570911f	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	787	preserve	-	CharaShadowRange			
+c69e7ca885	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	788	preserve	-	LightAngle			
+0452ca21b5	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	789	preserve	-	FalloffAngle			
+e062daf9c5	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	790	preserve	-	AreaAngle			
+0eba104138	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	791	preserve	-	ColorHDR			
+58f8e09d56	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	792	preserve	-	ColorRGB			
+be22d15ae9	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	793	preserve	-	Intensity			
+ec990565ac	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	794	preserve	-	HDRIntensity			
+b3bb1958f7	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	795	preserve	-	BoundsMin			
+972d33ee44	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	796	preserve	-	BoundsMax			
+6cb2876ada	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	797	preserve	-	Flags			
+ad51ae0546	Meddle/Meddle.Plugin/Models/Composer/InstanceComposer.cs	827	log	-	Inner cone angle must be less than or equal to outer cone angle			
+1d3876510c	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	35	preserve	-	Highlights			
+e2fc8ac98d	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	36	preserve	-	LipStick			
+aeb23ae2b0	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	37	preserve	-	FacePaintReversed			
+ff3054e2c9	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	38	preserve	-	CustomizeData			
+6d98abaf22	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	43	preserve	-	LeftIrisColor			
+8ec9d5488e	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	44	preserve	-	RightIrisColor			
+f6f7aa6807	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	45	preserve	-	MainColor			
+6dad280da6	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	46	preserve	-	SkinColor			
+760ee1931d	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	47	preserve	-	MeshColor			
+96726d90bd	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	48	preserve	-	LipColor			
+5160c7ac60	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	49	preserve	-	FacePaintUVOffset			
+f0676ff55e	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	50	preserve	-	FacePaintUVMultiplier			
+57989ee17c	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	51	preserve	-	MuscleTone			
+52d5793ac4	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	52	preserve	-	OptionColor			
+904f946bda	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	53	preserve	-	DecalColor			
+8abe14ac24	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	54	preserve	-	CustomizeParameters			
+85a5dc3345	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	62	preserve	-	StainColor			
+c0abc8f0f7	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	63	preserve	-	StainId			
+4b57e2c8a7	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	71	preserve	-	ColorTable			
+66ec1819d3	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	75	preserve	-	LegacyColorTable			
+98f418d199	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	90	preserve	-	ShaderPackage			
+41f24d81ba	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	91	preserve	-	Material	Material=必要素材#Addon:10372:0		
+0e05f5b8c2	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	92	preserve	-	RenderBackfaces			
+16f4321095	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	93	preserve	-	IsTransparent			
+1ae67f6a62	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	102	preserve	-	0x{0:X8}			
+844ba5d560	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	103	preserve	-	0x{0:X8}			
+30e7557341	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	107	preserve	-	0x{0:X8}			
+ba502e8b4b	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	111	preserve	-	0x{0:X8}			
+f7e2c00d9b	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	118	preserve	-	0x{0:X8}			
+88e3be4a67	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	131	preserve	-	{0}_FullPath			
+e030d356b5	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	181	log	-	Material constant {id} out of bounds for {mtrlPath}, {indexAndCount} greater than {shaderValuesLength}, [{values}]			
+13381a65c7	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	182	preserve	-	, 			
+cfa47fe6fd	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	195	log	-	Texture index {0} out of bounds for {1}			
+4072434d8f	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	200	log	-	Texture offset {0} not found in {1}			
+c999a00472	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	205	log	-	Texture sampler usage {samplerId} not found in {mtrlPath}, {gamePath}			
+870b74cea1	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	231	preserve	-	Stain0Id			
+3eadc7750f	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	232	preserve	-	Stain0Name			
+5ca72e43c3	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	237	preserve	-	Stain1Id			
+692e76366d	Meddle/Meddle.Plugin/Models/Composer/MaterialComposer.cs	238	preserve	-	Stain1Name			
+e0b082da9e	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	30	parser	-	Translation			
+6f891914be	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	33	parser	-	Rotation			
+28c69a2b11	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	36	parser	-	Scale			
+35ab20d307	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	54	preserve	-	Translation			
+d8d9bf7b81	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	59	preserve	-	Rotation	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		
+19cee9fd83	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	65	preserve	-	Scale			
+847290e0a8	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	82	parser	-	NaN			
+45e6dcaf84	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	86	parser	-	Infinity			
+6adebd1c27	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	90	parser	-	-Infinity			
+1ab2086170	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	112	preserve	-	NaN			
+f6fdb8124c	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	116	preserve	-	Infinity			
+ec04d2be90	Meddle/Meddle.Plugin/Models/Composer/TransformSerializer.cs	120	preserve	-	-Infinity			
+8417adce1e	Meddle/Meddle.Plugin/Models/EnumExtensions.cs	32	preserve	-	, 			
+ce3169318c	Meddle/Meddle.Plugin/Models/Enums.cs	31	preserve	-	.tex			
+f865b84b11	Meddle/Meddle.Plugin/Models/Enums.cs	33	preserve	-	.mtrl			
+6d1037db6f	Meddle/Meddle.Plugin/Models/Enums.cs	35	preserve	-	.mdl			
+2a3390be95	Meddle/Meddle.Plugin/Models/Enums.cs	37	preserve	-	.shpk			
+37d14e64b7	Meddle/Meddle.Plugin/Models/Enums.cs	39	preserve	-	.pbd			
+53edb56594	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	99	parser	-	unsupported			layout search keyword
+941826ad67	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	124	parser	-	decal			layout search keyword
+4e194832a3	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	187	parser	-	shared			layout search keyword
+c5443dc097	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	264	parser	-	housing			layout search keyword
+0922c64ca0	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	303	parser	-	envlight			layout search keyword
+e5a0319b23	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	323	parser	-	light			layout search keyword
+78978650b4	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	375	parser	-	camera			layout search keyword
+c4ff3689de	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	409	parser	-	terrain			layout search keyword
+97d24e5beb	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	472	preserve	-	FullPath: {0} GamePath: {1} 			
+785cdc4465	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	473	preserve	-	Shpk: {0} 			
+7042d13b58	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	477	preserve	-	Texture{0}: {1} {2}	texture=貼圖#glossary		
+0bc81d55ab	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	479	preserve	-	Stain0: {0}			
+7e810c3294	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	480	preserve	-	Stain1: {0}			
+262bc83e92	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	483	preserve	-	ColorTable: {0}			
+5ef2315930	Meddle/Meddle.Plugin/Models/Layout/ParsedInstance.cs	585	parser	-	character			layout search keyword
+09cd46642c	Meddle/Meddle.Plugin/Models/Skeletons/ParsedAttach.cs	56	log	-	Bone not found			
+3ce897d029	Meddle/Meddle.Plugin/Models/Skeletons/ParsedAttach.cs	85	log	-	Unsupported Execute Type: {0}, please report this			
+3e27975a09	Meddle/Meddle.Plugin/Models/Skeletons/ParsedHkaPose.cs	26	log	-	Failed to access bone {0}			
+27571ef03f	Meddle/Meddle.Plugin/Models/Skeletons/ParsedHkaPose.cs	36	log	-	Failed to access model bone {0}			
+cd732ee1ba	Meddle/Meddle.Plugin/Models/Skeletons/ParsedPartialSkeleton.cs	34	log	-	Pose is not the same as the skeleton {0:X16} != {1:X16}			
+32396ecfcf	Meddle/Meddle.Plugin/Models/Skeletons/ParsedSkeleton.cs	22	log	-	Failed to load partial skeleton {0}/{1}			
+cece344733	Meddle/Meddle.Plugin/Models/Transform.cs	91	log	-	Transform contains non-finite scale, using default: {Scale} -> {DefaultValue}			
+d5df5b3bc6	Meddle/Meddle.Plugin/Models/Transform.cs	96	log	-	Transform contains zero or near-zero scale, using default: {Scale} -> {DefaultValue}			
+c6b85b0216	Meddle/Meddle.Plugin/Models/Transform.cs	107	log	-	Transform contains non-finite translation, using default: {Translation} -> {DefaultValue}			
+a7cb1aacce	Meddle/Meddle.Plugin/Models/Transform.cs	118	log	-	Transform contains non-finite rotation, using default: {Rotation} -> {DefaultValue}			
+0b30a92102	Meddle/Meddle.Plugin/Models/Transform.cs	130	log	-	Failed to create AffineTransform from Transform, pos: {Position}, rot: {Rotation}, scale: {Scale}			
+ee995e1a84	Meddle/Meddle.Plugin/Models/Transform.cs	132	log	-	Failed to create AffineTransform from Transform			
+4c27599dcc	Meddle/Meddle.Plugin/Models/Transform.cs	138	preserve	-	{0:0.00} {1:0.00} {2:0.00}			
+211f26990e	Meddle/Meddle.Plugin/ObsoleteConfiguration.cs	11	preserve	-	Use LayoutConfig.WorldCutoffDistance instead			
+b05eb054e0	Meddle/Meddle.Plugin/ObsoleteConfiguration.cs	14	preserve	-	Use LayoutConfig.WorldDotColor instead			
+64c03f8d45	Meddle/Meddle.Plugin/ObsoleteConfiguration.cs	20	preserve	-	Use ExportConfig.ExportPose			
+868bee0d98	Meddle/Meddle.Plugin/ObsoleteConfiguration.cs	23	preserve	-	Use ExportConfig.TextureMode			
+128365ab3c	Meddle/Meddle.Plugin/ObsoleteConfiguration.cs	31	preserve	-	Use ExportConfig.ExportType			
+ade38ef948	Meddle/Meddle.Plugin/ObsoleteConfiguration.cs	39	log	-	Migrating configuration from version 1 to 2			
+70504f5297	Meddle/Meddle.Plugin/ObsoleteConfiguration.cs	56	log	-	Migrating configuration from version 2 to 3			
+b319c98f7d	Meddle/Meddle.Plugin/ObsoleteConfiguration.cs	66	log	-	Migrating configuration from version 3 to 4			
+afe811279d	Meddle/Meddle.Plugin/Plugin.cs	16	preserve	-	Meddle.Export			
+a9ccbc5dc3	Meddle/Meddle.Plugin/Plugin.cs	28	log	-	Service log is null			
+06386babd0	Meddle/Meddle.Plugin/Plugin.cs	30	log	-	Meddle Plugin initializing...			
+b12a6591b1	Meddle/Meddle.Plugin/Plugin.cs	78	log	-	Failed to initialize plugin			
+c80df58413	Meddle/Meddle.Plugin/Plugin.cs	88	log	-	Plugin disposed			
+da93bf3da4	Meddle/Meddle.Plugin/ServiceUtility.cs	31	preserve	-	Meddle			
+816df83508	Meddle/Meddle.Plugin/Services/AnimationExportService.cs	26	log	-	Disposing ExportUtil			
+31a97d9e8b	Meddle/Meddle.Plugin/Services/AnimationExportService.cs	44	log	-	Root bone not found			
+6206ed390b	Meddle/Meddle.Plugin/Services/AnimationExportService.cs	45	log	-	Adding bone set {Id}			
+b948bc7d45	Meddle/Meddle.Plugin/Services/AnimationExportService.cs	71	preserve	-	pose	pose=姿勢#glossary		
+a61681f126	Meddle/Meddle.Plugin/Services/AnimationExportService.cs	72	preserve	-	pose	pose=姿勢#glossary		
+73dcc19203	Meddle/Meddle.Plugin/Services/AnimationExportService.cs	73	preserve	-	pose	pose=姿勢#glossary		
+f9129900af	Meddle/Meddle.Plugin/Services/AnimationExportService.cs	80	preserve	-	motion_{0}.gltf			
+46653dbd06	Meddle/Meddle.Plugin/Services/AnimationExportService.cs	85	log	-	Export complete			
+dfa16af63d	Meddle/Meddle.Plugin/Services/AnimationExportService.cs	89	log	-	Failed to export animation			
+03b9ce5197	Meddle/Meddle.Plugin/Services/AnimationExportService.cs	95	preserve	-	DUMMY_MESH			
+d0cc5f2f39	Meddle/Meddle.Plugin/Services/AnimationExportService.cs	98	preserve	-	material			
+b3441eae96	Meddle/Meddle.Plugin/Services/HookManager.cs	27	log	-	Found {delegateName} {signature} at {ptr:X}			
+a3a6b17e7e	Meddle/Meddle.Plugin/Services/HookManager.cs	32	log	-	Failed to find {delegateName} {signature}			
+0e316389c7	Meddle/Meddle.Plugin/Services/LayoutService.cs	390	log	-	SharedGroup has no primary path			
+3ee8b7bdec	Meddle/Meddle.Plugin/Services/LayoutService.cs	444	log	-	BgPart has no primary path			
+31e652c791	Meddle/Meddle.Plugin/Services/LayoutService.cs	489	parser	-	chara/monster/m9995/obj/body/b0001/model/m9995b0001.mdl			
+9426dd52a3	Meddle/Meddle.Plugin/Services/LayoutService.cs	564	preserve	-	Child of {0}			reaches exported node and file names
+f4f0b015c4	Meddle/Meddle.Plugin/Services/LayoutService.cs	687	log	-	HousingSettings is null			
+81f647c2fc	Meddle/Meddle.Plugin/Services/LayoutService.cs	694	log	-	Default stain is null for fixture {FixtureId}			
+1e6ffb0c2e	Meddle/Meddle.Plugin/Services/LayoutService.cs	746	log	-	ObjectKind is not HousingEventObject			
+0231918728	Meddle/Meddle.Plugin/Services/LayoutService.cs	761	log	-	HousingSettings is null			
+940e5f03b7	Meddle/Meddle.Plugin/Services/ParseService.cs	36	log	-	Disposing ParseUtil			
+0af2fc6856	Meddle/Meddle.Plugin/Services/PbdHooks.cs	9	preserve	-	48 89 5C 24 ?? 57 48 83 EC 30 4C 8B C1 			
+6228fc31c8	Meddle/Meddle.Plugin/Services/PbdHooks.cs	25	log	-	Disposing PbdHooks			
+eb22f5392a	Meddle/Meddle.Plugin/Services/PluginLoggerProvider.cs	87	log	-	Disposing logger provider			
+d91dbea0ab	Meddle/Meddle.Plugin/Services/PluginLoggerProvider.cs	124	preserve	-	[{0}] {1}			
+ed90efb763	Meddle/Meddle.Plugin/Services/ResolverService.cs	93	log	-	Character instance {Id} no longer exists			
+9da31bef0c	Meddle/Meddle.Plugin/Services/ResolverService.cs	100	preserve	-	{0}/bgplate/terrain.tera			
+4f7b845538	Meddle/Meddle.Plugin/Services/ResolverService.cs	105	log	-	Failed to load terrain.tera for {Path}			
+7c8b9e7dfe	Meddle/Meddle.Plugin/Services/ResolverService.cs	142	log	-	Failed to load model file: {Path}			
+0a3a876876	Meddle/Meddle.Plugin/Services/ResolverService.cs	153	log	-	Cannot resolve relative paths			
+da76cdc935	Meddle/Meddle.Plugin/Services/ResolverService.cs	158	log	-	Failed to load material file: {Path}			
+d9b0ab8b33	Meddle/Meddle.Plugin/Services/ResolverService.cs	176	log	-	Failed to load texture file: {Path}			
+bf901b5e6c	Meddle/Meddle.Plugin/Services/StainProvider.cs	55	log	-	Disposing StainHooks			
+c77d617e5e	Meddle/Meddle.Plugin/Services/TextureCache.cs	79	log	-	Removing expired texture: {Key}			
+8abfcfa783	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	54	translate	P1	Select Characters	Characters=角色#Addon:9874:0	選擇角色	
+803d5b7222	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	75	internal-id	-				
+d2c579d666	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	85	internal-id	-				
+fa60ee20b7	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	85	translate	P1	{0} Selected		已選取 {0} 個	
+e764cd5ab4	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	123	translate	P1	Select Character	Select Character=選擇角色#Addon:9871:0	選擇角色	
+d2732e6db4	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	129	translate	P1	None		無	
+a9b4a2d602	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	130	internal-id	-				
+666c153af2	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	145	translate	P1	Select Target		選擇目標	
+bc4d9735a7	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	158	translate	P1	Target is not a valid character		目標不是有效的角色	
+1cc2dd8e23	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	171	translate	P1	Character is not visible	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色不可見	
+ba09caa7b0	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	185	translate	P1	When in gpose, copies of targetable actors are created, if you're not expecting this, try selecting the character from the list again		在集體動作中，會為可選為目標的角色建立複本；如果這不是你預期的結果，請試著從清單中重新選擇角色	
+f488a21218	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	197	translate	P1	Invalid Object		無效的物件	
+79f9064e96	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	201	internal-id	-	##{0}			
+3c98f6e992	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	206	translate	P1	Invalid Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	無效的角色	
+3263ea9ef6	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	209	translate	P1	Invalid Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	無效的角色	
+edcf764313	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	220	preserve	-	[{0:X8}:{1:X}]			
+343186d103	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	223	preserve	-	 - {0:0}y			
+619e455388	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	227	preserve	-	{0}[{1}][{2}] - 			
+430c05daa4	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	228	preserve	-	{0}			
+440c7a913e	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	228	translate	P1	Unnamed		未命名	
+3a309253e0	Meddle/Meddle.Plugin/Services/UI/CommonUI.cs	229	preserve	-	{0}{1}			
+58b9acacde	Meddle/Meddle.Plugin/UI/AboutTab.cs	14	translate	P1	About		關於	wrapped at use: MeddleWindowBase.cs:35
+c71db748bd	Meddle/Meddle.Plugin/UI/AboutTab.cs	21	translate	P1	Version: {0}		版本：{0}	
+4e85604150	Meddle/Meddle.Plugin/UI/AboutTab.cs	23	translate	P1	Meddle is a tool that allows you to export models and animations directly from the game.		Meddle 是可以直接從遊戲中匯出模型與動畫的工具。	
+783698b475	Meddle/Meddle.Plugin/UI/AboutTab.cs	24	translate	P1	It is still in development and may not work as expected.		它仍在開發中，可能無法如預期運作。	
+c93f558f48	Meddle/Meddle.Plugin/UI/AboutTab.cs	25	translate	P1	Please report any issues on the GitHub repository.		如有任何問題，請到 GitHub 儲存庫回報。	
+3a0d26b907	Meddle/Meddle.Plugin/UI/AboutTab.cs	30	preserve	-	GitHub			
+802c3efd71	Meddle/Meddle.Plugin/UI/AboutTab.cs	42	translate	P1	Report an Issue		回報問題	
+8dca7762ce	Meddle/Meddle.Plugin/UI/AboutTab.cs	52	translate	P1	Please be sure to include any relevant logs from /xllog in your report.		回報時請務必附上 /xllog 中的相關記錄。	
+c8efa4710d	Meddle/Meddle.Plugin/UI/AboutTab.cs	59	translate	P1	Blender Addon		Blender 附加元件	
+7c3b39b60e	Meddle/Meddle.Plugin/UI/AboutTab.cs	68	translate	P1	How does meddle read this data?		Meddle 如何讀取這些資料？	
+8d8a679a8f	Meddle/Meddle.Plugin/UI/AboutTab.cs	70	translate	P1	Meddle uses a combination of the following:		Meddle 結合使用下列方式：	
+f5e2d03926	Meddle/Meddle.Plugin/UI/AboutTab.cs	71	translate	P1	Reading the sqpack files packaged with the game.		讀取遊戲內附的 sqpack 檔案。	
+8f69e0736d	Meddle/Meddle.Plugin/UI/AboutTab.cs	72	translate	P1	Reading on-disk files from paths that are overwritten by plugins like Penumbra.		從被 Penumbra 等插件覆寫的路徑讀取磁碟上的檔案。	
+53d1dbbf2c	Meddle/Meddle.Plugin/UI/AboutTab.cs	73	translate	P1	Reading the game's memory to retrieve paths and other information about the game-state.		讀取遊戲記憶體，取得路徑與其他遊戲狀態資訊。	
+f97884530c	Meddle/Meddle.Plugin/UI/AboutTab.cs	74	translate	P1	Reading data directly from the GPU to retrieve texture information.	texture=貼圖#glossary	直接從 GPU 讀取資料，取得貼圖資訊。	
+ca5807f506	Meddle/Meddle.Plugin/UI/AboutTab.cs	77	translate	P1	Credits	!Credits=戰績#Addon:3465:0	製作名單	
+8b576742e7	Meddle/Meddle.Plugin/UI/AboutTab.cs	80	internal-id	-	Credits			
+37254f40bc	Meddle/Meddle.Plugin/UI/AboutTab.cs	82	translate	P1	Name		名稱	
+95157517b0	Meddle/Meddle.Plugin/UI/AboutTab.cs	83	translate	P1	Contribution		貢獻	
+c25a5dbbbb	Meddle/Meddle.Plugin/UI/AboutTab.cs	100	translate	P1	Special Thanks to the following projects and their respective developers:		特別感謝下列專案及其開發者：	
+21aea480d7	Meddle/Meddle.Plugin/UI/AboutTab.cs	101	internal-id	-	Project Credits			
+a6a34ac457	Meddle/Meddle.Plugin/UI/AboutTab.cs	103	translate	P1	Project		專案	
+7014b67621	Meddle/Meddle.Plugin/UI/AboutTab.cs	104	translate	P1	Usage		用途	
+f1cf040daa	Meddle/Meddle.Plugin/UI/AboutTab.cs	124	preserve	-	PassiveModding			
+4c796b30fd	Meddle/Meddle.Plugin/UI/AboutTab.cs	124	translate	P1	Developer		開發者	
+b6468a2621	Meddle/Meddle.Plugin/UI/AboutTab.cs	125	preserve	-	Asriel			
+db7c995a55	Meddle/Meddle.Plugin/UI/AboutTab.cs	125	translate	P1	GPU/DX11 data handling, shape and attribute logic, attach work, skeleton traversal	skeleton=骨架#glossary	GPU/DX11 資料處理、形狀與屬性邏輯、附加物處理、骨架走訪	
+4029cb1286	Meddle/Meddle.Plugin/UI/AboutTab.cs	125	preserve	-	https://github.com/WorkingRobot			
+25c6034612	Meddle/Meddle.Plugin/UI/AboutTab.cs	130	preserve	-	Xande			
+3a83f612df	Meddle/Meddle.Plugin/UI/AboutTab.cs	130	translate	P1	Base for the plugin, PBD file structure, meshbuilder, racedeformer, havok research	Base=基礎物品#Addon:3703:0;Base=基本酬勞#Addon:5443:0;Base=基礎#Addon:7022:0;plugin=插件#glossary	插件基礎、PBD 檔案結構、meshbuilder、racedeformer、havok 研究	
+8e812bb24d	Meddle/Meddle.Plugin/UI/AboutTab.cs	130	preserve	-	https://github.com/xivdev/Xande			
+4ea702910b	Meddle/Meddle.Plugin/UI/AboutTab.cs	131	preserve	-	Penumbra			
+a948dbbade	Meddle/Meddle.Plugin/UI/AboutTab.cs	131	translate	P1	Shader logic, vertex info, spanbinaryreader impl.	shader=著色器#glossary	著色器邏輯、頂點資訊、spanbinaryreader 實作	
+6aa6afb7db	Meddle/Meddle.Plugin/UI/AboutTab.cs	131	preserve	-	https://github.com/xivdev/Penumbra			
+4109e4f6b7	Meddle/Meddle.Plugin/UI/AboutTab.cs	132	preserve	-	Lumina			
+afe1271652	Meddle/Meddle.Plugin/UI/AboutTab.cs	132	translate	P1	File structures		檔案結構	
+5b5acd7ceb	Meddle/Meddle.Plugin/UI/AboutTab.cs	132	preserve	-	https://github.com/NotAdam/Lumina/			
+3d85dac3af	Meddle/Meddle.Plugin/UI/AboutTab.cs	133	preserve	-	Pathfinder			
+30168ba852	Meddle/Meddle.Plugin/UI/AboutTab.cs	133	translate	P1	World overlay reference design.	!World=伺服器#glossary;overlay=覆蓋層#glossary;design=設計#glossary	世界覆蓋層的參考設計。	
+b7b2f9a276	Meddle/Meddle.Plugin/UI/AboutTab.cs	133	preserve	-	https://github.com/chirpxiv/ffxiv-pathfinder			
+44e3397c33	Meddle/Meddle.Plugin/UI/AnimationTab.cs	58	translate	P1	Animation		動畫	wrapped at use: MeddleWindowBase.cs:35
+c55b41b7c5	Meddle/Meddle.Plugin/UI/AnimationTab.cs	67	translate	P1	Interval (ms)		間隔（毫秒）	
+649f8f9435	Meddle/Meddle.Plugin/UI/AnimationTab.cs	75	translate	P1	Stop Capture		停止擷取	
+9722331a3b	Meddle/Meddle.Plugin/UI/AnimationTab.cs	77	log	-	Stopped capturing animation			
+e878ce252c	Meddle/Meddle.Plugin/UI/AnimationTab.cs	79	translate	P1	Start Capture		開始擷取	
+b08a88199c	Meddle/Meddle.Plugin/UI/AnimationTab.cs	81	log	-	Capturing animation			
+437a8ed0c3	Meddle/Meddle.Plugin/UI/AnimationTab.cs	87	translate	P1	Clear		清除	
+3fbc069bac	Meddle/Meddle.Plugin/UI/AnimationTab.cs	94	translate	P1	Frames: {0}	!Frames=邊框#Addon:5966:0	影格：{0}	
+1f9f2be21c	Meddle/Meddle.Plugin/UI/AnimationTab.cs	96	translate	P1	Export		匯出	
+5a3c55a959	Meddle/Meddle.Plugin/UI/AnimationTab.cs	99	preserve	-	Animation-{0:yyyy-MM-dd-HH-mm-ss}			
+246178a529	Meddle/Meddle.Plugin/UI/AnimationTab.cs	102	internal-id	-	AnimationExportSettingsPopup			
+540a941bb8	Meddle/Meddle.Plugin/UI/AnimationTab.cs	108	translate	P1	Include Positional Data	!positional=身位#glossary	包含位置資料	
+cbace091eb	Meddle/Meddle.Plugin/UI/AnimationTab.cs	112	translate	P1	Absolute Position	Absolute=絕對位置#Addon:8265:0	絕對位置	
+efeaa0d377	Meddle/Meddle.Plugin/UI/AnimationTab.cs	114	translate	P1	When checked, the position will be treated as world position, otherwise it will be relative to the first frame.	!World=伺服器#glossary	勾選時，位置會視為世界座標；否則會以第一個影格為基準計算相對位置。	
+d19e0a2063	Meddle/Meddle.Plugin/UI/AnimationTab.cs	117	translate	P1	Export		匯出	
+9247220939	Meddle/Meddle.Plugin/UI/AnimationTab.cs	120	translate	P1	Save Animation		儲存動畫	
+73f438844c	Meddle/Meddle.Plugin/UI/AnimationTab.cs	129	translate	P1	Cancel		取消	
+16fce8e6e9	Meddle/Meddle.Plugin/UI/AnimationTab.cs	157	internal-id	-	AnimationExportSettingsPopup			
+156edb51b3	Meddle/Meddle.Plugin/UI/AnimationTab.cs	197	log	-	Character is null			
+f0d9a69965	Meddle/Meddle.Plugin/UI/AnimationTab.cs	204	log	-	CharacterBase is null			
+c31446afd8	Meddle/Meddle.Plugin/UI/AnimationTab.cs	208	preserve	-	{0:X8}			
+6926c11577	Meddle/Meddle.Plugin/UI/AnimationTab.cs	215	preserve	-	Actor_{0}			
+6dc6f6f97c	Meddle/Meddle.Plugin/UI/AnimationTab.cs	215	preserve	-	{0:X8}			
+3ff843ad21	Meddle/Meddle.Plugin/UI/AnimationTab.cs	216	preserve	-	{0:X8}			
+fedba0124c	Meddle/Meddle.Plugin/UI/AnimationTab.cs	216	preserve	-	Owner_{0}			
+4257d151f5	Meddle/Meddle.Plugin/UI/AnimationTab.cs	220	preserve	-	{0:X8}			
+1fb3f08e9d	Meddle/Meddle.Plugin/UI/AnimationTab.cs	221	preserve	-	Actor_{0}			
+46a3b8e8e1	Meddle/Meddle.Plugin/UI/AnimationTab.cs	264	preserve	-	{0:X8}			
+90e1653b5b	Meddle/Meddle.Plugin/UI/AnimationTab.cs	264	preserve	-	Ornament_{0}			
+492d7ad994	Meddle/Meddle.Plugin/UI/AnimationTab.cs	272	preserve	-	{0:X8}			
+a205da2333	Meddle/Meddle.Plugin/UI/AnimationTab.cs	272	preserve	-	Companion_{0}			
+fad75e674c	Meddle/Meddle.Plugin/UI/AnimationTab.cs	280	preserve	-	{0:X8}			
+b930d97b80	Meddle/Meddle.Plugin/UI/AnimationTab.cs	280	preserve	-	Mount_{0}			
+3d94862c15	Meddle/Meddle.Plugin/UI/AnimationTab.cs	291	preserve	-	{0:X8}			
+a7a5912e54	Meddle/Meddle.Plugin/UI/AnimationTab.cs	291	preserve	-	Weapon{0}_{1}			
+bc14663162	Meddle/Meddle.Plugin/UI/Constants.cs	5	preserve	-	https://ko-fi.com/ramen_au			
+06b5d78437	Meddle/Meddle.Plugin/UI/Constants.cs	6	preserve	-	https://meddle.carrd.co/			
+907e76bdf4	Meddle/Meddle.Plugin/UI/Constants.cs	7	preserve	-	https://discord.gg/2jnZMNVM4p			
+b401f31d9a	Meddle/Meddle.Plugin/UI/Constants.cs	8	preserve	-	https://github.com/PassiveModding/MeddleTools			
+87af2c789e	Meddle/Meddle.Plugin/UI/Constants.cs	9	preserve	-	https://github.com/PassiveModding/Meddle			
+0ca14bd016	Meddle/Meddle.Plugin/UI/Constants.cs	10	preserve	-	https://github.com/PassiveModding/Meddle/issues			
+fccbc38d74	Meddle/Meddle.Plugin/UI/DebugTab.cs	46	preserve	-				
+0fbd7f0cfb	Meddle/Meddle.Plugin/UI/DebugTab.cs	98	translate	P2	Debug			
+1150d9ca05	Meddle/Meddle.Plugin/UI/DebugTab.cs	107	preserve	-				
+f8f745f0bc	Meddle/Meddle.Plugin/UI/DebugTab.cs	113	translate	P2	View Skeleton	skeleton=骨架#glossary		
+9ab01b7e25	Meddle/Meddle.Plugin/UI/DebugTab.cs	118	translate	P2	Config Json			
+51ee3d6e21	Meddle/Meddle.Plugin/UI/DebugTab.cs	124	translate	P2	Secret Config			
+0df7483fcc	Meddle/Meddle.Plugin/UI/DebugTab.cs	131	preserve	-	EnvLighting			
+765c5eec4a	Meddle/Meddle.Plugin/UI/DebugTab.cs	136	translate	P2	Constants			
+0f15962a5e	Meddle/Meddle.Plugin/UI/DebugTab.cs	138	translate	P2	Constant Cache			
+f8b4ead994	Meddle/Meddle.Plugin/UI/DebugTab.cs	140	internal-id	-				
+71234d6f84	Meddle/Meddle.Plugin/UI/DebugTab.cs	160	preserve	-	0x{0:X8}			
+26165efae4	Meddle/Meddle.Plugin/UI/DebugTab.cs	171	internal-id	-				
+8057453146	Meddle/Meddle.Plugin/UI/DebugTab.cs	185	translate	P2	Key			
+28c1ccadc0	Meddle/Meddle.Plugin/UI/DebugTab.cs	186	translate	P2	Hex Key			
+309dfe08bf	Meddle/Meddle.Plugin/UI/DebugTab.cs	187	translate	P2	Value			
+cbca17a64c	Meddle/Meddle.Plugin/UI/DebugTab.cs	196	preserve	-	0x{0:X8}			
+c5888fe8f3	Meddle/Meddle.Plugin/UI/DebugTab.cs	201	translate	P2	{0} (stubName)			
+6be93611e0	Meddle/Meddle.Plugin/UI/DebugTab.cs	215	preserve	-	\n			
+7da5a70828	Meddle/Meddle.Plugin/UI/DebugTab.cs	216	translate	P2	Failed Constants			
+665b0d804a	Meddle/Meddle.Plugin/UI/DebugTab.cs	219	translate	P2	Object Table			
+b8695ffa97	Meddle/Meddle.Plugin/UI/DebugTab.cs	224	translate	P2	Addresses			
+508d960e32	Meddle/Meddle.Plugin/UI/DebugTab.cs	229	translate	P2	Cache Info			
+7da4864636	Meddle/Meddle.Plugin/UI/DebugTab.cs	234	translate	P2	Stain Info			
+be63c49422	Meddle/Meddle.Plugin/UI/DebugTab.cs	239	translate	P2	PBD Info			
+36ca19c18e	Meddle/Meddle.Plugin/UI/DebugTab.cs	241	internal-id	-				
+355db04262	Meddle/Meddle.Plugin/UI/DebugTab.cs	242	translate	P2	Human			
+28c776f201	Meddle/Meddle.Plugin/UI/DebugTab.cs	243	translate	P2	Slot			
+8f8e713f8c	Meddle/Meddle.Plugin/UI/DebugTab.cs	244	preserve	-	DeformerId			
+e51c6c5199	Meddle/Meddle.Plugin/UI/DebugTab.cs	245	preserve	-	RaceSexId			
+699e2ac2ed	Meddle/Meddle.Plugin/UI/DebugTab.cs	246	preserve	-	PbdPath			
+fb20372a5a	Meddle/Meddle.Plugin/UI/DebugTab.cs	254	preserve	-	{0:X8}			
+3c60db9caa	Meddle/Meddle.Plugin/UI/DebugTab.cs	256	preserve	-	{0}			
+8785e1b3b6	Meddle/Meddle.Plugin/UI/DebugTab.cs	258	preserve	-	{0}			
+f45edd1769	Meddle/Meddle.Plugin/UI/DebugTab.cs	260	preserve	-	{0}			
+137442e6fe	Meddle/Meddle.Plugin/UI/DebugTab.cs	262	preserve	-	{0}			
+2c5ca68db5	Meddle/Meddle.Plugin/UI/DebugTab.cs	267	translate	P2	Terrain Pointers	Terrain=可選探索目的地#Addon:14343:0		
+32568587af	Meddle/Meddle.Plugin/UI/DebugTab.cs	272	translate	P2	File Export			
+99b7bc5bf4	Meddle/Meddle.Plugin/UI/DebugTab.cs	285	translate	P2	Layer: {0} - {1:X8}			
+63324ef85e	Meddle/Meddle.Plugin/UI/DebugTab.cs	285	preserve	-	{0:X8}			
+de5041a034	Meddle/Meddle.Plugin/UI/DebugTab.cs	290	translate	P2	Instance: {0} - {1:X8}			
+a6b1e8358a	Meddle/Meddle.Plugin/UI/DebugTab.cs	290	preserve	-	{0:X8}			
+18f949c9a4	Meddle/Meddle.Plugin/UI/DebugTab.cs	296	translate	P2	Terrain: {0} - {1:X8}	Terrain=可選探索目的地#Addon:14343:0		
+413f7bfc92	Meddle/Meddle.Plugin/UI/DebugTab.cs	296	preserve	-	{0:X8}			
+7516ba4866	Meddle/Meddle.Plugin/UI/DebugTab.cs	299	translate	P2	GfxTerrain: {0:X8}			
+1d592f50b5	Meddle/Meddle.Plugin/UI/DebugTab.cs	299	preserve	-	{0:X8}			
+fed45d70ea	Meddle/Meddle.Plugin/UI/DebugTab.cs	303	preserve	-				
+3f8b2b8c5b	Meddle/Meddle.Plugin/UI/DebugTab.cs	307	translate	P2	Export Path			
+04ba0b53eb	Meddle/Meddle.Plugin/UI/DebugTab.cs	309	internal-id	-				
+b4c378bc5c	Meddle/Meddle.Plugin/UI/DebugTab.cs	310	translate	P2	Export			
+7019754957	Meddle/Meddle.Plugin/UI/DebugTab.cs	327	preserve	-	Export-{0}-{1:yyyy-MM-dd-HH-mm-ss}			
+5c8ad619b9	Meddle/Meddle.Plugin/UI/DebugTab.cs	328	translate	P2	Save File			
+886f9e828b	Meddle/Meddle.Plugin/UI/DebugTab.cs	337	translate	P2	File not found: {0}			
+cf301c813c	Meddle/Meddle.Plugin/UI/DebugTab.cs	350	parser	-	.mdl			
+92945a8acb	Meddle/Meddle.Plugin/UI/DebugTab.cs	352	translate	P2	Export Model	model=模型#glossary		
+08720a2ce5	Meddle/Meddle.Plugin/UI/DebugTab.cs	357	preserve	-	Export-{0}-{1:yyyy-MM-dd-HH-mm-ss}			
+81d05aec33	Meddle/Meddle.Plugin/UI/DebugTab.cs	359	translate	P2	Save Instances	Instances=任務內#Addon:7959:0		
+6d971d7f08	Meddle/Meddle.Plugin/UI/DebugTab.cs	375	parser	-	.tex			
+8a75b00226	Meddle/Meddle.Plugin/UI/DebugTab.cs	377	translate	P2	Export Texture	texture=貼圖#glossary		
+6e1ce61884	Meddle/Meddle.Plugin/UI/DebugTab.cs	382	preserve	-	Export-{0}-{1:yyyy-MM-dd-HH-mm-ss}			
+9b2dc1500c	Meddle/Meddle.Plugin/UI/DebugTab.cs	383	translate	P2	Save Texture	texture=貼圖#glossary		
+884b4310c1	Meddle/Meddle.Plugin/UI/DebugTab.cs	394	translate	P2	File not found: {0}			
+5c22e589bd	Meddle/Meddle.Plugin/UI/DebugTab.cs	412	preserve	-	.png			
+b32e5916c6	Meddle/Meddle.Plugin/UI/DebugTab.cs	419	parser	-	.tex			
+40017100f7	Meddle/Meddle.Plugin/UI/DebugTab.cs	436	translate	P2	Stain: {0}, {1}			
+a3186bfd69	Meddle/Meddle.Plugin/UI/DebugTab.cs	439	translate	P2	Color			
+c2176addab	Meddle/Meddle.Plugin/UI/DebugTab.cs	457	preserve	-	[{0}|{1:X8}] {2} - {3} {4}			
+cbb435fd4f	Meddle/Meddle.Plugin/UI/DebugTab.cs	457	translate	P2	Visible: {0}			
+a08054d51e	Meddle/Meddle.Plugin/UI/DebugTab.cs	457	preserve	-				
+cacf4ba880	Meddle/Meddle.Plugin/UI/DebugTab.cs	459	translate	P2	Address: {0:X8}			
+5350fb333f	Meddle/Meddle.Plugin/UI/DebugTab.cs	459	preserve	-	{0:X8}			
+7d87e8902d	Meddle/Meddle.Plugin/UI/DebugTab.cs	460	translate	P2	Name: {0}			
+b3eccceb09	Meddle/Meddle.Plugin/UI/DebugTab.cs	461	translate	P2	Type: {0}			
+aafe92be03	Meddle/Meddle.Plugin/UI/DebugTab.cs	466	translate	P2	DrawObject Address: {0:X8}			
+c0c441c3d4	Meddle/Meddle.Plugin/UI/DebugTab.cs	466	preserve	-	{0:X8}			
+7a4c85ead0	Meddle/Meddle.Plugin/UI/DebugTab.cs	467	translate	P2	DrawObject Type: {0}			
+86ad751535	Meddle/Meddle.Plugin/UI/DebugTab.cs	468	translate	P2	DrawObject Position: {0}			
+374ede640f	Meddle/Meddle.Plugin/UI/DebugTab.cs	469	translate	P2	DrawObject Rotation: {0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		
+68ccee5039	Meddle/Meddle.Plugin/UI/DebugTab.cs	470	translate	P2	DrawObject Scale: {0}			
+0b79760118	Meddle/Meddle.Plugin/UI/DebugTab.cs	475	preserve	-	CharacterBase			
+a1d811f404	Meddle/Meddle.Plugin/UI/DebugTab.cs	489	translate	P2	HousingManager: {0:X8}			
+cb61384c62	Meddle/Meddle.Plugin/UI/DebugTab.cs	489	preserve	-	{0:X8}			
+13c0811343	Meddle/Meddle.Plugin/UI/DebugTab.cs	490	translate	P2	CurrentTerritory: {0:X8}			
+29b0b86787	Meddle/Meddle.Plugin/UI/DebugTab.cs	490	preserve	-	{0:X8}			
+3c4cc58f38	Meddle/Meddle.Plugin/UI/DebugTab.cs	491	translate	P2	LayoutWorld: {0:X8}			
+932df63791	Meddle/Meddle.Plugin/UI/DebugTab.cs	491	preserve	-	{0:X8}			
+c77250a509	Meddle/Meddle.Plugin/UI/DebugTab.cs	492	translate	P2	ActiveLayout: {0:X8}			
+31d02e81cd	Meddle/Meddle.Plugin/UI/DebugTab.cs	492	preserve	-	{0:X8}			
+cc6cde1ce9	Meddle/Meddle.Plugin/UI/DebugTab.cs	497	translate	P2	Clear Caches			
+daa2b888cd	Meddle/Meddle.Plugin/UI/DebugTab.cs	502	internal-id	-				
+9682137ed5	Meddle/Meddle.Plugin/UI/DebugTab.cs	503	translate	P2	Type			
+e8e470af43	Meddle/Meddle.Plugin/UI/DebugTab.cs	504	translate	P2	Path			
+99555815aa	Meddle/Meddle.Plugin/UI/DebugTab.cs	511	translate	P2	Shpk			
+2c481a8366	Meddle/Meddle.Plugin/UI/DebugTab.cs	520	translate	P2	Mtrl			
+4b51d3ddae	Meddle/Meddle.Plugin/UI/DebugTab.cs	529	translate	P2	Mdl			
+8d1bf7fc54	Meddle/Meddle.Plugin/UI/DebugTab.cs	538	translate	P2	Tex			
+f3126027ba	Meddle/Meddle.Plugin/UI/DebugTab.cs	550	translate	P2	No characters found			
+8adfd76e6c	Meddle/Meddle.Plugin/UI/DebugTab.cs	555	translate	P2	Address: {0:X8}			
+cc4eee5fe7	Meddle/Meddle.Plugin/UI/DebugTab.cs	558	translate	P2	Click to copy			
+79f02ab653	Meddle/Meddle.Plugin/UI/DebugTab.cs	562	preserve	-	{0:X8}			
+4e10de1d28	Meddle/Meddle.Plugin/UI/DebugTab.cs	569	translate	P2	Character is null	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		
+7fb70e0d25	Meddle/Meddle.Plugin/UI/DebugTab.cs	576	translate	P2	DrawObject is null			
+6b0522f47c	Meddle/Meddle.Plugin/UI/DebugTab.cs	580	translate	P2	DrawObject Address: {0:X8}			
+eab5a9f0c6	Meddle/Meddle.Plugin/UI/DebugTab.cs	583	translate	P2	Object Type: {0}			
+3d9c7d6b1e	Meddle/Meddle.Plugin/UI/DebugTab.cs	590	translate	P2	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		
+3f01b7069d	Meddle/Meddle.Plugin/UI/DebugTab.cs	598	translate	P2	Ornament DrawObject Address: {0:X8}			
+b8b354c1d5	Meddle/Meddle.Plugin/UI/DebugTab.cs	600	translate	P2	Ornament Object Type: {0}			
+fba3f64790	Meddle/Meddle.Plugin/UI/DebugTab.cs	604	translate	P2	Ornament			
+403b2c2ebc	Meddle/Meddle.Plugin/UI/DebugTab.cs	615	translate	P2	Mount DrawObject Address: {0:X8}	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0		
+9f5ddc60ae	Meddle/Meddle.Plugin/UI/DebugTab.cs	617	translate	P2	Mount Object Type: {0}	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0		
+32d3462805	Meddle/Meddle.Plugin/UI/DebugTab.cs	621	translate	P2	Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0		
+9976db9ddb	Meddle/Meddle.Plugin/UI/DebugTab.cs	632	translate	P2	Companion DrawObject Address: {0:X8}	Companion=搭檔#Addon:3511:0		
+91ff8e29c5	Meddle/Meddle.Plugin/UI/DebugTab.cs	634	translate	P2	Companion Object Type: {0}	Companion=搭檔#Addon:3511:0		
+23d1b7cff4	Meddle/Meddle.Plugin/UI/DebugTab.cs	638	translate	P2	Companion	Companion=搭檔#Addon:3511:0		
+0fb0e1bff9	Meddle/Meddle.Plugin/UI/DebugTab.cs	649	translate	P2	Weapon {0} DrawObject Address: {1:X8}			
+d2d3e92160	Meddle/Meddle.Plugin/UI/DebugTab.cs	651	translate	P2	Weapon {0} Object Type: {1}			
+e8d4fe7225	Meddle/Meddle.Plugin/UI/DebugTab.cs	655	translate	P2	Weapon {0}			
+8e9a2dd455	Meddle/Meddle.Plugin/UI/DebugTab.cs	665	translate	P2	{0} CharacterBase is null			
+632c356ef0	Meddle/Meddle.Plugin/UI/DebugTab.cs	668	internal-id	-	{0:X8}			
+8cb90770ba	Meddle/Meddle.Plugin/UI/DebugTab.cs	671	translate	P2	Visible: {0}			
+941279e8f0	Meddle/Meddle.Plugin/UI/DebugTab.cs	672	translate	P2	ModelType: {0}			
+0ea8c1c1a9	Meddle/Meddle.Plugin/UI/DebugTab.cs	677	translate	P2	RaceSexId: {0}			
+96c01f2213	Meddle/Meddle.Plugin/UI/DebugTab.cs	678	translate	P2	HairId: {0}			
+e4dab59692	Meddle/Meddle.Plugin/UI/DebugTab.cs	679	translate	P2	FaceId: {0}			
+9e678d2afc	Meddle/Meddle.Plugin/UI/DebugTab.cs	680	translate	P2	TailEarId: {0}			
+d765b5234e	Meddle/Meddle.Plugin/UI/DebugTab.cs	681	translate	P2	FurId: {0}			
+7f8de4ad0b	Meddle/Meddle.Plugin/UI/DebugTab.cs	683	translate	P2	Highlights: {0}			
+f74833106b	Meddle/Meddle.Plugin/UI/DebugTab.cs	684	translate	P2	Lipstick: {0}			
+fda32b851a	Meddle/Meddle.Plugin/UI/DebugTab.cs	690	translate	P2	{0} Skeleton is null	skeleton=骨架#glossary		
+516b490925	Meddle/Meddle.Plugin/UI/DebugTab.cs	694	translate	P2	Skeleton: {0:X8}	skeleton=骨架#glossary		
+d6a1beb63b	Meddle/Meddle.Plugin/UI/DebugTab.cs	695	translate	P2	Partial Skeleton Count: {0}	skeleton=骨架#glossary		
+8db9f11fa7	Meddle/Meddle.Plugin/UI/DebugTab.cs	697	translate	P2	Draw Bones			
+f6210fae5b	Meddle/Meddle.Plugin/UI/DebugTab.cs	700	translate	P2	Bone Mode	bone=骨骼#glossary		
+d3ae28c9e5	Meddle/Meddle.Plugin/UI/DebugTab.cs	703	internal-id	-				
+1457f2e435	Meddle/Meddle.Plugin/UI/DebugTab.cs	717	translate	P2	Bone Search	bone=骨骼#glossary		
+2fb168abdb	Meddle/Meddle.Plugin/UI/DebugTab.cs	720	internal-id	-				
+27dfc5e71c	Meddle/Meddle.Plugin/UI/DebugTab.cs	730	translate	P2	Partial Skeleton {0}: {1}	skeleton=骨架#glossary		
+2f9c8a6b1c	Meddle/Meddle.Plugin/UI/DebugTab.cs	734	translate	P2	Partial Skeleton Bone Count: {0}	skeleton=骨架#glossary;bone=骨骼#glossary		
+4e45d3f018	Meddle/Meddle.Plugin/UI/DebugTab.cs	735	internal-id	-				
+901e7664e9	Meddle/Meddle.Plugin/UI/DebugTab.cs	736	translate	P2	Bone	bone=骨骼#glossary		
+bd5113dd3f	Meddle/Meddle.Plugin/UI/DebugTab.cs	737	translate	P2	Parent			
+6a253e76e9	Meddle/Meddle.Plugin/UI/DebugTab.cs	738	translate	P2	Translation			
+f65806d36a	Meddle/Meddle.Plugin/UI/DebugTab.cs	739	translate	P2	Rotation	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		
+57559c835b	Meddle/Meddle.Plugin/UI/DebugTab.cs	740	translate	P2	Scale			
+01fbfcb4f1	Meddle/Meddle.Plugin/UI/DebugTab.cs	749	translate	P2	Draw Models			
+eeba3c4df3	Meddle/Meddle.Plugin/UI/DebugTab.cs	763	translate	P2	Model {0} - {1:X8}	model=模型#glossary		
+9708763436	Meddle/Meddle.Plugin/UI/DebugTab.cs	770	translate	P2	Model: {0:X8}	model=模型#glossary		
+e9fb4ae066	Meddle/Meddle.Plugin/UI/DebugTab.cs	770	preserve	-	{0:X8}			
+1734dc38d8	Meddle/Meddle.Plugin/UI/DebugTab.cs	771	translate	P2	Name: {0}			
+fc029ceb3b	Meddle/Meddle.Plugin/UI/DebugTab.cs	772	translate	P2	Material Count: {0}	Material=必要素材#Addon:10372:0		
+e39f583bcc	Meddle/Meddle.Plugin/UI/DebugTab.cs	773	translate	P2	Bone Count: {0}	bone=骨骼#glossary		
+b59cbde624	Meddle/Meddle.Plugin/UI/DebugTab.cs	775	translate	P2	Materials	Materials=修理材料#Addon:518:0;Materials=素材#Addon:1433:0;Materials=材料#Addon:13409:0;Materials=所需開拓素材#Addon:14273:0;Materials=開拓素材#Addon:14283:0		
+496f5f7f1f	Meddle/Meddle.Plugin/UI/DebugTab.cs	783	translate	P2	Material {0} - {1:X8}	Material=必要素材#Addon:10372:0		
+16402170c7	Meddle/Meddle.Plugin/UI/DebugTab.cs	788	translate	P2	Material: {0:X8}	Material=必要素材#Addon:10372:0		
+e407793061	Meddle/Meddle.Plugin/UI/DebugTab.cs	788	preserve	-	{0:X8}			
+7fb7aa78cd	Meddle/Meddle.Plugin/UI/DebugTab.cs	789	translate	P2	Material Resource: {0:X8}	Material=必要素材#Addon:10372:0		
+82b75d0af6	Meddle/Meddle.Plugin/UI/DebugTab.cs	789	preserve	-	{0:X8}			
+a2db9a8045	Meddle/Meddle.Plugin/UI/DebugTab.cs	790	translate	P2	Texture Count: {0}	texture=貼圖#glossary		
+811c628432	Meddle/Meddle.Plugin/UI/DebugTab.cs	798	translate	P2	Texture {0} - {1:X8}	texture=貼圖#glossary		
+1023819247	Meddle/Meddle.Plugin/UI/DebugTab.cs	803	translate	P2	Texture: {0:X8}	texture=貼圖#glossary		
+35336d71cc	Meddle/Meddle.Plugin/UI/DebugTab.cs	803	preserve	-	{0:X8}			
+6b65a5038a	Meddle/Meddle.Plugin/UI/DebugTab.cs	804	translate	P2	Id: {0}			
+c3d5b0f5a3	Meddle/Meddle.Plugin/UI/DebugTab.cs	805	translate	P2	SamplerFlags: {0}			
+6c71d86d12	Meddle/Meddle.Plugin/UI/DebugTab.cs	806	translate	P2	Texture: {0}	texture=貼圖#glossary		
+5d7516d8c6	Meddle/Meddle.Plugin/UI/DebugTab.cs	810	translate	P2	Error: {0}			
+08038a58de	Meddle/Meddle.Plugin/UI/DebugTab.cs	816	translate	P2	Error: {0}			
+ef18f7c53e	Meddle/Meddle.Plugin/UI/DebugTab.cs	822	translate	P2	Error: {0}			
+36bcc998e8	Meddle/Meddle.Plugin/UI/DebugTab.cs	829	translate	P2	Error: {0}			
+e005f4e392	Meddle/Meddle.Plugin/UI/DebugTab.cs	835	translate	P2	Error: {0}			
+31e2192c5c	Meddle/Meddle.Plugin/UI/DebugTab.cs	868	preserve	-	[{0}] {1}			
+9387048707	Meddle/Meddle.Plugin/UI/DebugTab.cs	879	preserve	-	{0:F3}			
+11af16f35c	Meddle/Meddle.Plugin/UI/DebugTab.cs	881	translate	P2	X:{0:F2} Y:{1:F2} 			
+ef64cc1e0f	Meddle/Meddle.Plugin/UI/DebugTab.cs	882	translate	P2	Z:{0:F2} W:{1:F2}			
+7fe547a5d0	Meddle/Meddle.Plugin/UI/DebugTab.cs	884	preserve	-	{0:F3}			
+c9209a1d51	Meddle/Meddle.Plugin/UI/DebugTab.cs	897	log	-	EnvManagerEx is null			
+fa1a70155a	Meddle/Meddle.Plugin/UI/DebugTab.cs	902	translate	P2	Sunlight Color			
+a565563d13	Meddle/Meddle.Plugin/UI/DebugTab.cs	905	translate	P2	Moonlight Color			
+4678a6ea3a	Meddle/Meddle.Plugin/UI/DebugTab.cs	908	translate	P2	Ambient Color			
+1d2f373d42	Meddle/Meddle.Plugin/UI/EnumLabels.cs	16	translate	P1	Unsupported		不支援	
+7f61d7205c	Meddle/Meddle.Plugin/UI/EnumLabels.cs	17	translate	P1	SharedGroup		共用群組	
+40d06edda3	Meddle/Meddle.Plugin/UI/EnumLabels.cs	18	translate	P1	Housing	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0	房屋	
+76f84319bd	Meddle/Meddle.Plugin/UI/EnumLabels.cs	19	translate	P1	BgPart		背景部件	
+6072ae33dd	Meddle/Meddle.Plugin/UI/EnumLabels.cs	20	translate	P1	Light		光源	
+3114a9a7a6	Meddle/Meddle.Plugin/UI/EnumLabels.cs	21	translate	P1	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色	
+fa753da11b	Meddle/Meddle.Plugin/UI/EnumLabels.cs	22	translate	P1	Terrain	!Terrain=可選探索目的地#Addon:14343:0	地形	
+efa2f5ba1c	Meddle/Meddle.Plugin/UI/EnumLabels.cs	23	translate	P1	Camera	Camera=靠近玩家#Addon:4044:0;Camera=鏡頭#Addon:6078:0	鏡頭	
+e9a60a6bc4	Meddle/Meddle.Plugin/UI/EnumLabels.cs	24	translate	P1	EnvLighting		環境光照	
+8cb1269aa0	Meddle/Meddle.Plugin/UI/EnumLabels.cs	25	translate	P1	Decal		貼花	
+4efaeebe7a	Meddle/Meddle.Plugin/UI/EnumLabels.cs	35	preserve	-	, 			
+7e673510bf	Meddle/Meddle.Plugin/UI/EnumLabels.cs	38	translate	P1	True		是	
+852d67d1bd	Meddle/Meddle.Plugin/UI/EnumLabels.cs	38	translate	P1	False		否	
+635a570d87	Meddle/Meddle.Plugin/UI/EnumLabels.cs	42	translate	P1	Directional		平行光	
+57d38de4e9	Meddle/Meddle.Plugin/UI/EnumLabels.cs	43	translate	P1	PointLight		點光源	
+ae17c7ff15	Meddle/Meddle.Plugin/UI/EnumLabels.cs	44	translate	P1	SpotLight		聚光燈	
+428783cf35	Meddle/Meddle.Plugin/UI/EnumLabels.cs	45	translate	P1	AreaLight		區域光	
+9a0ca6b582	Meddle/Meddle.Plugin/UI/EnumLabels.cs	46	translate	P1	CapsuleLight		膠囊光	
+1fc014435b	Meddle/Meddle.Plugin/UI/EnumLabels.cs	52	translate	P1	Trace		追蹤	
+f2ec8e353a	Meddle/Meddle.Plugin/UI/EnumLabels.cs	53	translate	P1	Debug		除錯	
+50c52da5b4	Meddle/Meddle.Plugin/UI/EnumLabels.cs	54	translate	P1	Information		資訊	
+5f1f5760cb	Meddle/Meddle.Plugin/UI/EnumLabels.cs	55	translate	P1	Warning		警告	
+4626db86ce	Meddle/Meddle.Plugin/UI/EnumLabels.cs	56	translate	P1	Error		錯誤	
+316d836eed	Meddle/Meddle.Plugin/UI/EnumLabels.cs	57	translate	P1	Critical	!CRITICAL=完美#Addon:11249:0	嚴重	
+02d012bfc3	Meddle/Meddle.Plugin/UI/EnumLabels.cs	58	translate	P1	None		無	
+131172e4e5	Meddle/Meddle.Plugin/UI/EnumLabels.cs	64	translate	P1	Head	Head=頭部#Addon:740:0;Head=頭部裝備#Addon:4950:0;Head=・頭部#Addon:11983:0	頭部	
+5804cf3fd5	Meddle/Meddle.Plugin/UI/EnumLabels.cs	65	translate	P1	Top		身體	
+5f238cf869	Meddle/Meddle.Plugin/UI/EnumLabels.cs	66	translate	P1	Arms		手臂	
+b7a9c8dd0a	Meddle/Meddle.Plugin/UI/EnumLabels.cs	67	translate	P1	Legs	Legs=腿部#Addon:744:0;Legs=腿部裝備#Addon:4954:0;Legs=・腿部#Addon:11986:0	腿部	
+862d5b89e1	Meddle/Meddle.Plugin/UI/EnumLabels.cs	68	translate	P1	Feet	Feet=腳部#Addon:745:0;Feet=・腳部#Addon:11987:0	腳部	
+5d5d9245b3	Meddle/Meddle.Plugin/UI/EnumLabels.cs	69	translate	P1	Ear		耳部	
+21607cddbd	Meddle/Meddle.Plugin/UI/EnumLabels.cs	70	translate	P1	Neck	Neck=頸部#Addon:747:0	頸部	
+8aa31d2e5a	Meddle/Meddle.Plugin/UI/EnumLabels.cs	71	translate	P1	Wrist		腕部	
+8f7aa4cb65	Meddle/Meddle.Plugin/UI/EnumLabels.cs	72	translate	P1	RFinger		右指	
+7438e9cb50	Meddle/Meddle.Plugin/UI/EnumLabels.cs	73	translate	P1	LFinger		左指	
+99f9c1f1e4	Meddle/Meddle.Plugin/UI/EnumLabels.cs	74	translate	P1	Hair		頭髮	
+3b96ad3154	Meddle/Meddle.Plugin/UI/EnumLabels.cs	75	translate	P1	Face		臉部	
+fe852054ac	Meddle/Meddle.Plugin/UI/EnumLabels.cs	76	translate	P1	TailEars		尾巴/耳朵	
+0f8fbc0156	Meddle/Meddle.Plugin/UI/EnumLabels.cs	77	translate	P1	Glasses		臉部配件	
+eebeacbda0	Meddle/Meddle.Plugin/UI/EnumLabels.cs	78	translate	P1	Extra		額外	
+198c0bae69	Meddle/Meddle.Plugin/UI/EnumLabels.cs	84	translate	P1	Human		人類	
+7f384949b8	Meddle/Meddle.Plugin/UI/EnumLabels.cs	85	translate	P1	DemiHuman		亞人	
+9cf8f030e5	Meddle/Meddle.Plugin/UI/EnumLabels.cs	86	translate	P1	Monster	Monster=魔物#Addon:9632:0	魔物	
+1108791130	Meddle/Meddle.Plugin/UI/EnumLabels.cs	87	translate	P1	Weapon		武器	
+8256d48f2e	Meddle/Meddle.Plugin/UI/EnumLabels.cs	93	translate	P1	Player	Player=玩家#Addon:973:0	玩家	
+14d75ae2d6	Meddle/Meddle.Plugin/UI/EnumLabels.cs	94	translate	P1	BattleNpc		戰鬥 NPC	
+58e9cb8239	Meddle/Meddle.Plugin/UI/EnumLabels.cs	95	translate	P1	EventNpc		劇情 NPC	
+4827ec402f	Meddle/Meddle.Plugin/UI/EnumLabels.cs	96	translate	P1	MountType		坐騎	
+a44387809e	Meddle/Meddle.Plugin/UI/EnumLabels.cs	97	translate	P1	Companion	!Companion=搭檔#Addon:3511:0	寵物	
+71adc01738	Meddle/Meddle.Plugin/UI/EnumLabels.cs	98	translate	P1	Retainer	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員	
+b93328bb73	Meddle/Meddle.Plugin/UI/EnumLabels.cs	99	translate	P1	Ornament		時尚配件	
+c60312561e	Meddle/Meddle.Plugin/UI/EnumLabels.cs	105	translate	P1	Pc		玩家	
+536335eebe	Meddle/Meddle.Plugin/UI/EnumLabels.cs	106	translate	P1	BattleNpc		戰鬥 NPC	
+c23d63d376	Meddle/Meddle.Plugin/UI/EnumLabels.cs	107	translate	P1	EventNpc		劇情 NPC	
+6dbf90c024	Meddle/Meddle.Plugin/UI/EnumLabels.cs	108	translate	P1	Treasure		寶箱	
+3f5ab5fa43	Meddle/Meddle.Plugin/UI/EnumLabels.cs	109	translate	P1	Aetheryte	Aetheryte=乙太之光#Addon:8511:0	乙太之光	
+a39e95f9d2	Meddle/Meddle.Plugin/UI/EnumLabels.cs	110	translate	P1	GatheringPoint		採集點	
+e3bcf35b57	Meddle/Meddle.Plugin/UI/EnumLabels.cs	111	translate	P1	EventObj		事件物件	
+907649afd8	Meddle/Meddle.Plugin/UI/EnumLabels.cs	112	translate	P1	Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	坐騎	
+32d67a4a95	Meddle/Meddle.Plugin/UI/EnumLabels.cs	113	translate	P1	Companion	!Companion=搭檔#Addon:3511:0	寵物	
+7bbe5eb09a	Meddle/Meddle.Plugin/UI/EnumLabels.cs	114	translate	P1	Retainer	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員	
+e02a7be4fb	Meddle/Meddle.Plugin/UI/EnumLabels.cs	115	translate	P1	AreaObject		區域物件	
+780b5aa26c	Meddle/Meddle.Plugin/UI/EnumLabels.cs	116	translate	P1	Cutscene	cutscene=過場動畫#glossary	過場動畫	
+04ff91b9d8	Meddle/Meddle.Plugin/UI/EnumLabels.cs	117	translate	P1	HousingEventObject		房屋物件	
+52e9a09a4d	Meddle/Meddle.Plugin/UI/EnumLabels.cs	118	translate	P1	Ornament		時尚配件	
+19a2df62cf	Meddle/Meddle.Plugin/UI/Layout/Config.cs	42	translate	P1	Player	Player=玩家#Addon:973:0	玩家	wrapped at use: EnumExtensions.cs:14
+932c12a403	Meddle/Meddle.Plugin/UI/Layout/Config.cs	44	translate	P1	Camera	Camera=靠近玩家#Addon:4044:0;Camera=鏡頭#Addon:6078:0	鏡頭	wrapped at use: EnumExtensions.cs:14
+330d852436	Meddle/Meddle.Plugin/UI/Layout/Config.cs	46	translate	P1	Origin		原點	wrapped at use: EnumExtensions.cs:14
+fc4109a60a	Meddle/Meddle.Plugin/UI/Layout/Config.cs	53	translate	P1	Overlay Options	overlay=覆蓋層#glossary	覆蓋層選項	
+e3904f2050	Meddle/Meddle.Plugin/UI/Layout/Config.cs	56	translate	P1	Dot Color		圓點顏色	
+d8ec9b2a11	Meddle/Meddle.Plugin/UI/Layout/Config.cs	63	translate	P1	Draw Overlay	overlay=覆蓋層#glossary	繪製覆蓋層	
+91aa94b6f6	Meddle/Meddle.Plugin/UI/Layout/Config.cs	70	translate	P1	Draw Children		繪製子物件	
+2b7cb906ae	Meddle/Meddle.Plugin/UI/Layout/Config.cs	77	translate	P1	Trace to Parent		連線至父物件	
+bea15f2e2d	Meddle/Meddle.Plugin/UI/Layout/Config.cs	84	translate	P1	Trace to Hovered		連線至游標所指物件	
+5f8348a845	Meddle/Meddle.Plugin/UI/Layout/Config.cs	91	translate	P1	Parse Options		解析選項	
+fbab83fb20	Meddle/Meddle.Plugin/UI/Layout/Config.cs	94	translate	P1	Cutoff Distance	Distance=距離#Addon:6691:0	截止距離	
+f9cb19d6cb	Meddle/Meddle.Plugin/UI/Layout/Config.cs	100	translate	P1	Current Origin: (X:{0:F2}, Y:{1:F2}, Z{2:F2})		目前原點：(X:{0:F2}, Y:{1:F2}, Z{2:F2})	
+c611ec4aa0	Meddle/Meddle.Plugin/UI/Layout/Config.cs	102	translate	P1	Origin		原點	
+a9c43dd6b4	Meddle/Meddle.Plugin/UI/Layout/Config.cs	109	translate	P1	The origin point for layout display (does not affect exports)\nPlayer: The player's position\nCamera: The camera's position\nOrigin: 0,0,0	Player=玩家#Addon:973:0;Camera=靠近玩家#Addon:4044:0;Camera=鏡頭#Addon:6078:0	佈局顯示的原點（不影響匯出）\n玩家：玩家的位置\n鏡頭：鏡頭的位置\n原點：0,0,0	
+28ae3cd576	Meddle/Meddle.Plugin/UI/Layout/Config.cs	113	translate	P1	WARNING: Using Player or Origin as the origin point may cause issues with cutscenes	Player=玩家#Addon:973:0	警告：以「玩家」或「原點」作為原點，可能會在過場動畫中造成問題	
+cec32a64b0	Meddle/Meddle.Plugin/UI/Layout/Config.cs	117	translate	P1	Draw Types		繪製類型	
+5d63b8f6f1	Meddle/Meddle.Plugin/UI/Layout/Config.cs	151	translate	P1	List Options		清單選項	
+e5680d1a15	Meddle/Meddle.Plugin/UI/Layout/Config.cs	154	translate	P1	Include Shared Groups Where Sub Items Are Visible	!Shared=與其他角色公用#Addon:11131:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	包含子項目可見的共用群組	
+eaf001f5e3	Meddle/Meddle.Plugin/UI/Layout/Config.cs	160	translate	P1	If enabled, shared groups will be included in the layout if any of their sub items are visible.\nThis may mean that complex shared groups will be included in the layout, even if only a small subset of the items are within the cutoff distance.\nIf disabled, shared groups will only be included if the shared group origin is within the cutoff distance.		啟用時，只要共用群組有任何子項目可見，就會納入佈局。\n這表示即使只有一小部分項目在截止距離內，複雜的共用群組也可能會納入佈局。\n停用時，只有共用群組的原點在截止距離內才會納入。	
+71b393dc90	Meddle/Meddle.Plugin/UI/Layout/Config.cs	163	translate	P1	Hide Offscreen Characters	Characters=角色#Addon:9874:0	隱藏畫面外的角色	
+f5381f01a0	Meddle/Meddle.Plugin/UI/Layout/Config.cs	170	translate	P1	Order by Distance	Distance=距離#Addon:6691:0	依距離排序	
+dac6370565	Meddle/Meddle.Plugin/UI/Layout/Config.cs	177	translate	P1	Max Item Count	!Item=道具#Addon:355:0;!Item=裝備#Addon:856:0;!Item=道具名#Addon:2163:0;!Item=物品#Addon:2167:0;!Item=物品名#Addon:3403:0;!Item=所需道具#Addon:4376:0;!Item=籌備委託品#Addon:4576:0;!Item=接受道具#Addon:4930:0;!Item=搜尋範圍#Addon:12206:0	項目數量上限	
+4cbe6d9de5	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	17	internal-id	-				
+c118263d48	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	19	translate	P1	Data		資料	
+10b53ca1b1	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	20	translate	P1	Options		選項	
+32f182f0f7	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	33	translate	P1	Max depth reached		已達最大深度	
+50e982ab47	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	43	preserve	-	{0} - {1}			
+7fa5b8c23d	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	44	preserve	-	{0} - {1} - {2}			
+692e9f4cde	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	44	translate	P1	Visible		可見	
+0a485c4e43	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	44	translate	P1	Hidden	!Hidden=隱藏資源#Addon:627:0	隱藏	
+9c6fe87d7c	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	45	preserve	-	{0} - {1}			
+d6c1fdc495	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	46	preserve	-	{0} - {1}			
+5eeb7640f8	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	52	preserve	-	 - {0}			
+7c229d462f	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	59	preserve	-	, 			
+69ca7b1c9c	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	59	preserve	-	{0}[{1}]			
+bfa06398af	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	60	preserve	-	 ({0})			
+26f3010828	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	64	preserve	-	[{0:F1}y] {1}			
+d873146b30	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	67	translate	P1	Id: {0}		ID：{0}	
+9eabd06d04	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	67	preserve	-	{0:X8}			
+412929408d	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	68	translate	P1	Type: {0}		類型：{0}	
+2cb717e657	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	69	translate	P1	Position: {0}		位置：{0}	
+5cfd95fe1a	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	70	translate	P1	Rotation: {0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0	旋轉：{0}	
+9754abbc84	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	71	translate	P1	Scale: {0}		縮放：{0}	
+b6084a0ea1	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	75	translate	P1	Full Path: {0}		完整路徑：{0}	
+2b575d90a2	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	76	translate	P1	Game Path: {0}		遊戲路徑：{0}	
+ce83aa91ec	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	81	translate	P1	Color		顏色	
+5b239857fe	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	87	translate	P1	Sunlight		日光	
+019eb5ca84	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	88	translate	P1	Moonlight		月光	
+8848dcd0d4	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	89	translate	P1	Ambient		環境光	
+3a7268ce4b	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	94	translate	P1	Diffuse Path: {0}		漫反射路徑：{0}	
+3b37b12c5f	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	95	translate	P1	Normal Path: {0}		法線路徑：{0}	
+3ea5286006	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	96	translate	P1	Specular Path: {0}		鏡面反射路徑：{0}	
+a187cd229b	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	101	translate	P1	FoV: {0}		視野範圍：{0}	
+a8787d7544	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	102	translate	P1	Aspect Ratio: {0}	Aspect Ratio=高寬比#Addon:5931:0	高寬比：{0}	
+162f6f27ae	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	103	translate	P1	Actual Rotation: {0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0	實際旋轉：{0}	
+411bb01fbf	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	108	translate	P1	Kind: {0}		種類：{0}	
+9049a62ded	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	109	translate	P1	Object Name: {0}		物件名稱：{0}	
+0dd284749b	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	113	translate	P1	Stain ({0})		染色（{0}）	
+dcf7693a98	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	115	translate	P1	Stain		染色	
+089da419de	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	119	translate	P1	No Stain		未染色	
+0a40b6de7c	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	122	translate	P1	Default Stain {0}		預設染色 {0}	
+4c4de621e2	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	124	translate	P1	Default Stain		預設染色	
+ac221442a5	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	130	translate	P1	Stain		染色	
+c50c276be5	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	132	translate	P1	Stain		染色	
+1a8e6d219f	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	136	translate	P1	No Stain		未染色	
+b26e021763	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	144	translate	P1	BgChangeMaterialPath: {0}		背景替換材質路徑：{0}	
+629c6805b5	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	175	translate	P1	Plate Count: {0}		地塊數量：{0}	
+52ff0b246d	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	176	translate	P1	Plate Size: {0}		地塊大小：{0}	
+6a2d500965	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	177	translate	P1	Clip Distance: {0}	!clip=卡 GCD#glossary;Distance=距離#Addon:6691:0	裁剪距離：{0}	
+d9ea83a59d	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	179	translate	P1	Plates		地塊	
+2ccd811668	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	184	translate	P1	Plate {0}		地塊 {0}	
+f69a436235	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	187	translate	P1	Position: {0}		位置：{0}	
+257d9a8382	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	190	preserve	-	{0}/bgplate/{1:D4}.mdl			
+9ffdb77239	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	197	translate	P1	No plate data		沒有地塊資料	
+3b796c0e28	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	200	translate	P1	Model Path: {0}	model=模型#glossary	模型路徑：{0}	
+4bd03c72a7	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	201	translate	P1	Game Path: {0}		遊戲路徑：{0}	
+e9274da5d8	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	206	translate	P1	Material: {0}	!Material=必要素材#Addon:10372:0	材質：{0}	
+3e842b8741	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	208	translate	P1	Material Path: {0}	!Material=必要素材#Addon:10372:0	材質路徑：{0}	
+3c3254b24e	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	209	translate	P1	Game Path: {0}		遊戲路徑：{0}	
+63a8ebd943	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	210	translate	P1	Shader Path: {0}	shader=著色器#glossary	著色器路徑：{0}	
+9a21feb584	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	211	translate	P1	Texture Count: {0}	texture=貼圖#glossary	貼圖數量：{0}	
+02ffba2c5f	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	214	translate	P1	Texture: {0}	texture=貼圖#glossary	貼圖：{0}	
+a10545399f	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	216	translate	P1	Texture Path: {0}	texture=貼圖#glossary	貼圖路徑：{0}	
+0104e4b07c	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	217	translate	P1	Game Path: {0}		遊戲路徑：{0}	
+30cb4a0da0	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	227	translate	P1	Kind: {0}		種類：{0}	
+aff8f39fe1	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	228	translate	P1	Name: {0}		名稱：{0}	
+9c1b3a13fc	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	230	translate	P1	Models		模型	
+ba743b47a0	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	233	translate	P1	Model: {0}	model=模型#glossary	模型：{0}	
+69ae7407f5	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	236	translate	P1	Model Path: {0}	model=模型#glossary	模型路徑：{0}	
+2b1d8296aa	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	237	translate	P1	Game Path: {0}		遊戲路徑：{0}	
+c830d7e87d	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	240	translate	P1	Deformer Path: {0}		變形器路徑：{0}	
+f0a6813944	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	241	translate	P1	Deformer Id: {0}		變形器 ID：{0}	
+6bb923ee02	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	242	translate	P1	Race Sex Id: {0}	!Race=出賽#Addon:9133:0	種族性別 ID：{0}	
+709e9d048f	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	248	translate	P1	Material: {0}	!Material=必要素材#Addon:10372:0	材質：{0}	
+8e6866c11f	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	251	translate	P1	Material Path: {0}	!Material=必要素材#Addon:10372:0	材質路徑：{0}	
+9a3689d34b	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	252	translate	P1	Game Path: {0}		遊戲路徑：{0}	
+4530930b7f	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	253	translate	P1	Shader Path: {0}	shader=著色器#glossary	著色器路徑：{0}	
+661eb7e5ba	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	254	translate	P1	Texture Count: {0}	texture=貼圖#glossary	貼圖數量：{0}	
+75e6419bfa	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	257	translate	P1	Texture: {0}	texture=貼圖#glossary	貼圖：{0}	
+af7abe7620	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	260	translate	P1	Texture Path: {0}	texture=貼圖#glossary	貼圖路徑：{0}	
+df14faba1d	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	261	translate	P1	Game Path: {0}		遊戲路徑：{0}	
+2efee5e074	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	273	translate	P1	Width: {0}		寬度：{0}	
+cae4db85ed	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	274	translate	P1	Height: {0}		高度：{0}	
+7b286d6cf6	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	275	translate	P1	Format: {0}		格式：{0}	
+6cbcad0779	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	276	translate	P1	Mipmap Count: {0}		Mipmap 數量：{0}	
+f1bffc70ed	Meddle/Meddle.Plugin/UI/Layout/Instance.cs	277	translate	P1	Array Count: {0}		陣列數量：{0}	
+0b39b16b9c	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	53	preserve	-				
+30906e8957	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	82	translate	P1	Layout	Layout=選擇佈局#Addon:5798:0;Layout=佈局#Addon:5807:0;Layout=規劃#Addon:6237:0	佈局	wrapped at use: MeddleWindowBase.cs:35
+3814ff185a	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	110	translate	P1	Selected		已選取	
+64d55a0ad2	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	115	translate	P1	All		全部	
+504edcfb35	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	124	internal-id	-	ExportSettingsPopup			
+c474237ca1	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	138	log	-	Failed to draw Layout window			
+a4cfde043b	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	141	translate	P1	Failed to draw Layout window	Layout=選擇佈局#Addon:5798:0;Layout=佈局#Addon:5807:0;Layout=規劃#Addon:6237:0	無法繪製佈局視窗	
+22c5138160	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	148	translate	P1	Search		搜尋	
+d21e103add	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	150	internal-id	-	layoutTable			
+2b8eb424ac	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	212	translate	P1	Export {0} instance(s)		匯出 {0} 個物件	
+48c06d381a	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	214	translate	P1	Add {0} instance(s) to selection		將 {0} 個物件加入選取	
+78e98c6e54	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	222	translate	P1	Total: {0}		總計：{0}	
+200a6750e4	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	230	translate	P1	No instances selected		未選取任何物件	
+0225426f88	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	234	internal-id	-	selectedTable			
+c37f773eb0	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	235	translate	P1	Export {0} instance(s)		匯出 {0} 個物件	
+73ad74d460	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	238	translate	P1	Clear all		全部清除	
+10ca7a17a7	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	299	translate	P1	Resolve this instance		解析此物件	
+851c096e90	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	374	log	-	Export task already running			
+10537aa1c4	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	378	internal-id	-	ExportSettingsPopup			
+8b60f3d942	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	406	translate	P1	Export		匯出	
+c34460ba2a	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	434	log	-	Parented instance {type} {name} is already in the list as a child of {parentName}, skipping			
+b5341b0e49	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	444	preserve	-	InstanceExport-{0:yyyy-MM-dd-HH-mm-ss}			
+a8c44f5dee	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	446	translate	P1	Save Instances	!Instances=任務內#Addon:7959:0	儲存物件	
+c0bc77f64e	Meddle/Meddle.Plugin/UI/Layout/LayoutWindow.cs	466	translate	P1	Cancel		取消	
+80d9dda94b	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	26	internal-id	-				
+65eb076141	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	75	translate	P1	Path: {0}		路徑：{0}	
+c4d3c9eb1a	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	78	translate	P1	Game Path: {0}		遊戲路徑：{0}	
+63f7bb2fa9	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	83	translate	P1	Pos: {0} Rot: {1} Scale: {2}		位置：{0} 旋轉：{1} 縮放：{2}	
+9d2ea0cfc1	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	89	translate	P1	Instance Type: {0}		物件類型：{0}	
+bf161d63cb	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	94	translate	P1	Housing: {0}	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0	房屋：{0}	
+008ca130ee	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	95	translate	P1	Kind: {0}		種類：{0}	
+3ee5bd08e5	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	99	translate	P1	Stain ({0})		染色（{0}）	
+926d8e448e	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	101	translate	P1	Stain		染色	
+89506a88ed	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	105	translate	P1	Stain (Default:{0})		染色（預設：{0}）	
+71daa75e02	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	107	translate	P1	Stain		染色	
+dd2d8e6918	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	113	translate	P1	Light Type: {0}		光源類型：{0}	
+7653e0fd37	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	115	translate	P1	Color		顏色	
+8cf6343250	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	117	preserve	-	HDR: {0}			
+9afcc66851	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	119	preserve	-	RGB: {0}			
+c770fb4668	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	121	translate	P1	Intensity: {0}		強度：{0}	
+6e0bbe816d	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	122	translate	P1	Range: {0}		範圍：{0}	
+b434c8f7a8	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	127	translate	P1	Character: {0}	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色：{0}	
+906f785af1	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	128	translate	P1	Kind: {0}		種類：{0}	
+d27ce3ee28	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	144	preserve	-				
+2318d262df	Meddle/Meddle.Plugin/UI/Layout/Overlay.cs	152	preserve	-	{0}: {1}			
+560c70bba7	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	101	translate	P1	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色	wrapped at use: MeddleWindowBase.cs:35
+4402b5bcfe	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	111	translate	P1	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色	
+0802b55f5d	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	115	translate	P1	No character selected		未選擇角色	
+fd3540c53b	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	121	internal-id	-	ExportSettingsPopup			
+292962515d	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	135	log	-	Disposing CharacterTabAlt			
+1639c010d5	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	146	translate	P1	Bad things happened, too deep		發生問題，層級過深	
+6575501fd9	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	152	translate	P1	Character is null	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色為 null	
+73f87e200c	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	160	translate	P1	Draw object is null		繪製物件為 null	
+6dca25f7ac	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	165	translate	P1	Draw object is not a character base		繪製物件不是 CharacterBase	
+37e1b9db9c	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	176	translate	P1	Export All Models With Attaches		匯出所有模型與附加物	
+7ff7efdfcf	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	181	log	-	Failed to get character info from draw object			
+9ade17e4d8	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	188	translate	P1	Attaches are weapons, mounts, companions, parasols, etc. If you wish to export them separately, use the export buttons in their respective sections.		附加物是指武器、坐騎、寵物、陽傘等。如果想分開匯出，請使用各區段中的匯出按鈕。	
+60b8363b41	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	201	translate	P1	Weapon {0}		武器 {0}	
+dceaeaa1f5	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	202	preserve	-	{0}_Weapon			
+4c07de3717	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	209	translate	P1	Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	坐騎	
+e03b5252a7	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	221	translate	P1	Ornament		時尚配件	
+d711c3f276	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	226	translate	P1	Error: {0}		錯誤：{0}	
+624a7a5348	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	232	translate	P1	Character draw time: {0} ms	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色繪製時間：{0} 毫秒	
+e572711da1	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	265	log	-	Export task already running			
+493d5c072f	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	269	internal-id	-	ExportSettingsPopup			
+94b49e74e4	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	285	translate	P1	Export		匯出	
+009a949bb1	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	288	preserve	-	Character-{0}-{1:yyyy-MM-dd-HH-mm-ss}	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		
+bdee8298dd	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	290	translate	P1	Save Instances	!Instances=任務內#Addon:7959:0	儲存物件	
+b2176a0a50	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	298	preserve	-	{0}_blob.json			
+5723219551	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	301	preserve	-	Character-{0}	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		
+bf44a2b21b	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	305	translate	P1	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色	
+fcc7a32c37	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	319	translate	P1	Cancel		取消	
+487f35b0ba	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	334	translate	P1	Draw object is null		繪製物件為 null	
+c816dc9ac1	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	341	translate	P1	Draw object is not a character base ({0})		繪製物件不是 CharacterBase（{0}）	
+2c43e69a4e	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	345	internal-id	-	{0}			
+856cc1fb26	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	348	translate	P1	Export All Models		匯出所有模型	
+08eb3eb112	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	353	log	-	Failed to get character info from draw object			
+809f7d87b4	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	367	translate	P1	Export Selected Models ({0})		匯出已選取的模型（{0}）	
+c638f563fa	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	373	log	-	Failed to get character info from draw object			
+a46c842aa6	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	385	internal-id	-				
+48a3e6f25f	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	386	translate	P1	Options		選項	
+739bdd717c	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	387	translate	P1	Character Data	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色資料	
+0c39a21f76	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	416	internal-id	-	{0}			
+4a6634c60f	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	426	internal-id	-	ExportModelPopup			
+56f2d18ce3	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	431	internal-id	-				
+c8fe77d9e4	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	445	internal-id	-	ExportModelPopup			
+fa603bcd45	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	449	translate	P1	Export as mdl		匯出為 mdl	
+472316d22e	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	451	translate	P1	Save Model	model=模型#glossary	儲存模型	
+ee745f5af2	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	451	translate	P1	Model File{.mdl}	model=模型#glossary	模型檔案{.mdl}	
+4b2060a39e	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	451	preserve	-	.mdl			
+4cfc0a2d95	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	459	log	-	Failed to get model data from pack or disk for {FileName}			
+069168662b	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	468	translate	P1	Export as gLTF		匯出為 glTF	
+a2b0d457cf	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	473	log	-	Failed to get character info from draw object			
+fa0a17ab6c	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	477	preserve	-	{0}			
+9aa0db7992	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	483	translate	P1	Open Material Window	!Material=必要素材#Addon:10372:0	開啟材質視窗	
+ff7cf1a09e	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	494	preserve	-	[{0}]			
+7ac14dd10d	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	497	preserve	-	[{0}]			
+52c875d9b3	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	499	preserve	-	 {0}			
+385dc5ff99	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	502	translate	P1	Game File Name: {0}		遊戲檔案名稱：{0}	
+4f3a30cc4f	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	503	translate	P1	File Name: {0}		檔案名稱：{0}	
+d0622a20c8	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	504	translate	P1	Slot Index: {0}		欄位索引：{0}	
+b0461bc682	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	510	translate	P1	Equipment Model Id: {0}	Equipment=裝備#Addon:11333:0;model=模型#glossary	裝備模型 ID：{0}	
+ebc2214b3f	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	511	translate	P1	Equipment Model Variant: {0}	Equipment=裝備#Addon:11333:0;model=模型#glossary	裝備模型變體：{0}	
+c7b7f8ff8d	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	517	translate	P1	Stain 0: {0} ({1})		染色 0：{0}（{1}）	
+a4622de126	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	519	internal-id	-				
+5a136f5b49	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	524	translate	P1	Stain 1: {0} ({1})		染色 1：{0}（{1}）	
+3fbbdb972e	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	526	internal-id	-				
+2144baf5d0	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	530	translate	P1	Skeleton Ptr: {0:X8}	skeleton=骨架#glossary	骨架指標：{0:X8}	
+467c08c42f	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	530	preserve	-	{0:X8}			
+836c284f2a	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	535	translate	P1	Deformer Id: {0} ({1})		變形器 ID：{0}（{1}）	
+f13b1903f6	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	536	translate	P1	RaceSex Id: {0} ({1})		種族性別 ID：{0}（{1}）	
+08a6d8d5bd	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	537	translate	P1	Pbd Path: {0}		Pbd 路徑：{0}	
+fddc018804	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	541	translate	P1	No deformer info found		找不到變形器資訊	
+124e7544f0	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	569	internal-id	-	ShapeAttributeTable			
+600916537a	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	571	translate	P1	Type		類型	
+c3891aee8b	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	572	translate	P1	Name		名稱	
+78e57ba5c5	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	573	translate	P1	Enabled		已啟用	
+da4ca3a331	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	580	translate	P1	Shape		形狀	
+4662ed2a46	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	582	preserve	-	[{0}] {1}			
+517c42a7c4	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	584	translate	P1	Yes		是	
+2359a8435f	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	584	translate	P1	No		否	
+b566204ca9	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	591	translate	P1	Attribute	Attribute=目標屬性#Addon:2457:0;Attribute=屬性#Addon:2479:0;Attribute=性能#Addon:4430:0	屬性	
+7e6644592d	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	593	preserve	-	[{0}] {1}			
+c334f4eea1	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	595	translate	P1	Yes		是	
+6fdc99c124	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	595	translate	P1	No		否	
+72655b0064	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	613	preserve	-	shader/sm5/shpk/{0}	shader=著色器#glossary		
+f78237dfd0	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	624	log	-	Failed to load {0}			
+53a6a6c6b5	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	631	internal-id	-	MaterialParams			
+42d48b4d9c	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	638	preserve	-	ID			
+3f39fc6409	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	640	translate	P1	Offset		偏移	
+d10a8cc108	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	642	translate	P1	Size		大小	
+786ae1e14b	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	644	translate	P1	Name		名稱	
+bd8337b409	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	646	translate	P1	Shader Defaults	shader=著色器#glossary;!Defaults=恢復初期設定#Addon:5794:0	著色器預設值	
+5e61d48086	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	648	preserve	-	Mtrl CBuf			
+fe7dbc1212	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	663	preserve	-	0x{0:X8}			
+0fc5e47428	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	666	preserve	-	 ({0})			
+ca90d5ecaa	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	673	preserve	-	{0}			
+0b1954812d	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	675	preserve	-	{0}			
+02fc038960	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	679	preserve	-	, 			
+0abce184b6	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	679	preserve	-	F2			
+d0468ce1c8	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	682	preserve	-	, 			
+a127fe8209	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	682	preserve	-	F2			
+725f0abd0e	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	719	translate	P1	Material is null	!Material=必要素材#Addon:10372:0	材質為 null	
+d80284e467	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	725	internal-id	-	{0}			
+d228c54d51	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	736	internal-id	-	ExportMaterialPopup			
+77441c9c3a	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	741	internal-id	-	ExportMaterialPopup			
+4a81ca3ed0	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	743	translate	P1	Export as mtrl		匯出為 mtrl	
+3740f9965e	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	745	translate	P1	Save Material	!Material=必要素材#Addon:10372:0	儲存材質	
+7a7f41d62a	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	745	translate	P1	Material File{.mtrl}	!Material=必要素材#Addon:10372:0	材質檔案{.mtrl}	
+f0a7e3f42c	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	745	preserve	-	.mtrl			
+dbc77b65b1	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	753	log	-	Failed to get material data from pack or disk for {MaterialFileName}			
+78bad23538	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	762	translate	P1	Export raw textures as pngs		將原始貼圖匯出為 PNG	
+8067774491	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	782	translate	P1	Save Textures		儲存貼圖	
+2a58485ced	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	791	preserve	-	{0}.png			
+ef3681ca11	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	808	translate	P1	Material Ptr: {0:X8}	!Material=必要素材#Addon:10372:0	材質指標：{0:X8}	
+a14bf5f6dd	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	808	preserve	-	{0:X8}			
+df5f04c6ef	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	809	translate	P1	Game File Name: {0}		遊戲檔案名稱：{0}	
+46bd674f9f	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	810	translate	P1	File Name: {0}		檔案名稱：{0}	
+9508f5ad63	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	811	translate	P1	Material Index: {0}	!Material=必要素材#Addon:10372:0	材質索引：{0}	
+3017e4135f	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	812	translate	P1	Texture Count: {0}	texture=貼圖#glossary	貼圖數量：{0}	
+93c0cd9b69	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	813	translate	P1	Ref Count: {0}		參考計數：{0}	
+a020daa77b	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	815	translate	P1	Shader Package: {0}	shader=著色器#glossary	著色器套件：{0}	
+8d2fbea4dc	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	816	translate	P1	Shader Flags: 0x{0:X8}	shader=著色器#glossary	著色器旗標：0x{0:X8}	
+bad373aef0	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	821	translate	P1	Color Table		色彩表	
+d65ebcb0ed	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	828	translate	P1	Constants		常數	
+6793233fc2	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	848	internal-id	-	{0}			
+8104930479	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	859	internal-id	-	ExportTexturePopup			
+fd6550c6a0	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	864	internal-id	-	ExportTexturePopup			
+6cef714fa4	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	866	translate	P1	Export as png		匯出為 PNG	
+7cbc95ffcc	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	869	preserve	-	.png			
+536854ffed	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	876	translate	P1	Save Texture	texture=貼圖#glossary	儲存貼圖	
+059eb54c7d	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	876	translate	P1	PNG Image{.png}		PNG 圖片{.png}	
+03d8b1ca4a	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	876	preserve	-	.png			
+bc2fe24a15	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	884	translate	P1	Export as tex		匯出為 tex	
+2d5ef027f9	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	887	translate	P1	Save Texture	texture=貼圖#glossary	儲存貼圖	
+151082f13b	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	887	translate	P1	TEX File{.tex}		TEX 檔案{.tex}	
+61792e6a0d	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	887	preserve	-	.tex			
+a22cd40a4a	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	895	log	-	Failed to get texture data from pack or disk for {TextureFileName}			
+2279527de8	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	910	translate	P1	Game File Name: {0}		遊戲檔案名稱：{0}	
+eea9f07888	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	911	translate	P1	File Name: {0}		檔案名稱：{0}	
+2a06c4c12d	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	912	translate	P1	Id: {0}		ID：{0}	
+a9de02d838	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	914	translate	P1	File Size: {0}		檔案大小：{0}	
+0fb21bc3cc	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	915	translate	P1	Size: {0}x{1}		大小：{0}x{1}	
+abf0c10a24	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	916	translate	P1	Depth: {0}		深度：{0}	
+b2d5840abe	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	918	translate	P1	Mip Levels: {0}		Mip 層級：{0}	
+bbaad9b1cd	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	920	translate	P1	Array Size: {0}		陣列大小：{0}	
+d173e006c2	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	921	translate	P1	Format: {0}		格式：{0}	
+e279dd0297	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	933	preserve	-	{0}			
+a72992a3c2	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	939	preserve	-	Meddle_{0}_{1}			
+8fdccaaae2	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	949	translate	P1	Customize Options		外貌選項	
+21fbe406a8	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	952	internal-id	-				
+3d3936107b	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	953	translate	P1	Params		參數	
+6adc41df2c	Meddle/Meddle.Plugin/UI/LiveCharacterTab.cs	954	translate	P1	Data		資料	
+86fced7a2c	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	47	translate	P2	Material Parameters	!Material=必要素材#Addon:10372:0;!Parameters=狀態參數#Addon:9373:0	材質參數	wrapped at use: MeddleWindowBase.cs:35
+732ed82b01	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	60	translate	P1	Warning: This tab is for advanced users only. Modifying material parameters may cause crashes or other issues.		警告：此分頁僅供進階使用者使用。修改材質參數可能會造成當機或其他問題。	
+22ba5d8019	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	64	translate	P1	Clear Cache		清除快取	
+927f985f39	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	82	translate	P1	Customize Parameters	!Parameters=狀態參數#Addon:9373:0	外貌參數	
+bd76063af4	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	108	translate	P1	Restore all defaults	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原所有預設值	
+5c67736e12	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	117	translate	P1	Skin Color	Skin Color=膚色#Lobby:202:3	膚色	
+64ad3c2507	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	119	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+0d5b5f90a3	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	124	translate	P1	Muscle Tone	Muscle Tone=體型#Lobby:204:3	體型	
+c2ba8a30f7	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	124	preserve	-	%.2f			
+6f1994143d	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	126	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+3341ae80df	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	131	translate	P1	Skin Fresnel		皮膚菲涅耳	
+e212e05aa3	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	133	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+34aad3fe42	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	138	translate	P1	Lip Color	Lip Color=唇色#Lobby:248:3	唇色	
+fc3ee9d5a3	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	140	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+b66eeb9e0d	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	145	translate	P1	Main Color		主要髮色	
+b64acb0900	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	147	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+c4b52053c5	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	152	translate	P1	Face Paint UV Multiplier	Face Paint=面妝#Lobby:249:3	面妝 UV 倍率	
+147e23efa1	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	152	preserve	-	%.2f			
+17245b0177	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	154	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+f0cfc3888f	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	159	translate	P1	Hair Fresnel		頭髮菲涅耳	
+14ada287ac	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	161	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+a1d8a7c52f	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	166	preserve	-	Unk0			
+4a64165da7	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	166	preserve	-	%.2f			
+c09e00ad58	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	168	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+0236451021	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	173	translate	P1	Mesh Color		挑染顏色	
+56c7ba85bd	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	175	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+d1970bdd92	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	180	translate	P1	Face Paint UV Offset	Face Paint=面妝#Lobby:249:3	面妝 UV 偏移	
+742a0bd242	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	180	preserve	-	%.2f			
+c89fe56c7d	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	182	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+fa2c732493	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	187	translate	P1	Left Color		左眼顏色	
+a6f16168d0	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	189	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+3ceb8cd48d	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	194	translate	P1	Right Color		右眼顏色	
+5b52bdc12c	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	196	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+1fafab3d9d	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	201	translate	P1	Option Color		種族特徵顏色	
+89cf9f1408	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	203	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+135b0c3bfe	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	208	preserve	-	Unk1			
+532f2b7f6a	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	208	preserve	-	%.2f			
+ca5794a8f8	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	210	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+62623f4707	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	227	translate	P1	Only Show Changed		只顯示已變更的項目	
+c8756091c2	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	230	translate	P1	Restore all defaults	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原所有預設值	
+82a8c9707e	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	309	log	-	Failed to load {0}			
+80f6350622	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	314	preserve	-	shader/sm5/shpk/{0}	shader=著色器#glossary		
+269ed974d1	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	325	log	-	Failed to load {0}			
+5ffa6b8a60	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	329	translate	P1	Shader Flags: 0x{0:X8}	shader=著色器#glossary	著色器旗標：0x{0:X8}	
+d435a337e5	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	330	translate	P1	Shader Package: {0}	shader=著色器#glossary	著色器套件：{0}	
+4f1ee45601	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	344	internal-id	-	MaterialParams			
+58bf847b65	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	350	preserve	-	ID			
+c756b41137	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	352	translate	P1	Offset		偏移	
+4bfa656470	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	354	translate	P1	Size		大小	
+5834096350	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	356	translate	P1	Name		名稱	
+7d8b824bbd	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	358	translate	P1	Shader Defaults	shader=著色器#glossary;!Defaults=恢復初期設定#Addon:5794:0	著色器預設值	
+76421ad885	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	360	translate	P1	Mtrl Defaults	!Defaults=恢復初期設定#Addon:5794:0	材質預設值	
+b6aa4d23e2	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	362	preserve	-	Mtrl CBuf			
+1ace3349cd	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	364	translate	P1	Edit		編輯	
+2e28726405	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	371	internal-id	-	{0}_{1}_{2}			
+3a8444db36	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	381	preserve	-	0x{0:X8}			
+9f3ca5d971	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	384	preserve	-	 ({0})			
+bfc25af2df	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	397	preserve	-	{0}			
+c5b41ede61	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	399	preserve	-	{0}			
+545cc880c2	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	409	preserve	-	, 			
+847cdc3c71	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	409	preserve	-	F2			
+c943e3301e	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	427	preserve	-	, 			
+6ad5f953ac	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	427	preserve	-	F2			
+194dd764af	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	433	preserve	-	, 			
+5367f33fd8	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	433	preserve	-	F2			
+94f5c7b8cd	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	458	internal-id	-				
+5543c6eef2	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	465	internal-id	-				
+2b90bd1669	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	474	internal-id	-				
+6a5a0bd445	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	489	internal-id	-				
+5a0562180f	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	491	preserve	-	%.2f			
+8c933f9384	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	496	translate	P1	Restore	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原	
+2178281f6d	Meddle/Meddle.Plugin/UI/MaterialParameterTab.cs	496	internal-id	-				
+671f2f6e5d	Meddle/Meddle.Plugin/UI/OptionsTab.cs	23	translate	P1	Options		選項	wrapped at use: MeddleWindowBase.cs:35
+762f3efcd5	Meddle/Meddle.Plugin/UI/OptionsTab.cs	29	translate	P1	Default Export Directory		預設匯出目錄	
+0acf174026	Meddle/Meddle.Plugin/UI/OptionsTab.cs	47	translate	P1	Warning: Exporting to the temp directory may cause files to be deleted on reboot.		警告：匯出到暫存目錄的檔案，可能會在重新開機時被刪除。	
+31b1f7a8ee	Meddle/Meddle.Plugin/UI/OptionsTab.cs	53	translate	P1	Reset to default export directory		重設為預設匯出目錄	
+a97711457f	Meddle/Meddle.Plugin/UI/OptionsTab.cs	57	translate	P1	Open output folder	folder=資料夾#glossary	開啟輸出資料夾	
+38af950528	Meddle/Meddle.Plugin/UI/OptionsTab.cs	59	preserve	-	explorer.exe			
+0ba93281c8	Meddle/Meddle.Plugin/UI/OptionsTab.cs	63	translate	P1	Open Main Window on load		載入時開啟主視窗	
+2c55c3e61e	Meddle/Meddle.Plugin/UI/OptionsTab.cs	70	translate	P1	Open Debug Window on Load		載入時開啟除錯視窗	
+e7220d89b0	Meddle/Meddle.Plugin/UI/OptionsTab.cs	77	translate	P1	Show Update Window when a new version is loaded		載入新版本時顯示更新視窗	
+f0ed89df79	Meddle/Meddle.Plugin/UI/OptionsTab.cs	113	translate	P1	Player Name Override	Player Name=玩家名#Addon:9818:0	覆寫玩家名稱	
+91e3bccf42	Meddle/Meddle.Plugin/UI/OptionsTab.cs	122	translate	P1	Minimum Notification Log Level		通知的最低記錄層級	
+ae746f7d6e	Meddle/Meddle.Plugin/UI/OptionsTab.cs	137	translate	P1	Disable User UI Hide		停用「手動隱藏介面」	
+5f2eff3149	Meddle/Meddle.Plugin/UI/OptionsTab.cs	144	translate	P1	Disable Automatic UI Hide		停用「自動隱藏介面」	
+b5d318a72e	Meddle/Meddle.Plugin/UI/OptionsTab.cs	151	translate	P1	Disable Cutscene UI Hide	cutscene=過場動畫#glossary	停用「過場動畫時隱藏介面」	
+1b11cf24a8	Meddle/Meddle.Plugin/UI/OptionsTab.cs	158	translate	P1	Disable Gpose UI Hide		停用「集體動作時隱藏介面」	
+eb256629a3	Meddle/Meddle.Plugin/UI/OptionsTab.cs	165	translate	P1	Display Debug Info		顯示除錯資訊	
+8962ab5183	Meddle/Meddle.Plugin/UI/OptionsTab.cs	172	translate	P1	Open Folder on export completion	folder=資料夾#glossary	匯出完成時開啟資料夾	
+d8f8824387	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	23	translate	P2	Terrain Debug	Terrain=可選探索目的地#Addon:14343:0		
+8ce5034992	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	32	translate	P2	Terrain: {0} - {1:X8}	Terrain=可選探索目的地#Addon:14343:0		
+d4ea88953f	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	32	preserve	-	{0:X8}			
+3d34ecae46	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	35	translate	P2	GfxTerrain: {0:X8}			
+eed4a5dd59	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	35	preserve	-	{0:X8}			
+6c4d7de785	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	38	translate	P2	Terrain Resource Handle: {0:X8}	Terrain=可選探索目的地#Addon:14343:0		
+bbeb85582a	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	48	translate	P2	Model Resource Handle {0}: null	model=模型#glossary		
+f3d467da5d	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	48	preserve	-	ModelResourceHandle_{0}_null			
+45d6592790	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	53	translate	P2	Model Resource Handle {0}: {1:X8} - {2}	model=模型#glossary		
+39be0fb701	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	56	translate	P2	File Name: {0}			
+8a3913933a	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	57	translate	P2	Preview material			
+c118171a9a	Meddle/Meddle.Plugin/UI/TerrainDebugTab.cs	69	translate	P2	Material {0}: {1}	Material=必要素材#Addon:10372:0		
+babdb90311	Meddle/Meddle.Plugin/UI/Windows/DebugWindow.cs	13	translate	P2	Meddle Debug		Meddle 除錯	
+9d785a1b99	Meddle/Meddle.Plugin/UI/Windows/DebugWindow.cs	33	translate	P1	This is a debug window. Expect crashes.		這是除錯視窗，可能會當機。	
+4c959c0be7	Meddle/Meddle.Plugin/UI/Windows/MainWindow.cs	25	preserve	-	Meddle			
+2191b4fd65	Meddle/Meddle.Plugin/UI/Windows/MainWindow.cs	44	translate	P1	Debug		除錯	
+d81829f449	Meddle/Meddle.Plugin/UI/Windows/MainWindow.cs	49	translate	P1	Blender Addon		Blender 附加元件	
+09f22a3678	Meddle/Meddle.Plugin/UI/Windows/MainWindow.cs	57	preserve	-	Discord			
+a33f06de50	Meddle/Meddle.Plugin/UI/Windows/MainWindow.cs	65	preserve	-	Github			
+24464a22e1	Meddle/Meddle.Plugin/UI/Windows/MainWindow.cs	73	translate	P1	Bug Report		回報錯誤	
+d65c7f440d	Meddle/Meddle.Plugin/UI/Windows/MainWindow.cs	81	translate	P1	Updates	Updates=更新#Addon:2582:0;Updates=更新情報#Addon:6125:0	更新	
+29d49098db	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	22	translate	P2	Material Editor	Material=必要素材#Addon:10372:0		
+01a2e3d61d	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	26	preserve	-	{0:X8}			
+a26607cdba	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	27	translate	P2	Material Editor {0}	Material=必要素材#Addon:10372:0		
+715c50028d	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	36	translate	P2	Material Editor	Material=必要素材#Addon:10372:0		
+897e0988a4	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	40	preserve	-	{0:X8}			
+eb17b93c9c	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	41	translate	P2	Material Editor {0}	Material=必要素材#Addon:10372:0		
+a1c30877b4	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	71	translate	P2	Model data is null.	model=模型#glossary		
+2617df272a	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	78	translate	P2	Model: {0}	model=模型#glossary		
+ef4eaa110e	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	81	translate	P2	Material Count: {0}	Material=必要素材#Addon:10372:0		
+ae6a029b1e	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	89	translate	P2	[{0}]Material {1}: {2}	Material=必要素材#Addon:10372:0		
+9b49139493	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	111	translate	P2	Model data is null.	model=模型#glossary		
+be5d32352e	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	118	translate	P2	Model: {0}	model=模型#glossary		
+ef08e6699e	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	121	translate	P2	Material Count: {0}	Material=必要素材#Addon:10372:0		
+3a64909fc9	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	129	translate	P2	[{0}]Material {1}: {2}	Material=必要素材#Addon:10372:0		
+ca76a45d1a	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	143	translate	P2	No material selected.			
+decf68dfd1	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	150	translate	P2	Material data is null.	Material=必要素材#Addon:10372:0		
+cc9e9a7575	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	155	preserve	-	shader/sm5/shpk/{0}	shader=著色器#glossary		
+5acf8f07b3	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	158	translate	P2	Shader Package: {0}	shader=著色器#glossary		
+e78bc88f40	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	160	translate	P2	Material Parameters	Material=必要素材#Addon:10372:0;Parameters=狀態參數#Addon:9373:0		
+a29b7bf441	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	167	internal-id	-	MaterialParams			
+3ed5769577	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	171	translate	P2	ID	ID=編號#Addon:1897:0		
+6971e6d83a	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	172	translate	P2	Offset			
+f219657f24	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	173	translate	P2	Size			
+48b846b2bd	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	174	translate	P2	Name			
+890bbc1cbe	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	175	translate	P2	Shader Defaults	shader=著色器#glossary;Defaults=恢復初期設定#Addon:5794:0		
+309c48d534	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	176	translate	P2	Mtrl CBuf			
+a505565cea	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	177	translate	P2	Edit			
+25b28a9a4d	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	190	internal-id	-	{0}_{1}_{2}			
+f53d7234df	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	203	preserve	-	{0} (0x{1:X8})			
+b7a4e870b7	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	207	preserve	-	0x{0:X8}			
+d55c58396b	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	214	preserve	-	{0}			
+21f1e8dde4	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	216	preserve	-	{0}			
+839387a8dc	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	226	preserve	-	, 			
+fe62f0608e	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	226	preserve	-	F2			
+3930972db3	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	231	preserve	-	, 			
+bc6db0ad5b	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	231	preserve	-	F2			
+66f64a895f	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	249	internal-id	-				
+69d8ad80a8	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	256	internal-id	-				
+2badfbc1e9	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	265	internal-id	-				
+2b8986facd	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	280	internal-id	-				
+7eebdc6aeb	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	281	preserve	-	%.2f			
+cbdf873f2e	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	286	translate	P2	Restore	Restore=恢復預設#Addon:4117:0;Restore=開始復原#Addon:4768:0		
+8c4ab2e802	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	292	translate	P2	Material Textures	Material=必要素材#Addon:10372:0		
+d4c495fe7e	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	299	translate	P2	No textures.			
+0936a52ac9	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	304	internal-id	-	MaterialTextures			
+b8ec588a64	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	309	translate	P2	ID	ID=編號#Addon:1897:0		
+1487b521d4	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	310	translate	P2	Path			
+3b40146834	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	326	translate	P2	Material Keys	Material=必要素材#Addon:10372:0		
+14f21695b2	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	332	translate	P2	No shader keys.	shader=著色器#glossary		
+267587e829	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	337	internal-id	-	MaterialKeys			
+630106fb77	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	342	translate	P2	Key			
+546a390a40	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	343	translate	P2	Value			
+2222a9cdf4	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	344	preserve	-	KnownValues			
+727a663347	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	382	preserve	-	{0:X8}			
+8e2b9ae877	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	388	internal-id	-				
+b724de5c8d	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	392	translate	P2	Set			
+86e40352a1	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	401	translate	P2	Invalid value format.			
+56eec1a8ba	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	405	translate	P2	Restore	Restore=恢復預設#Addon:4117:0;Restore=開始復原#Addon:4768:0		
+1e0c80c80f	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	411	preserve	-	{0:X8}			
+c6d0fc9406	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	415	translate	P2	No cached value found.			
+e372382989	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	428	preserve	-	{0}			
+c91458e909	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindow.cs	431	preserve	-	{0:X8}			
+57dbeee9ac	Meddle/Meddle.Plugin/UI/Windows/MdlMaterialWindowManager.cs	29	log	-	Failed to load {0}			
+0d7d3363b1	Meddle/Meddle.Plugin/UI/Windows/MeddleWindowBase.cs	32	internal-id	-				
+4cd32a40cd	Meddle/Meddle.Plugin/UI/Windows/MeddleWindowBase.cs	49	log	-	Failed to draw {TabName} tab			
+3dd08c71a0	Meddle/Meddle.Plugin/UI/Windows/MeddleWindowBase.cs	52	translate	P1	Failed to draw {0} tab		無法繪製「{0}」分頁	
+323f1a68ce	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	13	translate	P0	Meddle Updates	Updates=更新#Addon:2582:0;Updates=更新情報#Addon:6125:0	Meddle 更新	
+f9d47635b8	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	27	translate	P2	Camera Exports Support	Camera=靠近玩家#Addon:4044:0;Camera=鏡頭#Addon:6078:0;!Exports=出口#Addon:15263:0;!Support=服務#Addon:1133:0	支援匯出鏡頭	wrapped at use: UpdateWindow.cs Draw
+eb49ae8726	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	28	preserve	-	2025-06-05			
+7ce015fb81	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	31	translate	P2	 + Added support for exporting cameras from the layout tab.		 + 新增從佈局分頁匯出鏡頭的支援。	wrapped at use: UpdateWindow.cs Draw
+853e3c2402	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	32	translate	P2	 + Added this update window (Can be disabled from Options).		 + 新增此更新視窗（可在選項中停用）。	wrapped at use: UpdateWindow.cs Draw
+0c117c167f	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	33	translate	P2	 + Fix obj export failing in come circumstances.		 + 修正 obj 匯出在某些情況下失敗的問題。	wrapped at use: UpdateWindow.cs Draw
+ebfea2fc3a	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	34	translate	P2	 + Fix name override being ignored in some cases.		 + 修正名稱覆寫在某些情況下被忽略的問題。	wrapped at use: UpdateWindow.cs Draw
+6a64ededaf	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	35	translate	P2	 + Improve naming of Animation exports to include track names.		 + 改善動畫匯出的命名，加入軌道名稱。	wrapped at use: UpdateWindow.cs Draw
+1253f5a022	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	36	translate	P2	 + Added a warning message in options if the export directory is set to the temp directory.		 + 匯出目錄設為暫存目錄時，選項中會顯示警告訊息。	wrapped at use: UpdateWindow.cs Draw
+600c61924a	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	41	translate	P2	Decal Support, MultiTrack recording and Housing Improvements	!Support=服務#Addon:1133:0;Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0	支援貼花、多軌錄製與房屋改善	wrapped at use: UpdateWindow.cs Draw
+eb5bf5d0e5	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	42	preserve	-	2025-07-27			
+cca0fe7820	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	45	translate	P2	 + Added support for exporting decal textures for characters		 + 新增匯出角色貼花貼圖的支援	wrapped at use: UpdateWindow.cs Draw
+83f547bb93	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	46	translate	P2	 + Added support for parsing and exporting world decal info	!World=伺服器#glossary	 + 新增解析與匯出世界貼花資訊的支援	wrapped at use: UpdateWindow.cs Draw
+17034d837b	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	47	translate	P2	 + Added support for multi-actor recording in the animation tab		 + 新增在動畫分頁錄製多個角色的支援	wrapped at use: UpdateWindow.cs Draw
+3e53afe40d	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	48	translate	P2	 + Added option to specify keyframe interval for animation recording		 + 新增選項，可指定動畫錄製的關鍵影格間隔	wrapped at use: UpdateWindow.cs Draw
+94388cd3e5	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	49	translate	P2	 + Improved animation export file names to include actor names		 + 改善動畫匯出的檔案名稱，加入角色名稱	wrapped at use: UpdateWindow.cs Draw
+4e2e605148	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	50	translate	P2	 + Added support for exporting environment ambient, sun and moon lighting from layout tab		 + 新增從佈局分頁匯出環境光、日光與月光的支援	wrapped at use: UpdateWindow.cs Draw
+29e250ebe3	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	51	translate	P2	 + Added option to include shared groups when only a subset of the group is within range in the layout tab		 + 佈局分頁新增選項，共用群組只有一部分在範圍內時也可納入	wrapped at use: UpdateWindow.cs Draw
+f80243f561	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	52	translate	P2	 + Added support for many missed texture types which are less frequently used but still supported by the game	texture=貼圖#glossary	 + 新增支援許多先前遺漏的貼圖類型，這些類型較少使用，但遊戲仍支援	wrapped at use: UpdateWindow.cs Draw
+e908eabe6d	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	53	translate	P2	 + Fixed issues with staining on certain housing items		 + 修正部分房屋物品的染色問題	wrapped at use: UpdateWindow.cs Draw
+12b92ca2d7	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	54	translate	P2	 + Added support for BGChange objects (housing wall and floor customization) exports	!customization=外貌#glossary	 + 新增匯出 BGChange 物件（房屋牆面與地板自訂）的支援	wrapped at use: UpdateWindow.cs Draw
+a0b551db70	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	55	translate	P2	 + Exported housing objects should now be named after their in-game names instead of their paths		 + 匯出的房屋物件現在應會以遊戲內名稱命名，而不是路徑	wrapped at use: UpdateWindow.cs Draw
+b6312bccbd	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	60	translate	P2	Patch 7.3 Support	!Support=服務#Addon:1133:0	支援 7.3 版本	wrapped at use: UpdateWindow.cs Draw
+47378bb7e7	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	61	preserve	-	2025-08-08			
+5ebe0ae867	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	64	translate	P2	 + Support for patch 7.3 changes.	!Support=服務#Addon:1133:0	 + 支援 7.3 版本的變更。	wrapped at use: UpdateWindow.cs Draw
+5b26b7f3aa	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	65	translate	P2	 + Fixes for offscreen characters not being recorded in the animation tab.		 + 修正動畫分頁未錄製畫面外角色的問題。	wrapped at use: UpdateWindow.cs Draw
+4826fa3965	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	66	translate	P2	 + Fixes decal parsing during zone changes.	zone=區域#glossary	 + 修正切換區域時的貼花解析。	wrapped at use: UpdateWindow.cs Draw
+73f707d305	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	67	translate	P2	 + Updated vertex handling for better support of multiple usage indexes.	Updated=更新#Addon:11189:0	 + 更新頂點處理，更完善地支援多個用途索引。	wrapped at use: UpdateWindow.cs Draw
+89da07876e	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	68	translate	P2	 + Improved progress drawing for layout exports.		 + 改善佈局匯出的進度顯示。	wrapped at use: UpdateWindow.cs Draw
+f2a08b4af9	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	69	translate	P2	 + Improved responsiveness of cancel button during exports.		 + 改善匯出期間取消按鈕的反應速度。	wrapped at use: UpdateWindow.cs Draw
+f2344cc082	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	70	translate	P2	 + Added option to disable automatic opening of folder after export.	folder=資料夾#glossary	 + 新增選項，可停用匯出後自動開啟資料夾。	wrapped at use: UpdateWindow.cs Draw
+976bd7dc25	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	71	translate	P2	 + Clean up info in character selector to avoid clutter. (This can be re-enabled in options with the Debug Info option.)		 + 精簡角色選擇器中的資訊，避免雜亂。（可在選項中以除錯資訊選項重新啟用。）	wrapped at use: UpdateWindow.cs Draw
+dd2658bac4	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	72	translate	P2	 + Added option for relative position export in the animation tab		 + 動畫分頁新增匯出相對位置的選項	wrapped at use: UpdateWindow.cs Draw
+47f07385ca	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	77	translate	P2	Demihuman Fixes and Housing Improvements	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0	亞人修正與房屋改善	wrapped at use: UpdateWindow.cs Draw
+7f98693776	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	78	preserve	-	2025-09-17			
+1b8770b5ee	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	81	translate	P2	 + Fix attached ornaments being exported as duplicates from the layout view.		 + 修正從佈局檢視匯出時，附加的時尚配件重複匯出的問題。	wrapped at use: UpdateWindow.cs Draw
+ca8012a276	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	82	translate	P2	 + Added support for dyed housing exteriors.		 + 新增支援染色的房屋外觀。	wrapped at use: UpdateWindow.cs Draw
+a5a5a478f8	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	83	translate	P2	 + Added fixes for demihuman exports including invalid values for customizations.		 + 修正亞人匯出的問題，包括無效的外貌數值。	wrapped at use: UpdateWindow.cs Draw
+ddeca3aa7c	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	84	translate	P2	 + Added proper instancing for bg meshes.		 + 為背景網格加入正確的實例化。	wrapped at use: UpdateWindow.cs Draw
+2de9cc8426	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	85	translate	P2	 + Fix deformations being applied to demihumans.		 + 修正變形被套用到亞人的問題。	wrapped at use: UpdateWindow.cs Draw
+d1f967398e	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	90	translate	P2	CRC Cracking and Misc Improvements		CRC 破解與其他改善	wrapped at use: UpdateWindow.cs Draw
+32e308c0e5	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	91	preserve	-	2025-10-18			
+abbcf368e1	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	94	translate	P2	 ! WARNING: Please update MeddleTools Blender Addon to the latest version to ensure compatibility with these changes.		 ! 警告：請將 MeddleTools Blender 附加元件更新到最新版本，以確保與這些變更相容。	wrapped at use: UpdateWindow.cs Draw
+58528b9df5	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	95	translate	P2	 + Cracked over a dozen more CRCs (these translate material and shader key names for exports from their hashed values).	shader=著色器#glossary	 + 又破解了十幾個 CRC（用來在匯出時將雜湊值轉換為材質與著色器的鍵名稱）。	wrapped at use: UpdateWindow.cs Draw
+a251bb4f38	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	96	translate	P2	 + Fix material util not opening in come cases.		 + 修正材質工具在某些情況下無法開啟的問題。	wrapped at use: UpdateWindow.cs Draw
+e2104cc3fc	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	97	translate	P2	 + Add buttons to swap known key values for material util.		 + 材質工具新增按鈕，可切換已知的鍵值。	wrapped at use: UpdateWindow.cs Draw
+8fdceb0338	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	98	translate	P2	 + Fix exports failing when characters were named with invalid path characters.		 + 修正角色名稱含有無效路徑字元時匯出失敗的問題。	wrapped at use: UpdateWindow.cs Draw
+d12b3b261f	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	99	translate	P2	 + Fix fps drops when using character tab. (Caused by resolving skin shader slot values.)	shader=著色器#glossary	 + 修正使用角色分頁時 FPS 下降的問題。（由解析皮膚著色器欄位值造成。）	wrapped at use: UpdateWindow.cs Draw
+602dee151b	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	100	translate	P2	 + Fix selecting moving characters from dropdowns not working sometimes.		 + 修正有時無法從下拉式選單選擇移動中角色的問題。	wrapped at use: UpdateWindow.cs Draw
+1d6a241402	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	105	translate	P2	Triangle Winding Fix, Decal Improvements		修正三角形環繞順序與改善貼花	wrapped at use: UpdateWindow.cs Draw
+100a37fb6b	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	106	preserve	-	2025-11-22			
+d8c8d45c59	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	109	translate	P2	 ! NOTE: MeddleTools is now distributed as a blender extension, please re-install following the instructions on the MeddleTools page.		 ! 注意：MeddleTools 現在以 Blender 擴充功能的形式發布，請依照 MeddleTools 頁面上的說明重新安裝。	wrapped at use: UpdateWindow.cs Draw
+cce0042a19	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	110	preserve	-	https://github.com/PassiveModding/MeddleTools			
+07ce3d2008	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	111	translate	P2	 + Added an option (enabled by default) to correct triangle winding for models exported from Meddle. This resolves a long-standing issue where blender would mess up face orientations on import for certain models.		 + 新增選項（預設啟用），可修正 Meddle 匯出模型的三角形環繞順序。這解決了長久以來 Blender 匯入某些模型時面朝向錯亂的問題。	wrapped at use: UpdateWindow.cs Draw
+bf0f57d976	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	112	translate	P2	 + Added proper decal resolution and support for FC crest decals to be exported.	crest=徽章#glossary	 + 新增正確的貼花解析，並支援匯出公會徽章貼花。	wrapped at use: UpdateWindow.cs Draw
+878ff88e9e	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	113	translate	P2	 + Various improvements to improve stability when processing textures.		 + 多項改善，提升處理貼圖時的穩定性。	wrapped at use: UpdateWindow.cs Draw
+43305e1149	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	188	translate	P1	Meddle Version: {0}		Meddle 版本：{0}	
+90b656683e	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	192	translate	P1	Automatically open this window when there are new release notes		有新的版本說明時自動開啟此視窗	
+d8ad224de5	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	203	preserve	-	Carrd			
+1c2027e326	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	217	translate	P1	Donate	!Donate=出讓#Addon:11580:0	贊助	
+c7c0239378	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	231	preserve	-	Discord			
+0c480ba18d	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	245	translate	P1	MeddleTools Blender Addon		MeddleTools Blender 附加元件	
+762d306aa3	Meddle/Meddle.Plugin/UI/Windows/UpdateWindow.cs	265	preserve	-	{0} - {1}			
+587f108afd	Meddle/Meddle.Plugin/UI/Windows/WindowManager.cs	13	preserve	-	/meddle			
+6b3738168c	Meddle/Meddle.Plugin/UI/Windows/WindowManager.cs	52	log	-	Disposing window manager			
+021afd7f81	Meddle/Meddle.Plugin/UI/Windows/WindowManager.cs	104	translate	P0	Open the menu		開啟選單	
+7defa4b9a1	Meddle/Meddle.Plugin/UI/Windows/WindowManager.cs	146	log	-	Received command with args: {Args}			
+09014ffd54	Meddle/Meddle.Plugin/UI/Windows/WindowManager.cs	147	preserve	-	debug			
+41723e247c	Meddle/Meddle.Plugin/Utils/DXHelper.cs	20	log	-	Texture's DX data is null			
+1c14ef3c96	Meddle/Meddle.Plugin/Utils/DXHelper.cs	72	log	-	Invalid/unknown texture size for {0}: RowPitch = {1}; Height = {2}; Block Height = {3}; DepthPitch = {4}			
+962e269d89	Meddle/Meddle.Plugin/Utils/DXHelper.cs	80	log	-	Invalid/unknown texture size for {0}: RowPitch = {1}; Height = {2}; DepthPitch = {3}			
+bc09c14ae0	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	25	preserve	-	model	model=模型#glossary		
+87bc49e920	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	34	log	-	Path is null or does not exist.			
+682b7fdb29	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	40	translate	P0	Export to {0} was cancelled.		已取消匯出至 {0}。	
+59c8e4c602	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	48	translate	P0	Exported files to {0}		已將檔案匯出至 {0}	
+3d28fa6747	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	66	translate	P1	Open Folder	folder=資料夾#glossary	開啟資料夾	
+73547114c1	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	77	log	-	Folder path is null or does not exist.			
+3a5967f039	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	83	preserve	-	explorer			
+6365ca7c16	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	96	preserve	-	.gltf			
+a8c7907791	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	101	preserve	-	.glb			
+a5c4e57406	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	107	parser	-	 			
+cdbba94f67	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	107	parser	-	_			
+3285af8cfc	Meddle/Meddle.Plugin/Utils/ExportUtil.cs	108	preserve	-	.obj			
+d023ea5319	Meddle/Meddle.Plugin/Utils/ObjectUtil.cs	19	preserve	-	<X: {0:0.00} Y: {1:0.00} Z: {2:0.00}>			
+b87670983a	Meddle/Meddle.Plugin/Utils/ObjectUtil.cs	24	preserve	-	<X: {0:0.00} Y: {1:0.00} Z: {2:0.00} W: {3:0.00}>			
+5364702041	Meddle/Meddle.Plugin/Utils/OnRenderMaterialUtil.cs	188	parser	-	characterstockings.shpk			
+30e4f34d87	Meddle/Meddle.Plugin/Utils/OnRenderMaterialUtil.cs	366	parser	-	skin.shpk			
+72f0f05de6	Meddle/Meddle.Plugin/Utils/ParseMaterialUtil.cs	87	log	-	OnRenderMaterialUtil not implemented for model type {0}			
+e79c6aa11d	Meddle/Meddle.Plugin/Utils/ParseMaterialUtil.cs	285	log	-	Color table is not R16G16B16A16F ({0})			
+143f45701e	Meddle/Meddle.Plugin/Utils/ParseMaterialUtil.cs	313	log	-	Color table is not 4x16 or 8x32 ({0}x{1})			
+1574936595	Meddle/Meddle.Plugin/Utils/SigUtil.cs	36	log	-	World instance is null			
+6414012c57	Meddle/Meddle.Plugin/Utils/SigUtil.cs	66	log	-	Housing manager is null			
+a8015ac3ad	Meddle/Meddle.Plugin/Utils/SigUtil.cs	74	log	-	LayoutWorld instance is null			
+aef9c94971	Meddle/Meddle.Plugin/Utils/SigUtil.cs	82	log	-	Camera manager is null			
+5eff09c0a2	Meddle/Meddle.Plugin/Utils/SigUtil.cs	90	log	-	Camera manager is null			
+0c12160765	Meddle/Meddle.Plugin/Utils/SigUtil.cs	92	log	-	Current camera is null			
+958b2eb385	Meddle/Meddle.Plugin/Utils/SigUtil.cs	100	log	-	Device instance is null			
+c4a71d6a2d	Meddle/Meddle.Plugin/Utils/SigUtil.cs	108	log	-	Control instance is null			
+d41f346261	Meddle/Meddle.Plugin/Utils/SigUtil.cs	114	log	-	Disposing SigUtil			
+267eef152e	Meddle/Meddle.Plugin/Utils/SigUtil.cs	120	log	-	SigScanner not set			
+3bd59fd34c	Meddle/Meddle.Plugin/Utils/SigUtil.cs	128	log	-	Failed to find signature {0} at offset {1}			
+c5eb9414d0	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	15	translate	P1	Reference Pose	pose=姿勢#glossary	參考姿勢	wrapped at use: EnumExtensions.cs:14
+f35ea9327f	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	17	translate	P1	Reference Pose with Scale	pose=姿勢#glossary	參考姿勢（含縮放）	wrapped at use: EnumExtensions.cs:14
+7bd1a949a4	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	19	translate	P1	Pose	pose=姿勢#glossary	姿勢	wrapped at use: EnumExtensions.cs:14
+74c6989b5c	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	53	log	-	Bone {0} on {1} is connected to a skeleton that should've already been declared			
+568a5c57c0	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	61	log	-	No handle path for {0} [{1},{2}]			
+e0a2b38d97	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	90	log	-	Armature is invalid, {0}			
+1ccccedef3	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	90	preserve	-	, 			
+8a6583bd40	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	154	parser	-	n_root			
+10d16156bf	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	175	preserve	-	{0}_{1}			
+aa812dcb8e	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	310	preserve	-	pose	pose=姿勢#glossary		
+63a4ecca79	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	314	preserve	-	pose	pose=姿勢#glossary		
+eaf746e340	Meddle/Meddle.Plugin/Utils/SkeletonUtils.cs	315	preserve	-	pose	pose=姿勢#glossary		
+4ba1f52b6f	Meddle/Meddle.Plugin/Utils/UIUtil.cs	28	translate	P1	Click to copy {0}		點擊以複製 {0}	
+c2aff31595	Meddle/Meddle.Plugin/Utils/UIUtil.cs	40	translate	P1	Export failed		匯出失敗	
+fb8db3f98f	Meddle/Meddle.Plugin/Utils/UIUtil.cs	46	translate	P1	Export in progress...		匯出中……	
+96049c2def	Meddle/Meddle.Plugin/Utils/UIUtil.cs	50	translate	P1	Cancelling...		取消中……	
+c0eb38ba95	Meddle/Meddle.Plugin/Utils/UIUtil.cs	50	translate	P1	Cancel		取消	
+8f416dce17	Meddle/Meddle.Plugin/Utils/UIUtil.cs	66	translate	P1	{0}Exporting {1} of {2}		{0}正在匯出 {1}/{2}	
+a16306ba1e	Meddle/Meddle.Plugin/Utils/UIUtil.cs	66	preserve	-	{0} 			
+48adec2028	Meddle/Meddle.Plugin/Utils/UIUtil.cs	67	preserve	-				
+555c0cb7d1	Meddle/Meddle.Plugin/Utils/UIUtil.cs	75	translate	P1	Recursive progress detected, skipping		偵測到遞迴的進度，略過	
+0f350ee50e	Meddle/Meddle.Plugin/Utils/UIUtil.cs	100	translate	P1	Extra Cache Files		額外快取檔案	
+e149d47a39	Meddle/Meddle.Plugin/Utils/UIUtil.cs	107	translate	P1	Select which files to cache when exporting, this is not needed in most cases		選擇匯出時要快取的檔案，大多數情況下不需要	
+e42cf53947	Meddle/Meddle.Plugin/Utils/UIUtil.cs	110	translate	P1	Export type		匯出類型	
+8c69769315	Meddle/Meddle.Plugin/Utils/UIUtil.cs	122	translate	P1	Select the type of export to use, GLTF is recommended for most cases.\nGLB is a binary version of GLTF, and OBJ is a legacy format that is not recommended for most cases.		選擇要使用的匯出類型，大多數情況建議使用 GLTF。\nGLB 是 GLTF 的二進位版本；OBJ 是舊式格式，大多數情況不建議使用。	
+e834fd492e	Meddle/Meddle.Plugin/Utils/UIUtil.cs	127	translate	P1	OBJ export is not recommended and may not work as expected.		不建議使用 OBJ 匯出，可能無法如預期運作。	
+be4e33dc12	Meddle/Meddle.Plugin/Utils/UIUtil.cs	133	translate	P1	Pose Mode	pose=姿勢#glossary	姿勢模式	
+ad5362c481	Meddle/Meddle.Plugin/Utils/UIUtil.cs	140	translate	P1	Reference Pose ({0}): Export will not include a pose track.\nReference Pose with Scale ({1}): Export will include only scaling on the pose track.\n[default]Pose ({2}): Export will include scaling, rotation and translation on the pose track.	pose=姿勢#glossary	參考姿勢（{0}）：匯出時不包含姿勢軌道。\n參考姿勢（含縮放）（{1}）：匯出的姿勢軌道只包含縮放。\n[預設]姿勢（{2}）：匯出的姿勢軌道包含縮放、旋轉與平移。	
+4887af238e	Meddle/Meddle.Plugin/Utils/UIUtil.cs	146	translate	P1	Use Deformer		使用變形器	
+dbf91ae107	Meddle/Meddle.Plugin/Utils/UIUtil.cs	153	translate	P1	If enabled, the export will use the deformer to export the model.\nThis is recommended for most models, but will result in different deformations based on the race associated with the model.	model=模型#glossary	啟用時，會使用變形器匯出模型。\n大多數模型建議啟用，但變形結果會依模型對應的種族而不同。	
+40d40f0377	Meddle/Meddle.Plugin/Utils/UIUtil.cs	159	translate	P1	Remove hidden background parts		移除隱藏的背景部件	
+b93af4e375	Meddle/Meddle.Plugin/Utils/UIUtil.cs	166	translate	P1	If enabled, the export will skip any models that are not visible in the game.\nExample: if an arena changes shape throughout an encounter, the export will only include the arena that is currently visible.	encounter=戰鬥#glossary	啟用時，匯出會略過遊戲中不可見的模型。\n例如：如果場地在戰鬥過程中改變形狀，只會匯出目前可見的場地。	
+a2652cd9ff	Meddle/Meddle.Plugin/Utils/UIUtil.cs	172	translate	P1	Remove unused character features		移除未使用的角色特徵	
+e139225e89	Meddle/Meddle.Plugin/Utils/UIUtil.cs	179	translate	P1	Certain character features can be toggled on and off in the character creator,\nthis will make sure the export only includes the features that are currently enabled.		部分角色特徵可以在建立角色時開啟或關閉，\n此選項會確保只匯出目前啟用的特徵。	
+36a0967602	Meddle/Meddle.Plugin/Utils/UIUtil.cs	185	internal-id	-				
+7bc058ba55	Meddle/Meddle.Plugin/Utils/UIUtil.cs	194	translate	P1	Limit terrain range		限制地形範圍	
+88e2a5e403	Meddle/Meddle.Plugin/Utils/UIUtil.cs	202	translate	P1	If enabled, the export will only include terrain within the specified distance from the player.\nThis is useful for reducing the size of the export, but may result in missing terrain in some areas.		啟用時，只會匯出與玩家相距指定距離內的地形。\n這有助於縮減匯出大小，但部分區域可能會缺少地形。	
+0cb026ba46	Meddle/Meddle.Plugin/Utils/UIUtil.cs	217	translate	P1	Enable Winding Order Flip		啟用環繞順序翻轉	
+41fcb16f17	Meddle/Meddle.Plugin/Utils/UIUtil.cs	224	translate	P1	Automatically flips triangle winding order when face normals don't match vertex normals.\nEnable this if exported models have inverted or incorrect face normals.		當面法線與頂點法線不一致時，自動翻轉三角形的環繞順序。\n如果匯出的模型面法線反轉或不正確，請啟用此選項。	
+5e8f381b93	Meddle/Meddle.Plugin/Utils/UIUtil.cs	247	translate	P1	No CustomizeParameter		沒有 CustomizeParameter	
+69ca5ad71f	Meddle/Meddle.Plugin/Utils/UIUtil.cs	250	translate	P1	Skin Color	Skin Color=膚色#Lobby:202:3	膚色	
+ba652e424b	Meddle/Meddle.Plugin/Utils/UIUtil.cs	251	translate	P1	Lip Color	Lip Color=唇色#Lobby:248:3	唇色	
+fb89c0e675	Meddle/Meddle.Plugin/Utils/UIUtil.cs	252	translate	P1	Main Color		主要髮色	
+9e0324fcc6	Meddle/Meddle.Plugin/Utils/UIUtil.cs	253	translate	P1	Mesh Color		挑染顏色	
+08f5849784	Meddle/Meddle.Plugin/Utils/UIUtil.cs	254	translate	P1	Left Color		左眼顏色	
+b8abacb9d7	Meddle/Meddle.Plugin/Utils/UIUtil.cs	255	translate	P1	Right Color		右眼顏色	
+6ce5f7c57e	Meddle/Meddle.Plugin/Utils/UIUtil.cs	256	translate	P1	Option Color		種族特徵顏色	
+7f2e7b28dd	Meddle/Meddle.Plugin/Utils/UIUtil.cs	257	translate	P1	DecalColor		貼花顏色	
+e081c83ac1	Meddle/Meddle.Plugin/Utils/UIUtil.cs	259	translate	P1	Face Paint UV Offset	Face Paint=面妝#Lobby:249:3	面妝 UV 偏移	
+6de876b2b0	Meddle/Meddle.Plugin/Utils/UIUtil.cs	260	translate	P1	Face Paint UV Multiplier	Face Paint=面妝#Lobby:249:3	面妝 UV 倍率	
+e6f81eb749	Meddle/Meddle.Plugin/Utils/UIUtil.cs	267	translate	P1	No CustomizeData		沒有 CustomizeData	
+1bd82cf73d	Meddle/Meddle.Plugin/Utils/UIUtil.cs	270	translate	P1	Lipstick: {0}		口紅：{0}	
+b13361c42f	Meddle/Meddle.Plugin/Utils/UIUtil.cs	271	translate	P1	Highlights: {0}		挑染：{0}	
+021b5213a4	Meddle/Meddle.Plugin/Utils/UIUtil.cs	272	translate	P1	FacePaintReversed: {0}		面妝反轉：{0}	
+e48e7c6697	Meddle/Meddle.Plugin/Utils/UIUtil.cs	283	translate	P1	Unsupported ColorTableSet		不支援的 ColorTableSet	
+decce78170	Meddle/Meddle.Plugin/Utils/UIUtil.cs	294	translate	P1	Row		列	wrapped at use: UIUtil.cs DrawColorTable
+dd60e9ea1a	Meddle/Meddle.Plugin/Utils/UIUtil.cs	296	preserve	-	{0}			
+5383baf7b4	Meddle/Meddle.Plugin/Utils/UIUtil.cs	298	translate	P1	Diffuse		漫反射	wrapped at use: UIUtil.cs DrawColorTable
+e6715f8d02	Meddle/Meddle.Plugin/Utils/UIUtil.cs	300	internal-id	-				
+4c47c1d4b9	Meddle/Meddle.Plugin/Utils/UIUtil.cs	302	translate	P1	Specular		鏡面反射	wrapped at use: UIUtil.cs DrawColorTable
+e17d2a28d7	Meddle/Meddle.Plugin/Utils/UIUtil.cs	304	internal-id	-				
+6daab813d8	Meddle/Meddle.Plugin/Utils/UIUtil.cs	306	translate	P1	Emissive		自發光	wrapped at use: UIUtil.cs DrawColorTable
+b33380f91a	Meddle/Meddle.Plugin/Utils/UIUtil.cs	308	internal-id	-				
+1e8f633e32	Meddle/Meddle.Plugin/Utils/UIUtil.cs	310	translate	P1	Sheen Rate		光澤層比率	wrapped at use: UIUtil.cs DrawColorTable
+c6a8711388	Meddle/Meddle.Plugin/Utils/UIUtil.cs	312	preserve	-	{0:0.			
+ae9d35aebd	Meddle/Meddle.Plugin/Utils/UIUtil.cs	314	translate	P1	Sheen Tint		光澤層色調	wrapped at use: UIUtil.cs DrawColorTable
+e22665a295	Meddle/Meddle.Plugin/Utils/UIUtil.cs	316	preserve	-	{0:0.			
+f2bf16a7f9	Meddle/Meddle.Plugin/Utils/UIUtil.cs	318	translate	P1	Sheen Apt.		光澤層開度	wrapped at use: UIUtil.cs DrawColorTable
+088551c9bf	Meddle/Meddle.Plugin/Utils/UIUtil.cs	320	preserve	-	{0:0.			
+dcf02896ca	Meddle/Meddle.Plugin/Utils/UIUtil.cs	322	translate	P1	Roughness		粗糙度	wrapped at use: UIUtil.cs DrawColorTable
+e71d3efbdc	Meddle/Meddle.Plugin/Utils/UIUtil.cs	324	preserve	-	{0:0.			
+d28e52ec88	Meddle/Meddle.Plugin/Utils/UIUtil.cs	326	translate	P1	Metalness		金屬度	wrapped at use: UIUtil.cs DrawColorTable
+44e0646300	Meddle/Meddle.Plugin/Utils/UIUtil.cs	328	preserve	-	{0:0.			
+fcd4a00088	Meddle/Meddle.Plugin/Utils/UIUtil.cs	330	translate	P1	Anisotropy		各向異性	wrapped at use: UIUtil.cs DrawColorTable
+7bedbb017d	Meddle/Meddle.Plugin/Utils/UIUtil.cs	332	preserve	-	{0:0.			
+d863ce8d25	Meddle/Meddle.Plugin/Utils/UIUtil.cs	334	translate	P1	Sphere Mask		球面遮罩	wrapped at use: UIUtil.cs DrawColorTable
+0cf5a40e11	Meddle/Meddle.Plugin/Utils/UIUtil.cs	336	preserve	-	{0:0.			
+8fe1d77434	Meddle/Meddle.Plugin/Utils/UIUtil.cs	338	translate	P1	Sphere Idx		球面索引	wrapped at use: UIUtil.cs DrawColorTable
+d2f326ae34	Meddle/Meddle.Plugin/Utils/UIUtil.cs	340	preserve	-	{0}			
+d67d9c9883	Meddle/Meddle.Plugin/Utils/UIUtil.cs	342	translate	P1	Shader Idx	shader=著色器#glossary	著色器索引	wrapped at use: UIUtil.cs DrawColorTable
+7017acaad2	Meddle/Meddle.Plugin/Utils/UIUtil.cs	344	preserve	-	{0}			
+e8b71e4d44	Meddle/Meddle.Plugin/Utils/UIUtil.cs	346	translate	P1	(L)Gloss		(L)光澤	wrapped at use: UIUtil.cs DrawColorTable
+572fff6548	Meddle/Meddle.Plugin/Utils/UIUtil.cs	348	preserve	-	{0:0.			
+cec09c2783	Meddle/Meddle.Plugin/Utils/UIUtil.cs	350	translate	P1	(L)Spec Str		(L)鏡面強度	wrapped at use: UIUtil.cs DrawColorTable
+f874e9d537	Meddle/Meddle.Plugin/Utils/UIUtil.cs	352	preserve	-	{0:0.			
+8832e78317	Meddle/Meddle.Plugin/Utils/UIUtil.cs	354	translate	P1	Tile Matrix		圖塊矩陣	wrapped at use: UIUtil.cs DrawColorTable
+584447238d	Meddle/Meddle.Plugin/Utils/UIUtil.cs	356	preserve	-	UU: {0:0.			
+27df1cac28	Meddle/Meddle.Plugin/Utils/UIUtil.cs	358	translate	P1	Tile Idx		圖塊索引	wrapped at use: UIUtil.cs DrawColorTable
+28ba7c28bb	Meddle/Meddle.Plugin/Utils/UIUtil.cs	360	preserve	-	{0}			
+d26411d76b	Meddle/Meddle.Plugin/Utils/UIUtil.cs	362	translate	P1	Tile Alpha		圖塊 Alpha	wrapped at use: UIUtil.cs DrawColorTable
+7cdb693f59	Meddle/Meddle.Plugin/Utils/UIUtil.cs	364	preserve	-	{0:0.			
+2adf522b62	Meddle/Meddle.Plugin/Utils/UIUtil.cs	370	internal-id	-	ColorTable			
+d41c562115	Meddle/Meddle.Plugin/Utils/UIUtil.cs	397	translate	P1	Character is null	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色為 null	
+4a8e9bbde0	Meddle/Meddle.Plugin/Utils/UIUtil.cs	404	translate	P1	DrawObject is null		DrawObject 為 null	
+0d7b6bc32c	Meddle/Meddle.Plugin/Utils/UIUtil.cs	411	translate	P1	Character is not a CharacterBase ({0})	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色不是 CharacterBase（{0}）	
+ed5368c9dc	Meddle/Meddle.Plugin/Utils/UIUtil.cs	415	internal-id	-	AttachTable			
+4794fafeeb	Meddle/Meddle.Plugin/Utils/UIUtil.cs	416	translate	P1	Name		名稱	
+d322810219	Meddle/Meddle.Plugin/Utils/UIUtil.cs	417	translate	P1	Model Type	model=模型#glossary	模型類型	
+71dabc3793	Meddle/Meddle.Plugin/Utils/UIUtil.cs	418	translate	P1	Skeleton	skeleton=骨架#glossary	骨架	
+5307105dd9	Meddle/Meddle.Plugin/Utils/UIUtil.cs	422	translate	P1	Main		主要	
+72b69cfab1	Meddle/Meddle.Plugin/Utils/UIUtil.cs	433	translate	P1	[DrawDataContainer] Owner is null		[DrawDataContainer] 擁有者為 null	
+007a9614e4	Meddle/Meddle.Plugin/Utils/UIUtil.cs	440	translate	P1	[DrawDataContainer] Owner is null		[DrawDataContainer] 擁有者為 null	
+8d248284e2	Meddle/Meddle.Plugin/Utils/UIUtil.cs	456	translate	P1	[Weapon:{0}] Weapon is not a CharacterBase ({1})		[武器：{0}] 武器不是 CharacterBase（{1}）	
+b5afa551df	Meddle/Meddle.Plugin/Utils/UIUtil.cs	460	translate	P1	Weapon		武器	
+b06ff5b97b	Meddle/Meddle.Plugin/Utils/UIUtil.cs	469	translate	P1	[Companion:{0}] Owner is null	!Companion=搭檔#Addon:3511:0	[寵物：{0}] 擁有者為 null	
+1e25ec8160	Meddle/Meddle.Plugin/Utils/UIUtil.cs	482	translate	P1	[Companion:{0}] Companion is not a CharacterBase ({1})	!Companion=搭檔#Addon:3511:0	[寵物：{0}] 寵物不是 CharacterBase（{1}）	
+5d2ae5a841	Meddle/Meddle.Plugin/Utils/UIUtil.cs	486	translate	P1	Companion	!Companion=搭檔#Addon:3511:0	寵物	
+2b875d3e15	Meddle/Meddle.Plugin/Utils/UIUtil.cs	494	translate	P1	[Mount:{0}] Owner is null	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	[坐騎：{0}] 擁有者為 null	
+0785d26e2b	Meddle/Meddle.Plugin/Utils/UIUtil.cs	507	translate	P1	[Mount:{0}] DrawObject is null	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	[坐騎：{0}] DrawObject 為 null	
+b861a033e1	Meddle/Meddle.Plugin/Utils/UIUtil.cs	514	translate	P1	[Mount:{0}] Mount is not a CharacterBase ({1})	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	[坐騎：{0}] 坐騎不是 CharacterBase（{1}）	
+8aa30e0f68	Meddle/Meddle.Plugin/Utils/UIUtil.cs	518	translate	P1	Mount	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	坐騎	
+08da728e86	Meddle/Meddle.Plugin/Utils/UIUtil.cs	526	translate	P1	[Ornament:{0}] Owner is null		[時尚配件：{0}] 擁有者為 null	
+467d29598b	Meddle/Meddle.Plugin/Utils/UIUtil.cs	536	translate	P1	Ornament		時尚配件	
+fb72f2bf00	Meddle/Meddle.Plugin/Utils/UIUtil.cs	556	translate	P1	Failed to parse attach: {0}		無法解析附加資訊：{0}	
+e6a80fee4a	Meddle/Meddle.Plugin/Utils/UIUtil.cs	563	translate	P1	Root		根	
+8270ea8037	Meddle/Meddle.Plugin/Utils/UIUtil.cs	564	translate	P1	Owner Attach	!Attach=添加到附件#Addon:94:0	附加於擁有者	
+5d1381af86	Meddle/Meddle.Plugin/Utils/UIUtil.cs	565	translate	P1	Skeleton Attach	skeleton=骨架#glossary;!Attach=添加到附件#Addon:94:0	附加於骨架	
+cfc6cbb97c	Meddle/Meddle.Plugin/Utils/UIUtil.cs	566	translate	P1	Unknown		未知	
+c00b61fc9c	Meddle/Meddle.Plugin/Utils/UIUtil.cs	582	translate	P1	[{0}]{1} at {2}		[{0}]{1}，位於 {2}	
+faf922c19b	Meddle/Meddle.Plugin/Utils/UIUtil.cs	586	preserve	-	[{0}]{1}			
+c77a0b0338	Meddle/Meddle.Plugin/Utils/UIUtil.cs	590	internal-id	-	{0:X8}_Attach			
+9f5c1e1683	Meddle/Meddle.Plugin/Utils/UIUtil.cs	593	translate	P1	Target Skeleton {0:X8}	skeleton=骨架#glossary	目標骨架 {0:X8}	
+2193f8fc4e	Meddle/Meddle.Plugin/Utils/UIUtil.cs	595	internal-id	-	{0:X8}_Target			
+cfab3ee71f	Meddle/Meddle.Plugin/Utils/UIUtil.cs	600	translate	P1	Owner Skeleton {0:X8}	skeleton=骨架#glossary	擁有者骨架 {0:X8}	
+a35dc102e7	Meddle/Meddle.Plugin/Utils/UIUtil.cs	602	internal-id	-	{0:X8}_Owner			
+c47318e76c	Meddle/Meddle.Plugin/Utils/UIUtil.cs	618	translate	P1	Attachment Count: {0}		附加數量：{0}	
+961013e260	Meddle/Meddle.Plugin/Utils/UIUtil.cs	619	translate	P1	ExecuteType: {0}		執行類型：{0}	
+9fd3414c68	Meddle/Meddle.Plugin/Utils/UIUtil.cs	620	translate	P1	SkeletonIdx: {0}		骨架索引：{0}	
+66df0d5cd7	Meddle/Meddle.Plugin/Utils/UIUtil.cs	621	translate	P1	BoneIdx: {0}		骨骼索引：{0}	
+f40bbb416c	Meddle/Meddle.Plugin/Utils/UIUtil.cs	622	translate	P1	World Transform: {0}	!World=伺服器#glossary	世界變換：{0}	
+4a80aa14d4	Meddle/Meddle.Plugin/Utils/UIUtil.cs	623	translate	P1	Root: {0}		根：{0}	
+fdd84a3b4e	Meddle/Meddle.Plugin/Utils/UIUtil.cs	623	translate	P1	None		無	
+0fb49008f4	Meddle/Meddle.Plugin/Utils/UIUtil.cs	626	translate	P1	Skeleton Transform: {0}	skeleton=骨架#glossary	骨架變換：{0}	
+4ae0bb37df	Meddle/Meddle.Plugin/Utils/UIUtil.cs	627	translate	P1	Partial Skeletons: {0}		部分骨架：{0}	
+52049059fe	Meddle/Meddle.Plugin/Utils/UIUtil.cs	633	translate	P1	Skeleton Transform: {0}	skeleton=骨架#glossary	骨架變換：{0}	
+241ab47e4d	Meddle/Meddle.Plugin/Utils/UIUtil.cs	634	translate	P1	Partial Skeletons: {0}		部分骨架：{0}	
+f1af54d070	Meddle/Meddle.Plugin/Utils/UIUtil.cs	650	translate	P1	[{0}]Partial: {1}		[{0}]部分骨架：{1}	
+cdbcbebc3a	Meddle/Meddle.Plugin/Utils/UIUtil.cs	652	translate	P1	Connected Bone Index: {0}	bone=骨骼#glossary	連接的骨骼索引：{0}	
+93425b1963	Meddle/Meddle.Plugin/Utils/UIUtil.cs	658	translate	P1	Bone	bone=骨骼#glossary	骨骼	
+556937e2df	Meddle/Meddle.Plugin/Utils/UIUtil.cs	659	preserve	-	[{0}]{1} {2}			
+3d265d1f62	Meddle/Meddle.Plugin/Utils/UIUtil.cs	665	translate	P1	Bone	bone=骨骼#glossary	骨骼	
+e94d102de5	Meddle/Meddle.Plugin/Utils/UIUtil.cs	666	translate	P1	Parent: {0} ({1})		父骨骼：{0}（{1}）	
+ebb8fe63e0	Meddle/Meddle.Plugin/Utils/UIUtil.cs	670	translate	P1	No Parent		沒有父骨骼	
+ce12eb6187	Meddle/Meddle.Plugin/Utils/UIUtil.cs	676	translate	P1	[{0}]Partial tree: {1}		[{0}]部分骨架樹：{1}	
+1ef3b9dfeb	Meddle/Meddle.Plugin/Utils/UIUtil.cs	678	translate	P1	Connected Bone Index: {0}	bone=骨骼#glossary	連接的骨骼索引：{0}	
+18bd97ac45	Meddle/Meddle.Plugin/Utils/UIUtil.cs	683	translate	P1	Pose: {0}	pose=姿勢#glossary	姿勢：{0}	
+1b098551ba	Meddle/Meddle.Plugin/Utils/UIUtil.cs	707	translate	P1	Bone	bone=骨骼#glossary	骨骼	
+075962863e	Meddle/Meddle.Plugin/Utils/UIUtil.cs	725	preserve	-	[{0}] {1} {2}			
+eb7335bf7f	Meddle/Meddle.Plugin/Utils/UIUtil.cs	755	preserve	-	Unknown{0}			reaches exported node and file names
+78dfa74927	Meddle/Meddle.Plugin/Utils/UIUtil.cs	760	preserve	-	{0}{1}			
+5d204c1f7c	Meddle/Meddle.Utils/BinaryUtil.cs	52	log	-	Count must be greater than 0.			
+6a63490487	Meddle/Meddle.Utils/BoneNodeBuilder.cs	22	preserve	-	{0}_{1}			
+87a6deebce	Meddle/Meddle.Utils/BoneNodeBuilder.cs	33	preserve	-	{0}_{1}			
+3608bdb2aa	Meddle/Meddle.Utils/Constants/Names.cs	53	log	-	Provided CRC {0} != Computed CRC {1} for {2}			
+9ee0853930	Meddle/Meddle.Utils/Constants/Names.cs	73	preserve	-	{0} ({1:X8})			
+80353245e8	Meddle/Meddle.Utils/Constants/Names.cs	76	preserve	-	Unknown constant ({0:X8})			
+8fafb59409	Meddle/Meddle.Utils/Constants/Names.cs	82	preserve	-	unk_IrisParallaxDepth			
+e62988e867	Meddle/Meddle.Utils/Constants/Names.cs	83	preserve	-	unk_LimbalRingFade			
+00a813c951	Meddle/Meddle.Utils/Constants/Names.cs	84	preserve	-	unk_TileSharpening			
+4e39140e43	Meddle/Meddle.Utils/Constants/Names.cs	85	preserve	-	unk_IrisEmissiveOverrideOpacity			
+db80d2e501	Meddle/Meddle.Utils/Constants/Names.cs	86	preserve	-	unk_IrisEmissiveOverride			
+cc818d5548	Meddle/Meddle.Utils/Constants/Names.cs	87	preserve	-	unk_WaterColor			
+69c55743e8	Meddle/Meddle.Utils/Constants/Names.cs	88	preserve	-	unk_LimbalRingRange			
+b8152482e9	Meddle/Meddle.Utils/Constants/Names.cs	89	preserve	-	CategoryDiffuseAlpha			
+ac1f888f36	Meddle/Meddle.Utils/Constants/Names.cs	90	preserve	-	UseDiffuseAlphaAsOpacity			
+6657fc1710	Meddle/Meddle.Utils/Constants/Names.cs	91	preserve	-	BG_UNK0			
+08dff78b3a	Meddle/Meddle.Utils/Constants/Names.cs	92	preserve	-	BG_UNK2			
+baa7311c7b	Meddle/Meddle.Utils/Constants/Names.cs	228	preserve	-	g_AlphaAperture			
+582cbfe41c	Meddle/Meddle.Utils/Constants/Names.cs	229	preserve	-	g_AlphaMultiParam			
+1536d33376	Meddle/Meddle.Utils/Constants/Names.cs	230	preserve	-	g_AlphaMultiWeight			
+3b74e1b327	Meddle/Meddle.Utils/Constants/Names.cs	231	preserve	-	g_AlphaOffset			
+c667a5d371	Meddle/Meddle.Utils/Constants/Names.cs	232	preserve	-	g_AlphaThreshold			
+8b4aaccea2	Meddle/Meddle.Utils/Constants/Names.cs	233	preserve	-	g_AmbientOcclusionMask			
+dd3ae20f59	Meddle/Meddle.Utils/Constants/Names.cs	234	preserve	-	g_AngleClip			
+36a870829e	Meddle/Meddle.Utils/Constants/Names.cs	235	preserve	-	g_CausticsPower			
+05e67df9aa	Meddle/Meddle.Utils/Constants/Names.cs	236	preserve	-	g_CausticsReflectionPowerBright			
+767b943810	Meddle/Meddle.Utils/Constants/Names.cs	237	preserve	-	g_CausticsReflectionPowerDark			
+9dad4847fa	Meddle/Meddle.Utils/Constants/Names.cs	238	preserve	-	g_Color			
+a2729928f0	Meddle/Meddle.Utils/Constants/Names.cs	239	preserve	-	g_ColorUVScale			
+27ddf55203	Meddle/Meddle.Utils/Constants/Names.cs	240	preserve	-	g_DetailColor			
+74a308d523	Meddle/Meddle.Utils/Constants/Names.cs	241	preserve	-	g_DetailColorFadeDistance			
+711e2cd7bb	Meddle/Meddle.Utils/Constants/Names.cs	242	preserve	-	g_DetailColorMipBias			
+0aa304e276	Meddle/Meddle.Utils/Constants/Names.cs	243	preserve	-	g_DetailColorUvScale			
+273b7eff93	Meddle/Meddle.Utils/Constants/Names.cs	244	preserve	-	g_DetailID			
+fa68334a2c	Meddle/Meddle.Utils/Constants/Names.cs	245	preserve	-	g_DetailNormalFadeDistance			
+d58a8c9a86	Meddle/Meddle.Utils/Constants/Names.cs	246	preserve	-	g_DetailNormalMipBias			
+686d5c33a9	Meddle/Meddle.Utils/Constants/Names.cs	247	preserve	-	g_DetailNormalScale			
+1f1058a024	Meddle/Meddle.Utils/Constants/Names.cs	248	preserve	-	g_DetailNormalUvScale			
+43474c9170	Meddle/Meddle.Utils/Constants/Names.cs	249	preserve	-	g_DiffuseColor			
+142913b669	Meddle/Meddle.Utils/Constants/Names.cs	250	preserve	-	g_EmissiveColor			
+925add3d6f	Meddle/Meddle.Utils/Constants/Names.cs	251	preserve	-	g_EnableLightShadow			
+901ca2164a	Meddle/Meddle.Utils/Constants/Names.cs	252	preserve	-	g_EnableShadow			
+1c0d0407f6	Meddle/Meddle.Utils/Constants/Names.cs	253	preserve	-	g_EnvMapPower			
+c6f297e6af	Meddle/Meddle.Utils/Constants/Names.cs	254	preserve	-	g_FadeDistance			
+dafae43103	Meddle/Meddle.Utils/Constants/Names.cs	255	preserve	-	g_Fresnel			
+899ac6b6eb	Meddle/Meddle.Utils/Constants/Names.cs	256	preserve	-	g_GlassIOR			
+51b2fecdcb	Meddle/Meddle.Utils/Constants/Names.cs	257	preserve	-	g_GlassThicknessMax			
+e20073984d	Meddle/Meddle.Utils/Constants/Names.cs	258	preserve	-	g_Gradation			
+19d513f5ae	Meddle/Meddle.Utils/Constants/Names.cs	259	preserve	-	g_HeightMapScale			
+84c43a76f1	Meddle/Meddle.Utils/Constants/Names.cs	260	preserve	-	g_HeightMapUVScale			
+2ca90a2334	Meddle/Meddle.Utils/Constants/Names.cs	261	preserve	-	g_HeightScale			
+a00a329eee	Meddle/Meddle.Utils/Constants/Names.cs	262	preserve	-	g_InclusionAperture			
+97d886b89d	Meddle/Meddle.Utils/Constants/Names.cs	263	preserve	-	g_Intensity			
+7c5af4d635	Meddle/Meddle.Utils/Constants/Names.cs	264	preserve	-	g_IrisOptionColorEmissiveIntensity			
+b27916ee63	Meddle/Meddle.Utils/Constants/Names.cs	265	preserve	-	g_IrisOptionColorEmissiveRate			
+c3b726d173	Meddle/Meddle.Utils/Constants/Names.cs	266	preserve	-	g_IrisOptionColorRate			
+6e23a9e050	Meddle/Meddle.Utils/Constants/Names.cs	267	preserve	-	g_IrisRingColor			
+9b61efad26	Meddle/Meddle.Utils/Constants/Names.cs	268	preserve	-	g_IrisRingEmissiveIntensity			
+ac223b0882	Meddle/Meddle.Utils/Constants/Names.cs	269	preserve	-	g_IrisRingForceColor			
+c731292719	Meddle/Meddle.Utils/Constants/Names.cs	270	preserve	-	g_IrisRingOddRate			
+5c2eaccdda	Meddle/Meddle.Utils/Constants/Names.cs	271	preserve	-	g_IrisRingUvFadeWidth			
+ee8eec1726	Meddle/Meddle.Utils/Constants/Names.cs	272	preserve	-	g_IrisRingUvRadius			
+dcfcc2194b	Meddle/Meddle.Utils/Constants/Names.cs	273	preserve	-	g_IrisThickness			
+127a2e22dc	Meddle/Meddle.Utils/Constants/Names.cs	274	preserve	-	g_IrisUvRadius			
+b6eeee6fd7	Meddle/Meddle.Utils/Constants/Names.cs	275	preserve	-	g_LayerColor			
+539944ad67	Meddle/Meddle.Utils/Constants/Names.cs	276	preserve	-	g_LayerDepth			
+80451e167b	Meddle/Meddle.Utils/Constants/Names.cs	277	preserve	-	g_LayerIrregularity			
+f2d46c862d	Meddle/Meddle.Utils/Constants/Names.cs	278	preserve	-	g_LayerScale			
+ccd78c3172	Meddle/Meddle.Utils/Constants/Names.cs	279	preserve	-	g_LayerSoftEdge			
+1e01bbceef	Meddle/Meddle.Utils/Constants/Names.cs	280	preserve	-	g_LayerVelocity			
+318da2947b	Meddle/Meddle.Utils/Constants/Names.cs	281	preserve	-	g_LipRoughnessScale			
+c05b02f18d	Meddle/Meddle.Utils/Constants/Names.cs	282	preserve	-	g_MultiDetailColor			
+298ee94b3d	Meddle/Meddle.Utils/Constants/Names.cs	283	preserve	-	g_MultiDetailID			
+33e77c64de	Meddle/Meddle.Utils/Constants/Names.cs	284	preserve	-	g_MultiDetailNormalScale			
+3efae1b850	Meddle/Meddle.Utils/Constants/Names.cs	285	preserve	-	g_MultiDiffuseColor			
+3137a1975f	Meddle/Meddle.Utils/Constants/Names.cs	286	preserve	-	g_MultiEmissiveColor			
+cff6ce4875	Meddle/Meddle.Utils/Constants/Names.cs	287	preserve	-	g_MultiHeightScale			
+6b6ad117a1	Meddle/Meddle.Utils/Constants/Names.cs	288	preserve	-	g_MultiNormalScale			
+b290dc5070	Meddle/Meddle.Utils/Constants/Names.cs	289	preserve	-	g_MultiSpecularColor			
+62d157fbb1	Meddle/Meddle.Utils/Constants/Names.cs	290	preserve	-	g_MultiSSAOMask			
+e552e8ced7	Meddle/Meddle.Utils/Constants/Names.cs	291	preserve	-	g_MultiWaveScale			
+80c690c11d	Meddle/Meddle.Utils/Constants/Names.cs	292	preserve	-	g_MultiWhitecapDistortion			
+f9dc3ffe5f	Meddle/Meddle.Utils/Constants/Names.cs	293	preserve	-	g_MultiWhitecapScale			
+93a55c01cf	Meddle/Meddle.Utils/Constants/Names.cs	294	preserve	-	g_NearClip			
+82bfab3707	Meddle/Meddle.Utils/Constants/Names.cs	295	preserve	-	g_NormalScale			
+380511c86d	Meddle/Meddle.Utils/Constants/Names.cs	296	preserve	-	g_NormalScale1			
+d5a4239131	Meddle/Meddle.Utils/Constants/Names.cs	297	preserve	-	g_NormalUVScale			
+5f648cb4fb	Meddle/Meddle.Utils/Constants/Names.cs	298	preserve	-	g_OutlineColor			
+e3957e0a2d	Meddle/Meddle.Utils/Constants/Names.cs	299	preserve	-	g_OutlineWidth			
+11578011f4	Meddle/Meddle.Utils/Constants/Names.cs	300	preserve	-	g_PrefersFailure			
+0951165480	Meddle/Meddle.Utils/Constants/Names.cs	301	preserve	-	g_Ray			
+7725f13567	Meddle/Meddle.Utils/Constants/Names.cs	302	preserve	-	g_ReflectionPower			
+992609eb93	Meddle/Meddle.Utils/Constants/Names.cs	303	preserve	-	g_RefractionColor			
+95df0e685f	Meddle/Meddle.Utils/Constants/Names.cs	304	preserve	-	g_RLRReflectionPower			
+ab05273618	Meddle/Meddle.Utils/Constants/Names.cs	305	preserve	-	g_ScatteringLevel			
+b53412b157	Meddle/Meddle.Utils/Constants/Names.cs	306	preserve	-	g_SeaWaveScale			
+50b3977846	Meddle/Meddle.Utils/Constants/Names.cs	307	preserve	-	g_ShaderID			
+eedb817dd8	Meddle/Meddle.Utils/Constants/Names.cs	308	preserve	-	g_ShadowAlphaThreshold			
+7d65af245a	Meddle/Meddle.Utils/Constants/Names.cs	309	preserve	-	g_ShadowPosOffset			
+8c3ec22fde	Meddle/Meddle.Utils/Constants/Names.cs	310	preserve	-	g_SheenAperture			
+e1fba54a55	Meddle/Meddle.Utils/Constants/Names.cs	311	preserve	-	g_SheenRate			
+8cf411d8ff	Meddle/Meddle.Utils/Constants/Names.cs	312	preserve	-	g_SheenTintRate			
+bb521be9ed	Meddle/Meddle.Utils/Constants/Names.cs	313	preserve	-	g_Shininess			
+76919ba2d8	Meddle/Meddle.Utils/Constants/Names.cs	314	preserve	-	g_SingleWaveScale			
+1b5d93298b	Meddle/Meddle.Utils/Constants/Names.cs	315	preserve	-	g_SingleWhitecapDistortion			
+229d37fa19	Meddle/Meddle.Utils/Constants/Names.cs	316	preserve	-	g_SingleWhitecapScale			
+eb9d3e79e0	Meddle/Meddle.Utils/Constants/Names.cs	317	preserve	-	g_SoftEadgDistance			
+b7e2a66897	Meddle/Meddle.Utils/Constants/Names.cs	318	preserve	-	g_SpecularColor			
+152fdb0bce	Meddle/Meddle.Utils/Constants/Names.cs	319	preserve	-	g_SpecularColorMask			
+26dc8abb5b	Meddle/Meddle.Utils/Constants/Names.cs	320	preserve	-	g_SpecularMask			
+df4dd8f37f	Meddle/Meddle.Utils/Constants/Names.cs	321	preserve	-	g_SpecularPower			
+fe41107cd1	Meddle/Meddle.Utils/Constants/Names.cs	322	preserve	-	g_SpecularUVScale			
+f884038f30	Meddle/Meddle.Utils/Constants/Names.cs	323	preserve	-	g_SphereMapID			
+0d71ad4b8b	Meddle/Meddle.Utils/Constants/Names.cs	324	preserve	-	g_SphereMapIndex			
+7228386035	Meddle/Meddle.Utils/Constants/Names.cs	325	preserve	-	g_SSAOMask			
+7b5ec8d57d	Meddle/Meddle.Utils/Constants/Names.cs	326	preserve	-	g_TexAnim			
+ffdedef30f	Meddle/Meddle.Utils/Constants/Names.cs	327	preserve	-	g_TextureMipBias			
+ffbc2014d4	Meddle/Meddle.Utils/Constants/Names.cs	328	preserve	-	g_TexU			
+e2df8ad654	Meddle/Meddle.Utils/Constants/Names.cs	329	preserve	-	g_TexV			
+aa0b85a639	Meddle/Meddle.Utils/Constants/Names.cs	330	preserve	-	g_TileAlpha			
+0b16d1ce88	Meddle/Meddle.Utils/Constants/Names.cs	331	preserve	-	g_TileIndex			
+854ee802af	Meddle/Meddle.Utils/Constants/Names.cs	332	preserve	-	g_TileMipBiasOffset			
+3effec1328	Meddle/Meddle.Utils/Constants/Names.cs	333	preserve	-	g_TileScale			
+887aa5bd4c	Meddle/Meddle.Utils/Constants/Names.cs	334	preserve	-	g_ToonIndex			
+71b27ce7dd	Meddle/Meddle.Utils/Constants/Names.cs	335	preserve	-	g_ToonLightScale			
+2080b8a372	Meddle/Meddle.Utils/Constants/Names.cs	336	preserve	-	g_ToonLightSpecAperture			
+8d2ee9ba3d	Meddle/Meddle.Utils/Constants/Names.cs	337	preserve	-	g_ToonReflectionScale			
+092f262cba	Meddle/Meddle.Utils/Constants/Names.cs	338	preserve	-	g_ToonSpecIndex			
+7cfcb546be	Meddle/Meddle.Utils/Constants/Names.cs	339	preserve	-	g_Transparency			
+1f93370456	Meddle/Meddle.Utils/Constants/Names.cs	340	preserve	-	g_TransparencyDistance			
+f450f4cc07	Meddle/Meddle.Utils/Constants/Names.cs	341	preserve	-	g_TripleWhitecapDistortion			
+d3fa891879	Meddle/Meddle.Utils/Constants/Names.cs	342	preserve	-	g_TripleWhitecapScale			
+8fe9d087c7	Meddle/Meddle.Utils/Constants/Names.cs	343	preserve	-	g_UVScrollTime			
+3366faa736	Meddle/Meddle.Utils/Constants/Names.cs	344	preserve	-	g_VertexMovementMaxLength			
+7d6d3e3871	Meddle/Meddle.Utils/Constants/Names.cs	345	preserve	-	g_VertexMovementScale			
+5bf81d6789	Meddle/Meddle.Utils/Constants/Names.cs	346	preserve	-	g_WaterDeepColor			
+1a1b05733f	Meddle/Meddle.Utils/Constants/Names.cs	347	preserve	-	g_WaveletDistortion			
+53f323a4ba	Meddle/Meddle.Utils/Constants/Names.cs	348	preserve	-	g_WaveletFadeDistance			
+17a5d8c08d	Meddle/Meddle.Utils/Constants/Names.cs	349	preserve	-	g_WaveletNoiseParam			
+9638aa0c12	Meddle/Meddle.Utils/Constants/Names.cs	350	preserve	-	g_WaveletOffset			
+e4a4281ceb	Meddle/Meddle.Utils/Constants/Names.cs	351	preserve	-	g_WaveletScale			
+ccbd276a56	Meddle/Meddle.Utils/Constants/Names.cs	352	preserve	-	g_WaveletSinParam			
+b08d5f4750	Meddle/Meddle.Utils/Constants/Names.cs	353	preserve	-	g_WaveParam_NormalScale			
+f48fdb6e3d	Meddle/Meddle.Utils/Constants/Names.cs	354	preserve	-	g_WaveParam_ScatterAlpha			
+0211d410f2	Meddle/Meddle.Utils/Constants/Names.cs	355	preserve	-	g_WaveParam_WhitecapAlpha			
+ee454a0746	Meddle/Meddle.Utils/Constants/Names.cs	356	preserve	-	g_WaveSpeed			
+1cf76513c2	Meddle/Meddle.Utils/Constants/Names.cs	357	preserve	-	g_WaveTime			
+40f017ff49	Meddle/Meddle.Utils/Constants/Names.cs	358	preserve	-	g_WaveTime1			
+000595f656	Meddle/Meddle.Utils/Constants/Names.cs	359	preserve	-	g_WhitecapColor			
+f2bbd9f7af	Meddle/Meddle.Utils/Constants/Names.cs	360	preserve	-	g_WhitecapDistance			
+f806e002e1	Meddle/Meddle.Utils/Constants/Names.cs	361	preserve	-	g_WhitecapDistortion			
+f5d7fd099c	Meddle/Meddle.Utils/Constants/Names.cs	362	preserve	-	g_WhitecapNoiseScale			
+9d160ba313	Meddle/Meddle.Utils/Constants/Names.cs	363	preserve	-	g_WhitecapScale			
+b68dd38057	Meddle/Meddle.Utils/Constants/Names.cs	364	preserve	-	g_WhitecapSpeed			
+8f4e63cb27	Meddle/Meddle.Utils/Constants/Names.cs	365	preserve	-	g_WhiteEyeColor			
+5dc2463584	Meddle/Meddle.Utils/Constants/Names.cs	367	preserve	-	AddLayer			
+f01d5cd376	Meddle/Meddle.Utils/Constants/Names.cs	368	preserve	-	AddLayer0			
+e2d0f1305c	Meddle/Meddle.Utils/Constants/Names.cs	369	preserve	-	AddLayer1			
+d06b46745c	Meddle/Meddle.Utils/Constants/Names.cs	370	preserve	-	AddLayer2			
+5dc81d806e	Meddle/Meddle.Utils/Constants/Names.cs	372	preserve	-	ApplyAlphaClip			
+1df093975d	Meddle/Meddle.Utils/Constants/Names.cs	373	preserve	-	ApplyAlphaClipOff			
+aa92a1fe3b	Meddle/Meddle.Utils/Constants/Names.cs	374	preserve	-	ApplyAlphaClipOn			
+e42478847e	Meddle/Meddle.Utils/Constants/Names.cs	376	preserve	-	ApplyAlphaTest			
+722de7be66	Meddle/Meddle.Utils/Constants/Names.cs	377	preserve	-	ApplyAlphaTestOff			
+ed68a8ae5f	Meddle/Meddle.Utils/Constants/Names.cs	378	preserve	-	ApplyAlphaTestOn			
+e90cc388e7	Meddle/Meddle.Utils/Constants/Names.cs	380	preserve	-	ApplyAuraColor			
+d1b08de968	Meddle/Meddle.Utils/Constants/Names.cs	381	preserve	-	ApplyAuraColorOff			
+cd1511d2be	Meddle/Meddle.Utils/Constants/Names.cs	382	preserve	-	ApplyAuraColorOn			
+f43ffe49df	Meddle/Meddle.Utils/Constants/Names.cs	384	preserve	-	ApplyDepthWhitecap			
+e06af121d0	Meddle/Meddle.Utils/Constants/Names.cs	385	preserve	-	ApplyDepthWhitecapOff			
+f59c62c0f9	Meddle/Meddle.Utils/Constants/Names.cs	386	preserve	-	ApplyDepthWhitecapOn			
+5fc038305d	Meddle/Meddle.Utils/Constants/Names.cs	388	preserve	-	ApplyDetailMap			
+7ec941cabe	Meddle/Meddle.Utils/Constants/Names.cs	389	preserve	-	ApplyDetailMap_Disable			
+5b7f9be2fd	Meddle/Meddle.Utils/Constants/Names.cs	390	preserve	-	ApplyDetailMap_Enable			
+9bd385194a	Meddle/Meddle.Utils/Constants/Names.cs	392	preserve	-	ApplyDissolveColor			
+f90f93170a	Meddle/Meddle.Utils/Constants/Names.cs	393	preserve	-	ApplyDissolveColorOff			
+f31915dda5	Meddle/Meddle.Utils/Constants/Names.cs	394	preserve	-	ApplyDissolveColorOn			
+ad37ed8a42	Meddle/Meddle.Utils/Constants/Names.cs	396	preserve	-	ApplyDitherClip			
+dcb436bca1	Meddle/Meddle.Utils/Constants/Names.cs	397	preserve	-	ApplyDitherClipOff			
+d0d17270f9	Meddle/Meddle.Utils/Constants/Names.cs	398	preserve	-	ApplyDitherClipOn			
+c0e6cb872d	Meddle/Meddle.Utils/Constants/Names.cs	400	preserve	-	ApplyDynamicWave			
+e11d08b331	Meddle/Meddle.Utils/Constants/Names.cs	401	preserve	-	ApplyDynamicWaveOff			
+4f86bda30b	Meddle/Meddle.Utils/Constants/Names.cs	402	preserve	-	ApplyDynamicWaveOn			
+4ec96f0fdd	Meddle/Meddle.Utils/Constants/Names.cs	404	preserve	-	ApplyUnderWater			
+701af8b119	Meddle/Meddle.Utils/Constants/Names.cs	405	preserve	-	ApplyUnderWaterOff			
+18f8ffa215	Meddle/Meddle.Utils/Constants/Names.cs	406	preserve	-	ApplyUnderWaterOn			
+5d90523e99	Meddle/Meddle.Utils/Constants/Names.cs	408	preserve	-	ApplyVertexColor			
+cabab53dcb	Meddle/Meddle.Utils/Constants/Names.cs	409	preserve	-	ApplyVertexColorOff			
+3bae42a785	Meddle/Meddle.Utils/Constants/Names.cs	410	preserve	-	ApplyVertexColorOn			
+dbb6861b8d	Meddle/Meddle.Utils/Constants/Names.cs	412	preserve	-	ApplyVertexMovement			
+fd6ac7a6e8	Meddle/Meddle.Utils/Constants/Names.cs	413	preserve	-	ApplyVertexMovementOff			
+1c5d6996a5	Meddle/Meddle.Utils/Constants/Names.cs	414	preserve	-	ApplyVertexMovementOn			
+b56043ea4f	Meddle/Meddle.Utils/Constants/Names.cs	416	preserve	-	ApplyWavelet			
+e1971cf06e	Meddle/Meddle.Utils/Constants/Names.cs	417	preserve	-	ApplyWaveletOff			
+ce55696778	Meddle/Meddle.Utils/Constants/Names.cs	418	preserve	-	ApplyWaveletOn			
+0171f81945	Meddle/Meddle.Utils/Constants/Names.cs	420	preserve	-	ApplyWavingAnim			
+e1b3b0ff2e	Meddle/Meddle.Utils/Constants/Names.cs	421	preserve	-	ApplyWavingAnimOn			
+6a2ce03c58	Meddle/Meddle.Utils/Constants/Names.cs	422	preserve	-	ApplyWavingAnimOff			
+552af2b816	Meddle/Meddle.Utils/Constants/Names.cs	423	preserve	-	ApplyWavingAnimation			
+20e24448d1	Meddle/Meddle.Utils/Constants/Names.cs	424	preserve	-	ApplyWavingAnimation_AutoPlacement			
+6e9fe1dc46	Meddle/Meddle.Utils/Constants/Names.cs	425	preserve	-	ApplyWavingAnimation_Nothing			
+7555f30640	Meddle/Meddle.Utils/Constants/Names.cs	426	preserve	-	ApplyWavingAnimation_Shigemi			
+7c49e6c4f8	Meddle/Meddle.Utils/Constants/Names.cs	428	preserve	-	CalculateInstancingPosition			
+47ba193aa1	Meddle/Meddle.Utils/Constants/Names.cs	429	preserve	-	CalculateInstancingPosition_Off			
+3c6a901eb7	Meddle/Meddle.Utils/Constants/Names.cs	430	preserve	-	CalculateInstancingPosition_On			
+d7931fe7c1	Meddle/Meddle.Utils/Constants/Names.cs	440	preserve	-	DebugMode			
+f406ccd5c1	Meddle/Meddle.Utils/Constants/Names.cs	441	preserve	-	DebugMode_Off			
+4f33678353	Meddle/Meddle.Utils/Constants/Names.cs	443	preserve	-	DebugVertexWave			
+c6e42e6d33	Meddle/Meddle.Utils/Constants/Names.cs	444	preserve	-	DebugVertexWave_Off			
+def72b7007	Meddle/Meddle.Utils/Constants/Names.cs	446	preserve	-	DrawDepthMode			
+de4bef73bb	Meddle/Meddle.Utils/Constants/Names.cs	447	preserve	-	DrawDepthMode_Dither			
+93e7a2aea2	Meddle/Meddle.Utils/Constants/Names.cs	449	preserve	-	DrawOffscreen			
+e699f855e9	Meddle/Meddle.Utils/Constants/Names.cs	450	preserve	-	DrawOffscreenOff			
+dae94837f6	Meddle/Meddle.Utils/Constants/Names.cs	451	preserve	-	DrawOffscreenOn			
+0fee760290	Meddle/Meddle.Utils/Constants/Names.cs	453	preserve	-	EnableLighting			
+5f57bf1497	Meddle/Meddle.Utils/Constants/Names.cs	454	preserve	-	EnableLightingOff			
+5c314c9c07	Meddle/Meddle.Utils/Constants/Names.cs	455	preserve	-	EnableLightingOn			
+f16b55377c	Meddle/Meddle.Utils/Constants/Names.cs	456	preserve	-	EnableLightingChara			
+0f4d3042df	Meddle/Meddle.Utils/Constants/Names.cs	457	preserve	-	EnableLightingCharaOff			
+473e8f1964	Meddle/Meddle.Utils/Constants/Names.cs	458	preserve	-	EnableLightingCharaOn			
+8cd3460903	Meddle/Meddle.Utils/Constants/Names.cs	460	preserve	-	GetInstanceData			
+529e549908	Meddle/Meddle.Utils/Constants/Names.cs	461	preserve	-	GeometryInstancingOn			
+ada858963b	Meddle/Meddle.Utils/Constants/Names.cs	462	preserve	-	GetInstanceData_Geometry			
+757297e40f	Meddle/Meddle.Utils/Constants/Names.cs	464	preserve	-	GetValues			
+c255081342	Meddle/Meddle.Utils/Constants/Names.cs	465	preserve	-	GetValues			
+4f1563f6bb	Meddle/Meddle.Utils/Constants/Names.cs	466	preserve	-	GetValues			
+461a73783a	Meddle/Meddle.Utils/Constants/Names.cs	467	preserve	-	GetMultiValues			
+865efd0109	Meddle/Meddle.Utils/Constants/Names.cs	468	preserve	-	GetValuesMultiMaterial			
+fd55adb146	Meddle/Meddle.Utils/Constants/Names.cs	469	preserve	-	GetValuesCompatibility			
+4431a73f9f	Meddle/Meddle.Utils/Constants/Names.cs	470	preserve	-	GetSingleValues			
+8598cc27db	Meddle/Meddle.Utils/Constants/Names.cs	471	preserve	-	GetAlphaMultiValues3			
+35e99a0886	Meddle/Meddle.Utils/Constants/Names.cs	472	preserve	-	GetAlphaMultiValues			
+f1eadda955	Meddle/Meddle.Utils/Constants/Names.cs	473	preserve	-	GetAlphaMultiValues2			
+5a93c599dd	Meddle/Meddle.Utils/Constants/Names.cs	475	preserve	-	GetAmbientLight			
+d08b01c6ac	Meddle/Meddle.Utils/Constants/Names.cs	476	preserve	-	GetAmbientLight_Color			
+5b0c6e250a	Meddle/Meddle.Utils/Constants/Names.cs	477	preserve	-	GetAmbientLight_None			
+5060e490b1	Meddle/Meddle.Utils/Constants/Names.cs	478	preserve	-	GetAmbientLight_SH			
+efa6d062ab	Meddle/Meddle.Utils/Constants/Names.cs	480	preserve	-	GetCrystalType			
+ccbdb6336b	Meddle/Meddle.Utils/Constants/Names.cs	481	preserve	-	GetCrystalTypeEnvMap			
+4fe2eb8e8d	Meddle/Meddle.Utils/Constants/Names.cs	482	preserve	-	GetCrystalTypeSphereMapCustum			
+cc25f1fc71	Meddle/Meddle.Utils/Constants/Names.cs	483	preserve	-	GetCrystalTypeSphereMap			
+c70a3be01d	Meddle/Meddle.Utils/Constants/Names.cs	485	preserve	-	GetDecalColor			
+5546823c29	Meddle/Meddle.Utils/Constants/Names.cs	486	preserve	-	GetDecalColorOff			
+d6d2f2961d	Meddle/Meddle.Utils/Constants/Names.cs	487	preserve	-	GetDecalColorAlpha			
+da81b4bf3b	Meddle/Meddle.Utils/Constants/Names.cs	488	preserve	-	GetDecalColorRGBA			
+cb3a36e159	Meddle/Meddle.Utils/Constants/Names.cs	490	preserve	-	GetDiffuseTex			
+ea085841d6	Meddle/Meddle.Utils/Constants/Names.cs	491	preserve	-	GetDiffuseTexOff			
+2ef30bccc2	Meddle/Meddle.Utils/Constants/Names.cs	492	preserve	-	GetDiffuseTexOn			
+0434f63a1d	Meddle/Meddle.Utils/Constants/Names.cs	494	preserve	-	GetFadeAlpha			
+a9cede86cd	Meddle/Meddle.Utils/Constants/Names.cs	495	preserve	-	GetFadeAlphaNone			
+269518b607	Meddle/Meddle.Utils/Constants/Names.cs	496	preserve	-	GetFadeAlphaDistance			
+29c79aa787	Meddle/Meddle.Utils/Constants/Names.cs	498	preserve	-	GetHairFlow			
+1629ab89f0	Meddle/Meddle.Utils/Constants/Names.cs	499	preserve	-	GetHairFlowOff			
+c6624d367d	Meddle/Meddle.Utils/Constants/Names.cs	500	preserve	-	GetHairFlowOn			
+70e77ccd9b	Meddle/Meddle.Utils/Constants/Names.cs	502	preserve	-	GetLocalPosition			
+add375f3f7	Meddle/Meddle.Utils/Constants/Names.cs	503	preserve	-	GetLocalPositionNone			
+4c9fffaabe	Meddle/Meddle.Utils/Constants/Names.cs	504	preserve	-	GetLocalPositionTerrainEadg			
+a359db2a73	Meddle/Meddle.Utils/Constants/Names.cs	506	preserve	-	GetMaterialValue			
+87233232df	Meddle/Meddle.Utils/Constants/Names.cs	507	preserve	-	GetMaterialValueBody			
+05e19f361a	Meddle/Meddle.Utils/Constants/Names.cs	508	preserve	-	GetMaterialValueBodyJJM			
+0c6b045146	Meddle/Meddle.Utils/Constants/Names.cs	509	preserve	-	GetMaterialValueFaceEmissive			
+325d01e976	Meddle/Meddle.Utils/Constants/Names.cs	510	preserve	-	GetMaterialValueFace			
+d319ff1f75	Meddle/Meddle.Utils/Constants/Names.cs	512	preserve	-	GetMultiWhitecap			
+b3d37c87bf	Meddle/Meddle.Utils/Constants/Names.cs	513	preserve	-	GetMultiWhitecapOn			
+ef286c6528	Meddle/Meddle.Utils/Constants/Names.cs	515	preserve	-	GetNormalMap			
+37b47fd9c1	Meddle/Meddle.Utils/Constants/Names.cs	516	preserve	-	GetNormalMapOff			
+ed74652692	Meddle/Meddle.Utils/Constants/Names.cs	517	preserve	-	GetNormalMapOn			
+7504317e68	Meddle/Meddle.Utils/Constants/Names.cs	518	preserve	-	GetNormalMapParallaxOcclusion			
+f847141729	Meddle/Meddle.Utils/Constants/Names.cs	520	preserve	-	GetReflectionPower			
+7b0ec5b1e3	Meddle/Meddle.Utils/Constants/Names.cs	521	preserve	-	GetReflectionPowerOn			
+6b1abc658a	Meddle/Meddle.Utils/Constants/Names.cs	522	preserve	-	GetReflectionPowerOff			
+33b50dfa24	Meddle/Meddle.Utils/Constants/Names.cs	524	preserve	-	GetRefractionMask			
+cbe99cf0e4	Meddle/Meddle.Utils/Constants/Names.cs	525	preserve	-	GetRefractionMaskDepth			
+537e56d9bb	Meddle/Meddle.Utils/Constants/Names.cs	526	preserve	-	GetRefractionMaskPlane			
+1d8d9d9a98	Meddle/Meddle.Utils/Constants/Names.cs	528	preserve	-	GetRefractionPower			
+f40f15ed8c	Meddle/Meddle.Utils/Constants/Names.cs	529	preserve	-	GetRefractionPowerOn			
+c09931e150	Meddle/Meddle.Utils/Constants/Names.cs	530	preserve	-	GetRefractionPowerOff			
+83b8577d2a	Meddle/Meddle.Utils/Constants/Names.cs	532	preserve	-	GetRLR			
+0c7ea39dfd	Meddle/Meddle.Utils/Constants/Names.cs	533	preserve	-	GetRLROff			
+a7f9f3486a	Meddle/Meddle.Utils/Constants/Names.cs	534	preserve	-	GetRLROn			
+4d96b4400b	Meddle/Meddle.Utils/Constants/Names.cs	536	preserve	-	GetSingleWhitecap			
+904919dd46	Meddle/Meddle.Utils/Constants/Names.cs	537	preserve	-	GetSingleWhitecapOn			
+90d69fbaf7	Meddle/Meddle.Utils/Constants/Names.cs	539	preserve	-	GetSubColor			
+49fa0bc890	Meddle/Meddle.Utils/Constants/Names.cs	540	preserve	-	GetSubColorFace			
+52286c3039	Meddle/Meddle.Utils/Constants/Names.cs	541	preserve	-	GetSubColorHair			
+a58709c251	Meddle/Meddle.Utils/Constants/Names.cs	543	preserve	-	GetTripleWhitecap			
+9682b4feda	Meddle/Meddle.Utils/Constants/Names.cs	544	preserve	-	GetTripleWhitecapOn			
+c5efffccf3	Meddle/Meddle.Utils/Constants/Names.cs	546	preserve	-	GetVelocity			
+3b9e36d54b	Meddle/Meddle.Utils/Constants/Names.cs	547	preserve	-	GetVelocityStatic			
+16ff803e8d	Meddle/Meddle.Utils/Constants/Names.cs	548	preserve	-	GetVelocityMovable			
+1bf44524c6	Meddle/Meddle.Utils/Constants/Names.cs	550	preserve	-	GetWaterColor			
+8a5b4cfe26	Meddle/Meddle.Utils/Constants/Names.cs	551	preserve	-	GetWaterColorDepth			
+08b3c5b410	Meddle/Meddle.Utils/Constants/Names.cs	552	preserve	-	GetWaterColorDistance			
+961e074ab3	Meddle/Meddle.Utils/Constants/Names.cs	553	preserve	-	GetWaterColorWaterDepth			
+436101dae4	Meddle/Meddle.Utils/Constants/Names.cs	555	preserve	-	GlassBlendMode			
+efb1cda4f3	Meddle/Meddle.Utils/Constants/Names.cs	556	preserve	-	GlassBlendMode_Mul			
+660eaf4a4e	Meddle/Meddle.Utils/Constants/Names.cs	557	preserve	-	GlassBlendMode_Add			
+f34e4f7200	Meddle/Meddle.Utils/Constants/Names.cs	559	preserve	-	LightingLow			
+0d8d4cabd5	Meddle/Meddle.Utils/Constants/Names.cs	560	preserve	-	LightingNormal			
+4bbbd4a8e2	Meddle/Meddle.Utils/Constants/Names.cs	561	preserve	-	LightingType			
+1faf1dafe5	Meddle/Meddle.Utils/Constants/Names.cs	563	preserve	-	ReflectionMapType			
+db7dff56ce	Meddle/Meddle.Utils/Constants/Names.cs	564	preserve	-	ReflectionMapTypeSingle			
+314ce6393f	Meddle/Meddle.Utils/Constants/Names.cs	565	preserve	-	ReflectionMapTypeArray			
+64e117248f	Meddle/Meddle.Utils/Constants/Names.cs	567	preserve	-	TransformView			
+145ab40e57	Meddle/Meddle.Utils/Constants/Names.cs	568	preserve	-	TransformViewRigid			
+efb7ca9ced	Meddle/Meddle.Utils/Constants/Names.cs	569	preserve	-	TransformViewSkin			
+8e89080df8	Meddle/Meddle.Utils/Constants/Names.cs	571	preserve	-	Type			
+980655d422	Meddle/Meddle.Utils/Constants/Names.cs	572	preserve	-	Type0			
+27bc07b7c3	Meddle/Meddle.Utils/Constants/Names.cs	573	preserve	-	Type1			
+a887cb791b	Meddle/Meddle.Utils/Constants/Names.cs	574	preserve	-	Types			
+3dd11fbdbc	Meddle/Meddle.Utils/Constants/Names.cs	576	preserve	-	GetSpecularOff			
+3a5ee0cef7	Meddle/Meddle.Utils/Constants/Names.cs	580	preserve	-	GetDiffuseMapOff			
+ddaf596ced	Meddle/Meddle.Utils/Constants/Names.cs	588	preserve	-	VertexWave			
+45c2d145e7	Meddle/Meddle.Utils/Constants/Names.cs	591	preserve	-	VertexWave_Off			
+260269fb77	Meddle/Meddle.Utils/Constants/Names.cs	593	preserve	-	GetSpecularMapOff			
+a165a72339	Meddle/Meddle.Utils/Constants/Names.cs	603	preserve	-	GetMaterialParameter			
+7749961838	Meddle/Meddle.Utils/Constants/Names.cs	604	preserve	-	GetMaterialParameter			
+e3404b49fd	Meddle/Meddle.Utils/Constants/Names.cs	613	preserve	-	Color			
+5a32cb3a60	Meddle/Meddle.Utils/Constants/Names.cs	614	preserve	-	Default			
+71deda069c	Meddle/Meddle.Utils/Constants/Names.cs	615	preserve	-	DefaultMemorySpace			
+ef3e780af2	Meddle/Meddle.Utils/Constants/Names.cs	616	preserve	-	DefaultTechnique			
+ba74b0fd8f	Meddle/Meddle.Utils/Constants/Names.cs	621	preserve	-	SUB_VIEW_SHADOW_0			
+77e031650f	Meddle/Meddle.Utils/Constants/Names.cs	622	preserve	-	MAIN			
+296b3a4241	Meddle/Meddle.Utils/Constants/Names.cs	623	preserve	-	SUB_VIEW_MAIN			
+b6462070d4	Meddle/Meddle.Utils/Constants/Names.cs	624	preserve	-	MAIN_DOF			
+e029419dd5	Meddle/Meddle.Utils/Constants/Names.cs	625	preserve	-	SUB_VIEW_MAIN_DEPTH			
+0e4ac79fbb	Meddle/Meddle.Utils/Constants/Names.cs	626	preserve	-	SUB_VIEW_MAIN_SELECT			
+baecf4b611	Meddle/Meddle.Utils/Constants/Names.cs	627	preserve	-	SUB_VIEW_MAIN_TESS			
+59ee0a7e8c	Meddle/Meddle.Utils/Export/Mesh.cs	54	log	-	Mesh {0} has index {1}, but only {2} vertices exist			
+aa417566f5	Meddle/Meddle.Utils/Export/Mesh.cs	58	log	-	Mesh {0} has {1} indices, but {2} were expected			
+bc7c8a6c8b	Meddle/Meddle.Utils/Export/Model.cs	127	log	-	Mesh {0} has index {1}, but only {2} vertices exist			
+a187f88280	Meddle/Meddle.Utils/Export/Model.cs	131	log	-	Mesh {0} has {1} indices, but {2} were expected			
+615819b5db	Meddle/Meddle.Utils/Export/Vertex.cs	34	log	-	Unsupported vertex type {0}			
+de719f7464	Meddle/Meddle.Utils/Export/Vertex.cs	95	log	-	Unsupported vector3 type {0}			
+3dd817e7bb	Meddle/Meddle.Utils/Export/Vertex.cs	114	log	-	Unsupported float array type {0}			
+cb4ce2a600	Meddle/Meddle.Utils/Export/Vertex.cs	132	log	-	Unsupported byte array type {0}			
+d13cb5be79	Meddle/Meddle.Utils/Export/Vertex.cs	151	log	-	Unsupported vector4 type {0}			
+5b0704b287	Meddle/Meddle.Utils/Export/Vertex.cs	185	log	-	Vertex usage {0} with index {1} is not supported for Position, only index 0 is valid.			
+ceecdfdd0e	Meddle/Meddle.Utils/Export/Vertex.cs	192	log	-	Vertex usage {0} with index {1} is not supported for BlendWeights, only index 0 is valid.			
+53d43b4387	Meddle/Meddle.Utils/Export/Vertex.cs	199	log	-	Vertex usage {0} with index {1} is not supported for BlendIndices, only index 0 is valid.			
+9be6e3630e	Meddle/Meddle.Utils/Export/Vertex.cs	225	log	-	Unsupported usage {0} [{1}]			
+048081921d	Meddle/Meddle.Utils/Files/LgbFile.cs	174	log	-	Invalid LGB file.			
+74dbafdd85	Meddle/Meddle.Utils/Files/LgbFile.cs	287	log	-	Not a BG object			
+40d2232334	Meddle/Meddle.Utils/Files/MdlFile.cs	151	log	-	Unsupported mdl version {0}			
+8c6fdfdce4	Meddle/Meddle.Utils/Files/MtrlFile.cs	34	log	-	Invalid MTRL magic: {0:X}			
+262d950095	Meddle/Meddle.Utils/Files/PbdFile.cs	65	log	-	{0}			
+dd2f3d16b0	Meddle/Meddle.Utils/Files/PbdFile.cs	69	log	-	{0}			
+73b20e67de	Meddle/Meddle.Utils/Files/PbdFile.cs	78	log	-	Matrix must have 16 elements			
+cd951782fd	Meddle/Meddle.Utils/Files/PbdFile.cs	165	log	-	Deformer does not exist for {0}			
+85b5fca18c	Meddle/Meddle.Utils/Files/PbdFile.cs	174	log	-	Parent link does not exist for {0}			
+512eee2781	Meddle/Meddle.Utils/Files/ShpkFile.cs	7	preserve	-	ReSharper			
+80505cd800	Meddle/Meddle.Utils/Files/ShpkFile.cs	7	preserve	-	RedundantAssignment			
+a29bfd3eb2	Meddle/Meddle.Utils/Files/ShpkFile.cs	61	log	-	Invalid SHPK magic			
+59b059583c	Meddle/Meddle.Utils/Files/ShpkFile.cs	66	log	-	Invalid SHPK length			
+bfb9949c03	Meddle/Meddle.Utils/Files/SklbFile.cs	35	log	-	Unknown version 0x{0:X}			
+ba3e242c4f	Meddle/Meddle.Utils/Files/SklbFile.cs	55	log	-	Invalid sklb magic			
+b902380614	Meddle/Meddle.Utils/Files/SqPack/Category.cs	9	preserve	-	common			
+e47bb3439c	Meddle/Meddle.Utils/Files/SqPack/Category.cs	10	preserve	-	bgcommon			
+9e5c133bac	Meddle/Meddle.Utils/Files/SqPack/Category.cs	11	preserve	-	bg			
+f08d63a872	Meddle/Meddle.Utils/Files/SqPack/Category.cs	12	preserve	-	cut			
+a99fd19f07	Meddle/Meddle.Utils/Files/SqPack/Category.cs	13	preserve	-	chara			
+8beaccd9ff	Meddle/Meddle.Utils/Files/SqPack/Category.cs	14	preserve	-	shader	shader=著色器#glossary		
+e4eb44af87	Meddle/Meddle.Utils/Files/SqPack/Category.cs	15	preserve	-	ui			
+c45ffcd112	Meddle/Meddle.Utils/Files/SqPack/Category.cs	16	preserve	-	sound			
+a38043a5d4	Meddle/Meddle.Utils/Files/SqPack/Category.cs	17	preserve	-	vfx			
+4248bbb6fd	Meddle/Meddle.Utils/Files/SqPack/Category.cs	18	preserve	-	ui_script			
+0b8f33ee0a	Meddle/Meddle.Utils/Files/SqPack/Category.cs	19	preserve	-	exd			
+38cd06c4aa	Meddle/Meddle.Utils/Files/SqPack/Category.cs	20	preserve	-	game_script			
+1ae2b96df2	Meddle/Meddle.Utils/Files/SqPack/Category.cs	21	preserve	-	music			
+a3f87f6df1	Meddle/Meddle.Utils/Files/SqPack/Category.cs	22	preserve	-	sqpack_test			
+f924e60711	Meddle/Meddle.Utils/Files/SqPack/Category.cs	23	preserve	-	debug			
+83bfb6c2af	Meddle/Meddle.Utils/Files/SqPack/Category.cs	96	log	-	Dat file {0} does not exist			
+f3e909bd22	Meddle/Meddle.Utils/Files/SqPack/Category.cs	109	log	-	Not enough dat files provided for index, expected {0} got {1}			
+32b75f5b35	Meddle/Meddle.Utils/Files/SqPack/Category.cs	126	log	-	Not enough dat files provided for index2, expected {0} got {1}			
+d97e25fec9	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	20	parser	-	ffxiv			
+85feb25202	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	23	preserve	-	ffxivgame.ver			
+d38c196ecd	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	25	parser	-	ex			
+6809479728	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	27	preserve	-	{0}.ver			
+7841ef76fe	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	43	parser	-	ex			
+0d48727774	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	72	parser	-	^(?<setId>[0-9a-fA-F]{6})\\.(?<platform>\\w+)\\.(?<fileType>index|index2|dat\\d+)$			
+077f53fd3f	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	80	log	-	File {FileName} does not match expected pattern			
+b16a7d1c7c	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	84	preserve	-	setId			
+0806a018d5	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	93	parser	-	.index			
+779c9fd67f	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	94	parser	-	.index2			
+fe0c12f8d0	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	95	parser	-	dat			
+227cdcbc4a	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	99	log	-	Could not find .dat files for category {SetId} in {Path}			
+a4fa193836	Meddle/Meddle.Utils/Files/SqPack/Repository.cs	105	log	-	Could not find .index or .index2 file for category {SetId} in {Path}			
+8540fbc7e0	Meddle/Meddle.Utils/Files/SqPack/SqPack.cs	18	parser	-	game			
+22500fba87	Meddle/Meddle.Utils/Files/SqPack/SqPack.cs	20	preserve	-	game			
+220547d90b	Meddle/Meddle.Utils/Files/SqPack/SqPack.cs	27	preserve	-	sqpack			
+b0941548b3	Meddle/Meddle.Utils/Files/SqPack/SqPackUtil.cs	29	log	-	Unknown file type {0}			
+4a26d1875d	Meddle/Meddle.Utils/Files/TexFile.cs	171	log	-	Unknown texture dimension: {0} [{1:X2}]			
+eef1f0a00c	Meddle/Meddle.Utils/Files/TexFile.cs	217	log	-	Unknown texture format: {0}			
+a623e53a51	Meddle/Meddle.Utils/GLTFExtensions.cs	6	preserve	-	ReSharper			
+97a9db98b5	Meddle/Meddle.Utils/GLTFExtensions.cs	6	preserve	-	CompareOfFloatsByEqualityOperator			
+eca9be1a37	Meddle/Meddle.Utils/GLTFExtensions.cs	43	log	-	{0} is invalid.			
+5bf619807e	Meddle/Meddle.Utils/GLTFExtensions.cs	45	log	-	{0} is not unit length.			
+5b6ff4d866	Meddle/Meddle.Utils/Helpers/ImageUtils.cs	172	log	-	Image must be in RGBA format.			
+d9429ad840	Meddle/Meddle.Utils/Helpers/ImageUtils.cs	236	log	-	Data too large for scratch image. 			
+934a8ec6d5	Meddle/Meddle.Utils/Helpers/ImageUtils.cs	237	log	-	{Length} > {Length2} 			
+d209a3556a	Meddle/Meddle.Utils/Helpers/ImageUtils.cs	238	log	-	{Width}x{Height} {Format}\n			
+e4aaf1f024	Meddle/Meddle.Utils/Helpers/ImageUtils.cs	239	log	-	Trimmed to fit.			
+fe3da77964	Meddle/Meddle.Utils/Helpers/ImageUtils.cs	252	log	-	Image must be in RGBA format.			
+44d7e21707	Meddle/Meddle.Utils/Helpers/ImageUtils.cs	283	log	-	Data length must match stride * height.			
+4dc9f93369	Meddle/Meddle.Utils/Helpers/ImageUtils.cs	288	log	-	New stride must be smaller than old stride.			
+a6c6b2cd2f	Meddle/Meddle.Utils/Helpers/MaterialUtils.cs	111	log	-	Constant 0x{0:X8} value out of bounds, offset {1}, size {2}			
+d9e004ff56	Meddle/Meddle.Utils/Helpers/ShaderUtils.cs	7	preserve	-	8BA5FB08-5195-40e2-AC58-0D989C3A0102			
+83cd89c530	Meddle/Meddle.Utils/Helpers/ShaderUtils.cs	31	preserve	-				
+f3b1699cf8	Meddle/Meddle.Utils/Helpers/ShaderUtils.cs	55	preserve	-	D3DCompiler_47.dll			
+91a4383af4	Meddle/Meddle.Utils/MeshBuilder.cs	91	log	-	SubMesh index count is out of bounds.			
+215ce55f1b	Meddle/Meddle.Utils/MeshBuilder.cs	208	log	-	Shape {ShapeName} mapping targets index {BaseIdx} which is not in the index mapping			
+cb82b3ea19	Meddle/Meddle.Utils/MeshBuilder.cs	220	log	-	Shape {ShapeName} mapping baseIdx {BaseIdx} -> gltfIndex {GltfIndex} is out of range [0, {Count})			
+ac6616e1ad	Meddle/Meddle.Utils/MeshBuilder.cs	243	preserve	-	targetNames			
+95ee709074	Meddle/Meddle.Utils/MeshBuilder.cs	324	log	-	Unknown vertex type, defaulting to VertexPosition {Vertex}			
+cda51bce23	Meddle/Meddle.Utils/MeshBuilder.cs	369	log	-	Vertex has more than 4 texture coordinates, only the first 4 will be used. TexCoords: {0}	texture=貼圖#glossary		
+ffcc715c28	Meddle/Meddle.Utils/MeshBuilder.cs	374	log	-	Vertex has more than 2 color sets, only the first 2 will be used. Colors: {0}			
+900e9fe45d	Meddle/Meddle.Utils/MeshBuilder.cs	379	log	-	Unknown vertex type, defaulting to VertexColor1. Colors: {0}, TexCoords: {1}			
+f7a5b6ae69	Meddle/Meddle.Utils/MeshBuilder.cs	385	log	-	[{Path}] Mesh {MeshIdx}\n{Warnings}\n{Vertex}			
+44a965d663	Meddle/Meddle.Utils/MeshBuilder.cs	505	log	-	Vertex has no blend indices data.			
+13231b7e5d	Meddle/Meddle.Utils/MeshBuilder.cs	517	log	-	Bone {BoneName} not found in bone map for {Mesh} but has weight {Weight}			
+9654be7f43	Meddle/Meddle.Utils/ModelBuilder.cs	48	log	-	[{Path}] Mesh {MeshIdx} has invalid material index {MaterialIdx}			
+3184f2b14a	Meddle/Meddle.Utils/ModelBuilder.cs	52	preserve	-	{0}_{1}_{2}_fallback			
+73a23a8d8d	Meddle/Meddle.Utils/ModelBuilder.cs	56	preserve	-	{0}_{1}_{2}_empty			
+a4cca3c9f8	Meddle/Meddle.Utils/ModelBuilder.cs	80	log	-	[{Path}] Building mesh {MeshIdx}\n{Mesh}			
+0938e87b5f	Meddle/Meddle.Utils/ModelBuilder.cs	104	preserve	-	{0}_{1}			
+acf52f936b	Meddle/Meddle.Utils/RaceDeformer.cs	29	log	-	Parent isn't a bone node			
+fcd55e6d0a	Meddle/Meddle.Utils/RaceDeformer.cs	55	parser	-	(?<!\\p{L})c(?'racecode'\\d{4})			
+c5ce31a39f	Meddle/Meddle.Utils/RaceDeformer.cs	64	preserve	-	racecode			
+f151a1af97	Meddle/Meddle.Utils/RangeExtensions.cs	10	log	-	Range must not be from end			
+7c465c77e4	Meddle/Meddle.Utils/SKTexture.cs	23	log	-	Invalid length			
+d84bc03842	Meddle/Meddle.Utils/SKTexture.cs	26	log	-	Invalid copied data			
+5097b97e39	Meddle/Meddle.Utils/SpanBinaryReader.cs	47	log	-	Requested {0} bytes for {1}, but only {2} bytes remain.			
+140264371d	Meddle/Meddle.Utils/SpanBinaryReader.cs	60	log	-	Requested {0} bytes for {1} x {2}, but only {3} bytes remain.			
+1bfa1a105b	Meddle/Meddle.Utils/SpanBinaryReader.cs	74	log	-	Offset: {0}, Length: {1}			
+7ec008cb31	Meddle/Meddle.Utils/SpanBinaryReader.cs	81	log	-	Offset: {0}, Remaining: {1}			
+8c1a98403d	Meddle/Meddle.Utils/SpanBinaryReader.cs	88	log	-	Offset: {0}, Length: {1}			
+1ac146e17b	Meddle/Meddle.Utils/SpanBinaryReader.cs	94	log	-	Origin: {0}			
+5cc1fe62d4	Meddle/Meddle.Utils/SpanBinaryReader.cs	146	log	-	Position: {0}, Count: {1}			
+eb9b00e024	Meddle/Meddle.Utils/SpanBinaryReader.cs	148	log	-	Requested {0} bytes from position {1}, but only {2} bytes remain.			
+c23f3c0a8c	Meddle/Meddle.Utils/SpanBinaryReader.cs	161	log	-	Count: {0}			
+30444c6e97	Meddle/Meddle.Utils/SpanBinaryReader.cs	163	log	-	Requested {0} bytes, but only {1} bytes remain.			
+2a1d18e7b8	Meddle/Meddle.Utils/SpanBinaryReader.cs	176	log	-	Offset: {0}			
+54becb3f0f	Meddle/Meddle.Utils/SpanBinaryReader.cs	178	log	-	Requested {0} bytes, but only {1} bytes remain.			
+777414ff79	Meddle/Meddle.Utils/SpanBinaryReader.cs	183	log	-	No null-terminator found in byte string at offset {0}.			
+65e06361e5	Meddle/Meddle.Utils/SpanBinaryReader.cs	193	log	-	Offset: {0}, Length: {1}			
+93795a5c76	Meddle/Meddle.Utils/SpanBinaryReader.cs	195	log	-	Requested {0} bytes from offset {1}, but only {2} bytes remain.			

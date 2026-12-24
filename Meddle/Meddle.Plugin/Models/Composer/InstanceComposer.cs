@@ -4,6 +4,7 @@ using System.Text.Json;
 using System.Text.Json.Nodes;
 using Meddle.Plugin.Models.Layout;
 using Meddle.Plugin.Models.Structs;
+using Meddle.Plugin.UI;
 using Meddle.Plugin.UI.Layout;
 using Meddle.Plugin.Utils;
 using Meddle.Utils;
@@ -263,7 +264,7 @@ public class InstanceComposer
             .ThenBy(x => x.Key)
             .ToArray();
         
-        wrapper.Progress = new ExportProgress(instances.Length, "Composing Instances");
+        wrapper.Progress = new ExportProgress(instances.Length, Loc.T("Composing Instances"));
         // Parallel.ForEach(instanceGroups, group =>
         // {
         //     if (cancellationToken.IsCancellationRequested) return;
@@ -287,7 +288,7 @@ public class InstanceComposer
         {
             if (cancellationToken.IsCancellationRequested) break;
             Plugin.Logger.LogInformation("Composing instances of type {InstanceType} ({InstanceCount})", group.Key, group.Count());
-            var groupProgress = new ExportProgress(group.Count(), $"Composing {group.Key}")
+            var groupProgress = new ExportProgress(group.Count(), Loc.F("Composing {0}", group.Key.ToLabel()))
             {
                 Parent = wrapper.Progress
             };
@@ -403,7 +404,7 @@ public class InstanceComposer
         var characterComposer = new CharacterComposer(composerCache, exportConfig, cancellationToken);
         var root = new NodeBuilder($"{instance.Type}_{instance.Name}_{instance.Id}");
         
-        var characterProgress = new ExportProgress(instance.CharacterInfo.Models.Count, "Character Meshes");
+        var characterProgress = new ExportProgress(instance.CharacterInfo.Models.Count, Loc.T("Character Meshes"));
         rootProgress.Children.Add(characterProgress);
         
         try
@@ -426,7 +427,7 @@ public class InstanceComposer
     
     public NodeBuilder? ComposeSharedInstance(ParsedSharedInstance instance, SceneBuilder scene, ExportProgress rootProgress)
     {
-        var sharedGroupProgress = new ExportProgress(instance.Children.Count, "Shared Group");
+        var sharedGroupProgress = new ExportProgress(instance.Children.Count, Loc.T("Shared Group"));
         rootProgress.Children.Add(sharedGroupProgress);
 
         var extrasDict = new Dictionary<string, object>
@@ -593,7 +594,7 @@ public class InstanceComposer
         if (teraData == null) throw new Exception($"Failed to load terrain file: {teraPath}");
         var teraFile = new TeraFile(teraData);
         
-        var terrainProgress = new ExportProgress((int)teraFile.Header.PlateCount, "Terrain Plates");
+        var terrainProgress = new ExportProgress((int)teraFile.Header.PlateCount, Loc.T("Terrain Plates"));
         rootProgress.Children.Add(terrainProgress);
         var terrainPlates = Enumerable.Range(0, (int)teraFile.Header.PlateCount)
             .Select(i =>

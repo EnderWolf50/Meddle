@@ -1,8 +1,8 @@
 {
     "Author": "Ramen",
     "Name": "Meddle",
-    "Punchline": "Did I mention I'm a model? Export models to glTF format.",
-    "Description": "Export models to glTF format.",
+    "Punchline": "我有說過我是模特兒嗎？將模型匯出為 glTF 格式。",
+    "Description": "將模型匯出為 glTF 格式。",
     "InternalName": "Meddle.Plugin",
     "ApplicableVersion": "any",
     "Tags": [

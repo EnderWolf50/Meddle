@@ -37,7 +37,7 @@ public static class ExportUtil
         var notification = cancellationToken.IsCancellationRequested
                                ? new Notification
                                {
-                                   Content = $"Export to {path} was cancelled.",
+                                   Content = Loc.F("Export to {0} was cancelled.", path),
                                    Type = NotificationType.Warning,
                                    RespectUiHidden = false,
                                    ShowIndeterminateIfNoExpiry = true,
@@ -45,7 +45,7 @@ public static class ExportUtil
                                }
                                : new Notification
                                {
-                                   Content = $"Exported files to {path}",
+                                   Content = Loc.F("Exported files to {0}", path),
                                    Type = NotificationType.Success,
                                    RespectUiHidden = false,
                                    ShowIndeterminateIfNoExpiry = true,
@@ -63,7 +63,7 @@ public static class ExportUtil
         return;
         void DrawOpenFolderButton()
         {
-            if (ImGui.Button("Open Folder"))
+            if (ImGui.Button(Loc.T("Open Folder")))
             {
                 OpenFolder(path);
                 activeNotification.DismissNow();

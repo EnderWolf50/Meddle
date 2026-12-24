@@ -10,7 +10,7 @@ namespace Meddle.Plugin.UI.Windows;
 public class UpdateWindow : Window
 {
     private readonly Configuration config;
-    public UpdateWindow(Configuration config) : base("Meddle Updates")
+    public UpdateWindow(Configuration config) : base(Loc.Label("Meddle Updates"))
     {
         this.config = config;
         SizeConstraints = new WindowSizeConstraints
@@ -108,8 +108,7 @@ public class UpdateWindow : Window
             [
                 new WarningUpdateLine(" ! NOTE: MeddleTools is now distributed as a blender extension, please re-install following the instructions on the MeddleTools page."),
                 new LinkLine("https://github.com/PassiveModding/MeddleTools", Color: new Vector4(0.95f, 0.47f, 0.17f, 1)),
-                new TextUpdateLine(" + Added an option (enabled by default) to correct triangle winding for models exported from Meddle. " +
-                                   "This resolves a long-standing issue where blender would mess up face orientations on import for certain models."),
+                new TextUpdateLine(" + Added an option (enabled by default) to correct triangle winding for models exported from Meddle. This resolves a long-standing issue where blender would mess up face orientations on import for certain models."),
                 new TextUpdateLine(" + Added proper decal resolution and support for FC crest decals to be exported."),
                 new TextUpdateLine(" + Various improvements to improve stability when processing textures."),
             ]
@@ -132,7 +131,7 @@ public class UpdateWindow : Window
     {
         public void Draw()
         {
-            ImGui.TextWrapped(Text);
+            ImGui.TextWrapped(Loc.T(Text));
         }
     }
     
@@ -142,7 +141,7 @@ public class UpdateWindow : Window
         {
             using (ImRaii.PushColor(ImGuiCol.Text, new Vector4(1f, 0.5f, 0.5f, 1f)))
             {
-                ImGui.TextWrapped(Text);
+                ImGui.TextWrapped(Loc.T(Text));
             }
         }
     }
@@ -186,11 +185,11 @@ public class UpdateWindow : Window
 
     public override void Draw()
     {
-        ImGui.Text("Meddle Version: " + Assembly.GetExecutingAssembly().GetName().Version);
+        ImGui.Text(Loc.F("Meddle Version: {0}", Assembly.GetExecutingAssembly().GetName().Version));
 
         // option to disable this window from opening automatically
         var showUpdateWindow = config.UpdateConfig.ShowUpdateWindow;
-        if (ImGui.Checkbox("Automatically open this window when there are new release notes", ref showUpdateWindow))
+        if (ImGui.Checkbox(Loc.T("Automatically open this window when there are new release notes"), ref showUpdateWindow))
         {
             config.UpdateConfig.ShowUpdateWindow = showUpdateWindow;
             config.Save();
@@ -215,7 +214,7 @@ public class UpdateWindow : Window
         
         using (ImRaii.PushColor(ImGuiCol.Button, new Vector4(1f, 0.2f, 0.19f, 1)))
         {
-            if (ImGui.Button("Donate", mainButtonSize))
+            if (ImGui.Button(Loc.T("Donate"), mainButtonSize))
             {
                 Process.Start(new ProcessStartInfo
                 {
@@ -243,7 +242,7 @@ public class UpdateWindow : Window
         
         using (ImRaii.PushColor(ImGuiCol.Button, new Vector4(0.95f, 0.47f, 0.17f, 1)))
         {
-            if (ImGui.Button("MeddleTools Blender Addon", new (200, 0)))
+            if (ImGui.Button(Loc.T("MeddleTools Blender Addon"), new (200, 0)))
             {
                 Process.Start(new ProcessStartInfo
                 {
@@ -263,7 +262,7 @@ public class UpdateWindow : Window
             {
                 flags |= ImGuiTreeNodeFlags.DefaultOpen;
             }
-            if (ImGui.CollapsingHeader($"{update.Tag} - {update.Date}", flags))
+            if (ImGui.CollapsingHeader($"{Loc.T(update.Tag)} - {update.Date}", flags))
             {
                 foreach (var change in update.Changes)
                 {

@@ -18,6 +18,10 @@
     </ItemGroup>
 
     <ItemGroup>
+        <EmbeddedResource Include="Localization\zh-TW.json" />
+    </ItemGroup>
+
+    <ItemGroup>
         <ProjectReference Include="..\Meddle.Utils\Meddle.Utils.csproj"/>
     </ItemGroup>
 

@@ -18,11 +18,11 @@ public class AboutTab : ITab
     public void Draw()
     {
         var assemblyVersion = Assembly.GetExecutingAssembly().GetName().Version?.ToString(); 
-        ImGui.Text($"Version: {assemblyVersion}");
+        ImGui.Text(Loc.F("Version: {0}", assemblyVersion));
         
-        ImGui.TextWrapped("Meddle is a tool that allows you to export models and animations directly from the game.");
-        ImGui.TextWrapped("It is still in development and may not work as expected.");
-        ImGui.TextWrapped("Please report any issues on the GitHub repository.");
+        ImGui.TextWrapped(Loc.T("Meddle is a tool that allows you to export models and animations directly from the game."));
+        ImGui.TextWrapped(Loc.T("It is still in development and may not work as expected."));
+        ImGui.TextWrapped(Loc.T("Please report any issues on the GitHub repository."));
 
         Vector2 mainButtonSize = new(150, 0);
         using (ImRaii.PushColor(ImGuiCol.Button, new Vector4(0.3f, 0.3f, 1f, 1)))
@@ -39,7 +39,7 @@ public class AboutTab : ITab
         ImGui.SameLine();
         using (ImRaii.PushColor(ImGuiCol.Button, new Vector4(1f, 0.25f, 0.25f, 1)))
         {
-            if (ImGui.Button("Report an Issue", mainButtonSize))
+            if (ImGui.Button(Loc.T("Report an Issue"), mainButtonSize))
             {
                 Process.Start(new ProcessStartInfo
                 {
@@ -49,14 +49,14 @@ public class AboutTab : ITab
 
             if (ImGui.IsItemHovered())
             {
-                ImGui.SetTooltip("Please be sure to include any relevant logs from /xllog in your report.");
+                ImGui.SetTooltip(Loc.T("Please be sure to include any relevant logs from /xllog in your report."));
             }
         }
         
         ImGui.SameLine();
         using (ImRaii.PushColor(ImGuiCol.Button, new Vector4(0.95f, 0.54f, 0.15f, 1)))
         {
-            if (ImGui.Button("Blender Addon", mainButtonSize))
+            if (ImGui.Button(Loc.T("Blender Addon"), mainButtonSize))
             {
                 Process.Start(new ProcessStartInfo
                 {
@@ -65,22 +65,22 @@ public class AboutTab : ITab
             }
         }
 
-        if (ImGui.CollapsingHeader("How does meddle read this data?"))
+        if (ImGui.CollapsingHeader(Loc.Label("How does meddle read this data?")))
         {
-            ImGui.TextWrapped("Meddle uses a combination of the following:");
-            ImGui.BulletText("Reading the sqpack files packaged with the game.");
-            ImGui.BulletText("Reading on-disk files from paths that are overwritten by plugins like Penumbra.");
-            ImGui.BulletText("Reading the game's memory to retrieve paths and other information about the game-state.");
-            ImGui.BulletText("Reading data directly from the GPU to retrieve texture information.");
+            ImGui.TextWrapped(Loc.T("Meddle uses a combination of the following:"));
+            ImGui.BulletText(Loc.T("Reading the sqpack files packaged with the game."));
+            ImGui.BulletText(Loc.T("Reading on-disk files from paths that are overwritten by plugins like Penumbra."));
+            ImGui.BulletText(Loc.T("Reading the game's memory to retrieve paths and other information about the game-state."));
+            ImGui.BulletText(Loc.T("Reading data directly from the GPU to retrieve texture information."));
         }
 
-        ImGui.Text("Credits");
+        ImGui.Text(Loc.T("Credits"));
         const int nameWidth = 130;
         Vector2 buttonSize = new(130, 0);
         using (ImRaii.Table("Credits", 2, ImGuiTableFlags.Borders))
         {
-            ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.WidthFixed, nameWidth);
-            ImGui.TableSetupColumn("Contribution", ImGuiTableColumnFlags.None);
+            ImGui.TableSetupColumn(Loc.T("Name"), ImGuiTableColumnFlags.WidthFixed, nameWidth);
+            ImGui.TableSetupColumn(Loc.T("Contribution"), ImGuiTableColumnFlags.None);
             ImGui.TableHeadersRow();
 
             foreach (var (name, role, link) in UserCredits)
@@ -97,11 +97,11 @@ public class AboutTab : ITab
             }
         }
 
-        ImGui.TextWrapped("Special Thanks to the following projects and their respective developers:");
+        ImGui.TextWrapped(Loc.T("Special Thanks to the following projects and their respective developers:"));
         using (ImRaii.Table("Project Credits", 2, ImGuiTableFlags.Borders))
         {
-            ImGui.TableSetupColumn("Project", ImGuiTableColumnFlags.WidthFixed, nameWidth);
-            ImGui.TableSetupColumn("Usage", ImGuiTableColumnFlags.None);
+            ImGui.TableSetupColumn(Loc.T("Project"), ImGuiTableColumnFlags.WidthFixed, nameWidth);
+            ImGui.TableSetupColumn(Loc.T("Usage"), ImGuiTableColumnFlags.None);
             ImGui.TableHeadersRow();
 
             foreach (var (name, role, link) in ProjectCredits)
@@ -121,15 +121,15 @@ public class AboutTab : ITab
 
     private static List<(string, string, string)> UserCredits =>
     [
-        ("PassiveModding", "Developer", Constants.MeddleUrl),
-        ("Asriel", "GPU/DX11 data handling, shape and attribute logic, attach work, skeleton traversal", "https://github.com/WorkingRobot")
+        ("PassiveModding", Loc.T("Developer"), Constants.MeddleUrl),
+        ("Asriel", Loc.T("GPU/DX11 data handling, shape and attribute logic, attach work, skeleton traversal"), "https://github.com/WorkingRobot")
     ];
 
     private static List<(string, string, string)> ProjectCredits =>
     [
-        ("Xande", "Base for the plugin, PBD file structure, meshbuilder, racedeformer, havok research", "https://github.com/xivdev/Xande"),
-        ("Penumbra", "Shader logic, vertex info, spanbinaryreader impl.", "https://github.com/xivdev/Penumbra"),
-        ("Lumina", "File structures", "https://github.com/NotAdam/Lumina/"),
-        ("Pathfinder", "World overlay reference design.", "https://github.com/chirpxiv/ffxiv-pathfinder")
+        ("Xande", Loc.T("Base for the plugin, PBD file structure, meshbuilder, racedeformer, havok research"), "https://github.com/xivdev/Xande"),
+        ("Penumbra", Loc.T("Shader logic, vertex info, spanbinaryreader impl."), "https://github.com/xivdev/Penumbra"),
+        ("Lumina", Loc.T("File structures"), "https://github.com/NotAdam/Lumina/"),
+        ("Pathfinder", Loc.T("World overlay reference design."), "https://github.com/chirpxiv/ffxiv-pathfinder")
     ];
 }

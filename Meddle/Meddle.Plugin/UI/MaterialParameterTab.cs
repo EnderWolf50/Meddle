@@ -57,11 +57,11 @@ public class MaterialParameterTab : ITab
     public void Draw()
     {
         ImGui.TextColored(new Vector4(1, 0, 0, 1),
-                          "Warning: This tab is for advanced users only. Modifying material parameters may cause crashes or other issues.");
+                          Loc.T("Warning: This tab is for advanced users only. Modifying material parameters may cause crashes or other issues."));
 
         commonUi.DrawCharacterSelect(ref selectedCharacter);
 
-        if (ImGui.Button("Clear Cache"))
+        if (ImGui.Button(Loc.T("Clear Cache")))
         {
             shpkCache.Clear();
             mtrlConstantCache.Clear();
@@ -79,7 +79,7 @@ public class MaterialParameterTab : ITab
         if (cbase->GetModelType() != CharacterBase.ModelType.Human) return;
         var human = (Human*)cbase;
 
-        if (ImGui.CollapsingHeader("Customize Parameters"))
+        if (ImGui.CollapsingHeader(Loc.Label("Customize Parameters")))
         {
             if (human != lastHuman)
             {
@@ -105,7 +105,7 @@ public class MaterialParameterTab : ITab
                 SaveParameters(parameter);
             }
 
-            if (ImGui.Button("Restore all defaults"))
+            if (ImGui.Button(Loc.T("Restore all defaults")))
             {
                 // restore defaults from customizeParameters
                 if (customizeParameters != null)
@@ -114,100 +114,100 @@ public class MaterialParameterTab : ITab
                 }
             }
 
-            ImGui.ColorEdit3("Skin Color", ref parameter.SkinColor);
+            ImGui.ColorEdit3(Loc.T("Skin Color"), ref parameter.SkinColor);
             ImGui.SameLine();
-            if (ImGui.Button("Restore##SkinColor"))
+            if (ImGui.Button(Loc.T("Restore##SkinColor")))
             {
                 parameter.SkinColor = customizeParameters!.Value.SkinColor;
             }
 
-            ImGui.DragFloat("Muscle Tone", ref parameter.MuscleTone, 0.01f, 0.0f, 1.0f, "%.2f");
+            ImGui.DragFloat(Loc.T("Muscle Tone"), ref parameter.MuscleTone, 0.01f, 0.0f, 1.0f, "%.2f");
             ImGui.SameLine();
-            if (ImGui.Button("Restore##SkinColor"))
+            if (ImGui.Button(Loc.T("Restore##SkinColor")))
             {
                 parameter.MuscleTone = customizeParameters!.Value.MuscleTone;
             }
 
-            ImGui.ColorEdit4("Skin Fresnel", ref parameter.SkinFresnelValue0);
+            ImGui.ColorEdit4(Loc.T("Skin Fresnel"), ref parameter.SkinFresnelValue0);
             ImGui.SameLine();
-            if (ImGui.Button("Restore##SkinFresnel"))
+            if (ImGui.Button(Loc.T("Restore##SkinFresnel")))
             {
                 parameter.SkinFresnelValue0 = customizeParameters!.Value.SkinFresnelValue0;
             }
 
-            ImGui.ColorEdit4("Lip Color", ref parameter.LipColor);
+            ImGui.ColorEdit4(Loc.T("Lip Color"), ref parameter.LipColor);
             ImGui.SameLine();
-            if (ImGui.Button("Restore##LipColor"))
+            if (ImGui.Button(Loc.T("Restore##LipColor")))
             {
                 parameter.LipColor = customizeParameters!.Value.LipColor;
             }
 
-            ImGui.ColorEdit3("Main Color", ref parameter.MainColor);
+            ImGui.ColorEdit3(Loc.T("Main Color"), ref parameter.MainColor);
             ImGui.SameLine();
-            if (ImGui.Button("Restore##MainColor"))
+            if (ImGui.Button(Loc.T("Restore##MainColor")))
             {
                 parameter.MainColor = customizeParameters!.Value.MainColor;
             }
 
-            ImGui.DragFloat("Face Paint UV Multiplier", ref parameter.FacePaintUVMultiplier, 0.01f, -10.0f, 10.0f, "%.2f");
+            ImGui.DragFloat(Loc.T("Face Paint UV Multiplier"), ref parameter.FacePaintUVMultiplier, 0.01f, -10.0f, 10.0f, "%.2f");
             ImGui.SameLine();
-            if (ImGui.Button("Restore##FacePaintUVMultiplier"))
+            if (ImGui.Button(Loc.T("Restore##FacePaintUVMultiplier")))
             {
                 parameter.FacePaintUVMultiplier = customizeParameters!.Value.FacePaintUVMultiplier;
             }
 
-            ImGui.ColorEdit3("Hair Fresnel", ref parameter.HairFresnelValue0);
+            ImGui.ColorEdit3(Loc.T("Hair Fresnel"), ref parameter.HairFresnelValue0);
             ImGui.SameLine();
-            if (ImGui.Button("Restore##HairFresnel"))
+            if (ImGui.Button(Loc.T("Restore##HairFresnel")))
             {
                 parameter.HairFresnelValue0 = customizeParameters!.Value.HairFresnelValue0;
             }
 
-            ImGui.DragFloat("Unk0", ref parameter.Unk0, 0.01f, -10.0f, 10.0f, "%.2f");
+            ImGui.DragFloat(Loc.T("Unk0"), ref parameter.Unk0, 0.01f, -10.0f, 10.0f, "%.2f");
             ImGui.SameLine();
-            if (ImGui.Button("Restore##Unk0"))
+            if (ImGui.Button(Loc.T("Restore##Unk0")))
             {
                 parameter.Unk0 = customizeParameters!.Value.Unk0;
             }
 
-            ImGui.ColorEdit3("Mesh Color", ref parameter.MeshColor);
+            ImGui.ColorEdit3(Loc.T("Mesh Color"), ref parameter.MeshColor);
             ImGui.SameLine();
-            if (ImGui.Button("Restore##MeshColor"))
+            if (ImGui.Button(Loc.T("Restore##MeshColor")))
             {
                 parameter.MeshColor = customizeParameters!.Value.MeshColor;
             }
 
-            ImGui.DragFloat("Face Paint UV Offset", ref parameter.FacePaintUVOffset, 0.01f, -10.0f, 10.0f, "%.2f");
+            ImGui.DragFloat(Loc.T("Face Paint UV Offset"), ref parameter.FacePaintUVOffset, 0.01f, -10.0f, 10.0f, "%.2f");
             ImGui.SameLine();
-            if (ImGui.Button("Restore##FacePaintUVOffset"))
+            if (ImGui.Button(Loc.T("Restore##FacePaintUVOffset")))
             {
                 parameter.FacePaintUVOffset = customizeParameters!.Value.FacePaintUVOffset;
             }
 
-            ImGui.ColorEdit4("Left Color", ref parameter.LeftColor);
+            ImGui.ColorEdit4(Loc.T("Left Color"), ref parameter.LeftColor);
             ImGui.SameLine();
-            if (ImGui.Button("Restore##LeftColor"))
+            if (ImGui.Button(Loc.T("Restore##LeftColor")))
             {
                 parameter.LeftColor = customizeParameters!.Value.LeftColor;
             }
 
-            ImGui.ColorEdit4("Right Color", ref parameter.RightColor);
+            ImGui.ColorEdit4(Loc.T("Right Color"), ref parameter.RightColor);
             ImGui.SameLine();
-            if (ImGui.Button("Restore##RightColor"))
+            if (ImGui.Button(Loc.T("Restore##RightColor")))
             {
                 parameter.RightColor = customizeParameters!.Value.RightColor;
             }
 
-            ImGui.ColorEdit3("Option Color", ref parameter.OptionColor);
+            ImGui.ColorEdit3(Loc.T("Option Color"), ref parameter.OptionColor);
             ImGui.SameLine();
-            if (ImGui.Button("Restore##OptionColor"))
+            if (ImGui.Button(Loc.T("Restore##OptionColor")))
             {
                 parameter.OptionColor = customizeParameters!.Value.OptionColor;
             }
 
-            ImGui.DragFloat("Unk1", ref parameter.Unk1, 0.01f, -10.0f, 10.0f, "%.2f");
+            ImGui.DragFloat(Loc.T("Unk1"), ref parameter.Unk1, 0.01f, -10.0f, 10.0f, "%.2f");
             ImGui.SameLine();
-            if (ImGui.Button("Restore##Unk1"))
+            if (ImGui.Button(Loc.T("Restore##Unk1")))
             {
                 parameter.Unk1 = customizeParameters!.Value.Unk1;
             }
@@ -224,10 +224,10 @@ public class MaterialParameterTab : ITab
 
     public unsafe void DrawCharacter(ICharacter character)
     {
-        ImGui.Checkbox("Only Show Changed", ref onlyShowChanged);
+        ImGui.Checkbox(Loc.T("Only Show Changed"), ref onlyShowChanged);
 
         var charPtr = (CSCharacter*)character.Address;
-        if (ImGui.Button("Restore all defaults"))
+        if (ImGui.Button(Loc.T("Restore all defaults")))
         {
             // iterate all material pointers, check if valid and restore from mtrlConstantCache
             foreach (var (_, mtrlPtr) in materialCache)
@@ -326,8 +326,8 @@ public class MaterialParameterTab : ITab
                             }
                         }
 
-                        ImGui.Text($"Shader Flags: 0x{material->ShaderFlags:X8}");
-                        ImGui.Text($"Shader Package: {shpkName}");
+                        ImGui.Text(Loc.F("Shader Flags: 0x{0:X8}", material->ShaderFlags));
+                        ImGui.Text(Loc.F("Shader Package: {0}", shpkName));
 
                         var materialParams = material->MaterialParameterCBuffer->TryGetBuffer<float>();
                         if (!mtrlConstantCache.TryGetValue(mtrlFileName, out var mtrlConstants))
@@ -349,19 +349,19 @@ public class MaterialParameterTab : ITab
                             // Set up column headers
                             ImGui.TableSetupColumn("ID", ImGuiTableColumnFlags.WidthFixed,
                                                    availWidth * 0.05f);
-                            ImGui.TableSetupColumn("Offset", ImGuiTableColumnFlags.WidthFixed,
+                            ImGui.TableSetupColumn(Loc.T("Offset"), ImGuiTableColumnFlags.WidthFixed,
                                                    availWidth * 0.05f);
-                            ImGui.TableSetupColumn("Size", ImGuiTableColumnFlags.WidthFixed,
+                            ImGui.TableSetupColumn(Loc.T("Size"), ImGuiTableColumnFlags.WidthFixed,
                                                    availWidth * 0.05f);
-                            ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.WidthFixed,
+                            ImGui.TableSetupColumn(Loc.T("Name"), ImGuiTableColumnFlags.WidthFixed,
                                                    availWidth * 0.2f);
-                            ImGui.TableSetupColumn("Shader Defaults", ImGuiTableColumnFlags.WidthFixed,
+                            ImGui.TableSetupColumn(Loc.T("Shader Defaults"), ImGuiTableColumnFlags.WidthFixed,
                                                    availWidth * 0.12f);
-                            ImGui.TableSetupColumn("Mtrl Defaults", ImGuiTableColumnFlags.WidthFixed,
+                            ImGui.TableSetupColumn(Loc.T("Mtrl Defaults"), ImGuiTableColumnFlags.WidthFixed,
                                                    availWidth * 0.12f);
                             ImGui.TableSetupColumn("Mtrl CBuf", ImGuiTableColumnFlags.WidthFixed,
                                                    availWidth * 0.1f);
-                            ImGui.TableSetupColumn("Edit", ImGuiTableColumnFlags.WidthFixed);
+                            ImGui.TableSetupColumn(Loc.T("Edit"), ImGuiTableColumnFlags.WidthFixed);
 
                             ImGui.TableHeadersRow();
                             var names = Names.GetConstants();
@@ -493,7 +493,7 @@ public class MaterialParameterTab : ITab
                                 }
 
                                 ImGui.SameLine();
-                                if (ImGui.Button($"Restore##{materialParam.GetHashCode()}"))
+                                if (ImGui.Button(Loc.T("Restore") + $"##{materialParam.GetHashCode()}"))
                                 {
                                     cbufCache.CopyTo(currentVal);
                                 }
